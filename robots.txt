@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://truenorthpartners.ai/sitemap.xml
