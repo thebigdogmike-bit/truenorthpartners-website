@@ -349,7 +349,8 @@ body{margin:0;font-family:"Avenir Next",Avenir,"Helvetica Neue",Helvetica,Arial,
 .hero p.c{font-weight:600;color:var(--soft);font-size:clamp(14px,1.25vw,16px);margin:0 0 20px;max-width:none}
 .hero .btn{background:var(--cream);color:var(--navy)}
 /* words read on one at a time; without JavaScript they are simply all there */
-.js .say .w{display:inline-block;opacity:0;transform:translateY(.3em);filter:blur(6px);transition:opacity .6s ease,transform .8s cubic-bezier(.2,.7,.2,1),filter .6s ease}
+/* 12/14: the headline and subline show at first paint (they used to wait 3-8 s for the film); motion stays in the film and banner only */
+.js .say .w{display:inline-block;opacity:1;transform:none;filter:none}
 .js .say .w.on{opacity:1;transform:none;filter:none}
 .js .rule{transform:scaleX(0);transition:transform .8s cubic-bezier(.2,.7,.2,1)}
 .js .rule.on{transform:none}
