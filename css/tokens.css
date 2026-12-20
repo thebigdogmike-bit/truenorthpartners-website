@@ -1,6 +1,9 @@
 /* TNP Design System v2 tokens (DRAFT, 2026-12-15, Nehemiah)
    Source doc: "TNP Design System v2 draft" in Drive (Website folder).
    Contrast ratios measured 12/15 (WCAG 2.2 AA). Type pair pending Mike's pick (rec: C). */
+/* Self-hosted fonts (SIL Open Font License; Google Fonts latin subset). Added 2026-12-20. */
+@font-face{font-family:"Fraunces";font-style:normal;font-weight:600;font-display:swap;src:url("../fonts/fraunces-600.woff2") format("woff2")}
+@font-face{font-family:"Figtree";font-style:normal;font-weight:400 700;font-display:swap;src:url("../fonts/figtree-var.woff2") format("woff2")}
 :root {
   /* Colour */
   --navy: #1D2B3A;        /* logo, headings, dark sections: 12.67 on cream */
@@ -13,7 +16,7 @@
   --cream: #F5F0E6;       /* page */
   --soft: #E9E2D4;        /* cards/bands; NO copper text on soft */
 
-  /* Type (option C; falls back to system until fonts are self-hosted) */
+  /* Type (option C; self-hosted in /fonts/, system fallback while loading) */
   --font-display: "Fraunces", Georgia, "Times New Roman", serif;
   --font-text: "Figtree", "Avenir Next", Avenir, system-ui, -apple-system, "Segoe UI", sans-serif;
   --fs-xs: 14px;

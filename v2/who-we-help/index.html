@@ -10,6 +10,8 @@
      Copy: David's Website Drafts Pack v2 (12/14-12/17): roofing + pool sections in full; remodeling, ADU, landscape = his approved card wording only (full sections pending from David).
      Niches: Mike's 12/14 Tier 1 + 12/18 decision (roofing up, pools down). Medical paused and solar parked: their sections stay in David's pack, off the page.
      Pricing: no numbers on this page; each section links to terms.html (Mike-approved 12/18). Final URL /who-we-help/ ; canonical added at release. -->
+<link rel="preload" href="/fonts/fraunces-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../css/tokens.css">
 <link rel="icon" href="../../favicon.ico" sizes="any">
 <style>
@@ -25,7 +27,7 @@ section{padding:var(--s-9) 0}
 .skip{position:absolute;left:-999px;top:0;background:var(--navy);color:#fff;padding:var(--s-3) var(--s-4);z-index:9}
 .skip:focus{left:var(--s-4)}
 .draftbar{background:#FFF4C2;color:#3a2f00;font-size:var(--fs-xs);text-align:center;padding:var(--s-2) var(--pad)}
-.ok{background:#FFF4C2;color:#3a2f00;font-family:var(--font-text);font-size:var(--fs-xs);font-weight:600;padding:2px 6px;border-radius:4px;white-space:nowrap}
+.ok{background:#FFF4C2;color:#3a2f00;font-family:var(--font-text);font-size:var(--fs-xs);font-weight:600;padding:2px 6px;border-radius:4px}
 .top{display:flex;align-items:center;justify-content:space-between;gap:var(--s-4);padding:var(--s-4) var(--pad);background:var(--navy)}
 .brand{color:#fff;text-decoration:none;font-weight:600;line-height:1.2}
 .brand small{display:block;color:var(--copper-300);font-weight:500;font-size:var(--fs-xs)}
@@ -90,6 +92,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:var(--s-5) var(--s-8)}
 footer a{color:var(--copper-300)}
 footer p{margin:0}
 @media (max-width:860px){
+ .btn{white-space:normal;text-align:center}
  .hero .wrap,.about .wrap{grid-template-columns:1fr}
  .hero{padding:var(--s-6) 0 var(--s-7)}
  .hero .wrap{gap:var(--s-5)}
@@ -119,7 +122,8 @@ footer p{margin:0}
 .src{font-size:var(--fs-xs);color:var(--ink)}
 .niche details{margin-top:var(--s-5)}
 .also{background:var(--soft)}
-@media (max-width:860px){.niche .wrap{grid-template-columns:1fr;gap:var(--s-5)}}
+@media (max-width:860px){
+ .btn{white-space:normal;text-align:center}.niche .wrap{grid-template-columns:1fr;gap:var(--s-5)}}
 </style>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://truenorthpartners.ai/"}, {"@type": "ListItem", "position": 2, "name": "Who we help", "item": "https://truenorthpartners.ai/who-we-help/"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this the same as buying leads from a marketplace?", "acceptedAnswer": {"@type": "Answer", "text": "No. Marketplaces sell a homeowner’s request, and that same homeowner can go to several roofers at once. We run advertising under your own name, so the people who answer are talking only to you, and we never pass them to anyone else. We don’t charge per lead. We count signed jobs and revenue."}}, {"@type": "Question", "name": "We get plenty of calls. Why would we need this?", "acceptedAnswer": {"@type": "Answer", "text": "Calls aren’t customers. If your calendar is full of repair questions and price shoppers, your designers spend their best hours on people who won’t build. We aim the ads at homeowners planning a new pool, then follow up after the design meeting, so more of the designs you draw turn into signed builds."}}]}]</script>
 </head>

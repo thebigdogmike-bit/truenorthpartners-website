@@ -4,11 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DRAFT v2 homepage | True North Partners AI</title>
+<meta name="description" content="True North Partners AI: San Diego County marketing for roofers, remodelers, ADU, landscape and pool builders. Booked appointments, not phone numbers.">
 <meta name="robots" content="noindex, nofollow">
 <!-- DRAFT v2 homepage (Nehemiah, 2026-12-18). Review preview only: not linked from the live site, noindex.
      Copy: David's Website Drafts Pack v1 (12/14); "What you get" = Mike's approved 12/8 wording (Tasks 122); other sections from the live site. Items marked "OK?" wait on Mike/David.
      Look: Mood A "Quiet Compass" + type C (Fraunces/Figtree) = Nehemiah's recommendation, pending Mike's pick.
      Motion: CSS only for now. GSAP Compass Thread comes after launch fixes, per Mike's 12/11 approval. -->
+<link rel="preload" href="/fonts/fraunces-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../css/tokens.css">
 <link rel="icon" href="../favicon.ico" sizes="any">
 <style>
@@ -24,7 +27,7 @@ section{padding:var(--s-9) 0}
 .skip{position:absolute;left:-999px;top:0;background:var(--navy);color:#fff;padding:var(--s-3) var(--s-4);z-index:9}
 .skip:focus{left:var(--s-4)}
 .draftbar{background:#FFF4C2;color:#3a2f00;font-size:var(--fs-xs);text-align:center;padding:var(--s-2) var(--pad)}
-.ok{background:#FFF4C2;color:#3a2f00;font-family:var(--font-text);font-size:var(--fs-xs);font-weight:600;padding:2px 6px;border-radius:4px;white-space:nowrap}
+.ok{background:#FFF4C2;color:#3a2f00;font-family:var(--font-text);font-size:var(--fs-xs);font-weight:600;padding:2px 6px;border-radius:4px}
 .top{display:flex;align-items:center;justify-content:space-between;gap:var(--s-4);padding:var(--s-4) var(--pad);background:var(--navy)}
 .brand{color:#fff;text-decoration:none;font-weight:600;line-height:1.2}
 .brand small{display:block;color:var(--copper-300);font-weight:500;font-size:var(--fs-xs)}
@@ -89,7 +92,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:var(--s-5) var(--s-8)}
 footer a{color:var(--copper-300)}
 footer p{margin:0}
 @media (max-width:860px){
- .hero .wrap,.about .wrap{grid-template-columns:1fr}
+ .btn{white-space:normal;text-align:center}
+ .hero .wrap,.about .wrap{grid-template-columns:minmax(0,1fr)}
  .hero{padding:var(--s-6) 0 var(--s-7)}
  .hero .wrap{gap:var(--s-5)}
  .hero .mark{order:-1;width:96px;padding:var(--s-3);justify-self:start}
