@@ -1,0 +1,39 @@
+/* Site chrome shared by the v2 pages (Nehemiah, 2026-12-23): visible "Menu" on phones + sticky call bar.
+   Purpose: the two things a phone visitor needs from anywhere on the page, a way to move around and a way to reach a person.
+   No images, transform/opacity only for motion. Without JavaScript the links simply show in a row (nothing hidden). */
+.menu{display:flex;flex-wrap:wrap;gap:0 var(--s-2);align-items:center;order:3;flex-basis:100%;margin:0;padding:0}
+.menu a{display:inline-flex;align-items:center;min-height:var(--tap-min);padding:0 var(--s-3);color:#fff;text-decoration:none;font-weight:600;font-size:var(--fs-sm);border-radius:var(--r-sm)}
+.menu a:hover{text-decoration:underline;text-underline-offset:4px}
+.menu a[aria-current="page"]{color:var(--copper-300)}
+.menubtn{display:none;align-items:center;gap:var(--s-2);min-height:var(--tap-min);padding:0 var(--s-4);background:transparent;color:#fff;border:2px solid #8FA0B3;border-radius:var(--r-sm);font:inherit;font-weight:600;font-size:var(--fs-sm);cursor:pointer}
+.menubtn::after{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform var(--t-quick) var(--ease)}
+.menubtn[aria-expanded="true"]::after{transform:rotate(-135deg) translateY(-2px)}
+.top .btn{margin-left:auto}
+@media (min-width:760px){
+  .menu{order:0;flex-basis:auto;margin-left:var(--s-4)}
+  .top .btn{margin-left:0}
+}
+@media (max-width:759px){
+  .menubtn{display:inline-flex}
+  .menu{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;background:var(--navy-950);padding:var(--s-2) var(--pad) var(--s-4);border-top:1px solid #3a4a5a;box-shadow:0 12px 24px rgba(0,0,0,.28)}
+  .menu.open{display:flex}
+  .menu a{font-size:var(--fs-lead);min-height:52px;border-bottom:1px solid #2a3a4a;padding:0}
+  .top{flex-wrap:nowrap}
+  .top .brand small{display:none}
+}
+/* sticky call bar: phones only, hidden near the closing ask so it never covers it */
+.callbar{display:none}
+@media (max-width:759px){
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:15;gap:var(--s-3);padding:var(--s-3) var(--pad) calc(var(--s-3) + env(safe-area-inset-bottom));background:var(--navy-950);box-shadow:0 -6px 18px rgba(0,0,0,.25);transform:translateY(0);transition:transform var(--t-base) var(--ease)}
+  .callbar.away{transform:translateY(110%)}
+  .callbar a{flex:1;display:inline-flex;align-items:center;justify-content:center;min-height:48px;border-radius:var(--r-sm);font-weight:700;text-decoration:none;font-size:var(--fs-sm);text-align:center}
+  .callbar .cb-call{background:var(--cream);color:var(--navy)}
+  .callbar .cb-book{background:transparent;color:#fff;border:2px solid #8FA0B3}
+  body{padding-bottom:76px}
+  html{scroll-padding-bottom:84px}
+}
+@media (prefers-reduced-motion:reduce){.callbar,.menubtn::after{transition:none}}
+/* WCAG 2.2 target size (2.5.8): a link that stands on its own line gets a 24px-tall target */
+main p>a:only-child,main .small a,main .crumbs a{display:inline-block;min-height:24px;padding:2px 0}
+/* WCAG 2.4.11 focus not obscured: the "Skip to content" link must appear above the sticky header */
+.skip{z-index:40!important}
