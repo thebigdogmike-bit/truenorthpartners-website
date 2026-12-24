@@ -3,7 +3,7 @@
 trademark of a law-firm marketing company; replacement names cleared in his screen).
 
 The ONE value lives in _tools/offer-name.txt (a single line). This script rewrites every ad page under
-go/ so the offer appears under exactly that name. Until Mike picks (Tasks row 335) the file keeps today's
+go/ and book/ so the offer appears under exactly that name. Until Mike picks (Tasks row 335) the file keeps today's
 name; the day he picks, change the one line and run this script. Nothing else on the page changes.
 
   python3 _tools/set-offer-name.py          # apply the name in offer-name.txt to every go/ page
@@ -27,11 +27,11 @@ def read_name():
     return v
 
 def go_pages():
-    base = os.path.join(ROOT, "go")
-    for d, _, files in os.walk(base):
-        for f in files:
-            if f.endswith(".html"):
-                yield os.path.join(d, f)
+    for sub in ("go", "book"):   # ad pages + the book QR pages (Ezra's kit, same offer link)
+        for d, _, files in os.walk(os.path.join(ROOT, sub)):
+            for f in files:
+                if f.endswith(".html"):
+                    yield os.path.join(d, f)
 
 def main():
     check = "--check" in sys.argv
