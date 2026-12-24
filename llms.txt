@@ -1,6 +1,6 @@
 # True North Partners AI
 
-> True North Partners AI is a marketing agency based in San Diego County, California. It helps home-improvement companies (home remodelers, ADU builders, landscape design-build firms, pool builders and roofers) turn ad spending into booked appointments and signed jobs, under their own name. People lead the conversations, and results are measured against an agreed baseline. Slogan: "Customers, Not Leads."
+> True North Partners AI is a marketing agency based in San Diego County, California. It helps home-improvement companies (home remodelers, roofers, ADU builders, landscape design-build firms and pool builders) turn ad spending into booked appointments and signed jobs, under their own name. People lead the conversations, and results are measured against an agreed baseline. Slogan: "Customers, Not Leads."
 
 Founder: Michael Hatcher. Contact: (858) 299-7551 · hello@truenorthpartners.ai · Mailing address: 13446 Poway Rd Ste 1037, Poway, CA 92064.
 Name note: True North Partners AI is not affiliated with other firms that use the name "True North Partners".
@@ -8,7 +8,7 @@ Name note: True North Partners AI is not affiliated with other firms that use th
 ## Main pages
 
 - [Home](https://truenorthpartners.ai/): who we help, how it works, about Mike, questions and answers
-- [Who we help](https://truenorthpartners.ai/who-we-help/): home remodelers, ADU builders, landscape design-build firms, pool builders and roofers in San Diego County
+- [Who we help](https://truenorthpartners.ai/who-we-help/): home remodelers, roofers, ADU builders, landscape design-build firms and pool builders in San Diego County
 - [How it works](https://truenorthpartners.ai/how-it-works/): the four steps, how progress is counted against a baseline, and questions about money and measuring
 - [How we work together, and what it costs](https://truenorthpartners.ai/terms.html): current terms and pricing model
 - [Privacy notice](https://truenorthpartners.ai/privacy.html)

@@ -29,7 +29,7 @@ def faq(s):
 
 def services():
     # the five sections of /who-we-help/, named the way the page names who they are for
-    return ["home remodelers", "ADU builders", "landscape design-build firms", "pool builders", "roofers"]
+    return ["home remodelers", "roofers", "ADU builders", "landscape design-build firms", "pool builders"]
 
 def graph(s):
     title = re.search(r"<title>(.*?)</title>", s)[1]
