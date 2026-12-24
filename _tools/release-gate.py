@@ -65,7 +65,7 @@ for p in LEGAL:
 # 2) real share image
 for p in PUBLIC:
     if "share-image_draft" in read(p):
-        block("%s: og:image is still the DRAFT share image (Bezalel's final image + the image diet are pending)" % p)
+        block("%s: og:image is still the DRAFT share image (Bezalel's final share image is pending)" % p)
         break
 
 # 3) banned words, whole site
@@ -142,6 +142,26 @@ for p in PUBLIC + LEGAL:
     s = read(p)
     if "Poway Rd" in s and "Mailing address" not in s:
         block("%s: Poway address not labelled Mailing address (Zenas condition)" % p)
+
+# 7) image/video diet: no big file may ship unless something loads it (old medical-niche stock video must not ride along)
+refs_text = ""
+for d, dirs, files in os.walk(ROOT):
+    dirs[:] = [x for x in dirs if x not in (".git", "media", "fonts")]
+    for f in files:
+        if f.endswith((".html", ".txt", ".js", ".css", ".xml", ".json", ".webmanifest")):
+            refs_text += read(os.path.relpath(os.path.join(d, f), ROOT)) + "\n"
+orphans, total = [], 0
+for d, dirs, files in os.walk(ROOT):
+    dirs[:] = [x for x in dirs if x not in (".git", "_tools")]
+    for f in files:
+        full = os.path.join(d, f)
+        rel = os.path.relpath(full, ROOT)
+        sz = os.path.getsize(full)
+        total += sz
+        if rel.split(os.sep)[0] in ("media", "images") and sz > 200 * 1024 and rel not in refs_text and "/" + rel not in refs_text:
+            orphans.append("%s (%d KB)" % (rel, sz // 1024))
+(block if orphans else ok)("image/video diet: %s" % (("%d file(s) over 200 KB that no page loads: %s" % (len(orphans), "; ".join(orphans[:8]))) if orphans else "every big media file is loaded by a page"))
+(block if total > 8 * 1024 * 1024 else ok)("site weight: %.1f MB of files in the repo (limit 8 MB)" % (total / 1048576))
 
 print("PASSED CHECKS:")
 for x in passes:
