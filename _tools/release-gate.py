@@ -13,10 +13,10 @@ the script lists them, it never deletes someone's pending question.
 import html, os, re, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PUBLIC = ["index.html", "how-it-works/index.html", "who-we-help/index.html"]
+PUBLIC = ["index.html", "how-it-works/index.html", "who-we-help/index.html", "why-leads-dont-become-jobs/index.html"]
 LEGAL = ["terms.html", "privacy.html", "terms-of-use.html", "404.html"]
 SITE = "https://truenorthpartners.ai"
-CANON = {"index.html": SITE + "/", "how-it-works/index.html": SITE + "/how-it-works/", "who-we-help/index.html": SITE + "/who-we-help/"}
+CANON = {"index.html": SITE + "/", "how-it-works/index.html": SITE + "/how-it-works/", "who-we-help/index.html": SITE + "/who-we-help/", "why-leads-dont-become-jobs/index.html": SITE + "/why-leads-dont-become-jobs/"}
 blockers, passes = [], []
 
 
