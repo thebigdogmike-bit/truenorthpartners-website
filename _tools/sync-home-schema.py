@@ -44,7 +44,7 @@ def graph(s):
         "sameAs": ["https://www.linkedin.com/company/true-north-partners-ai",
                    "https://www.facebook.com/truenorthpartnersai",
                    "https://www.youtube.com/channel/UCeWuupchymOjIExn1siajPw"],
-        "address": {"@type": "PostalAddress", "streetAddress": "13446 Poway Rd Ste 1037", "addressLocality": "Poway",
+        "address": {"@type": "PostalAddress", "streetAddress": "13446 Poway Rd #1037", "addressLocality": "Poway",
                     "addressRegion": "CA", "postalCode": "92064", "addressCountry": "US"},
         "areaServed": [{"@type": "AdministrativeArea", "name": "San Diego County, CA"}],
         "founder": {"@id": SITE + "/#michael-hatcher"},
