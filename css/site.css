@@ -44,3 +44,7 @@ main p>a:only-child,main .small a,main .crumbs a{display:inline-block;min-height
 .contact-lines .cl-note{opacity:.9;margin-top:var(--s-1)}
 .contact-lines a{display:inline-block;min-height:24px;padding:4px 2px;font-weight:700}
 .also .contact-lines a{color:var(--navy)}
+
+/* Narrow phones: keep the header button on one line (Nehemiah, 2026-12-24) */
+@media (max-width:420px){.top .btn{white-space:nowrap;padding:var(--s-2) var(--s-3);font-size:var(--fs-sm)}}
+@media (max-width:380px){header.top{gap:var(--s-2)}.top .menubtn{padding:0 var(--s-3)}.top .lock{gap:var(--s-2);font-size:15px;line-height:1.15}.top .lock .cmp{width:34px;height:34px}}

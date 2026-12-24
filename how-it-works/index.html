@@ -30,6 +30,7 @@
 <link rel="stylesheet" href="/css/tokens.css">
 <link rel="stylesheet" href="/css/compass.css">
 <link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/setpiece2.css">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <noscript><style>@media (max-width:759px){.menubtn{display:none}.menu{display:flex;position:static;background:none;box-shadow:none;border:0;padding:0}.menu a{font-size:var(--fs-sm);min-height:44px;border:0}}</style></noscript>
 <style>
@@ -194,6 +195,40 @@ footer p{margin:0}
 </div>
 </section>
 
+<section class="sp2" id="two-reports" aria-labelledby="two-h">
+<div class="wrap">
+<h2 id="two-h">Two ways to read a monthly report</h2>
+<p class="lead">Most marketing reports are full of numbers that move. The question is which numbers. <span class="ok">OK? new section and words (Nehemiah; David to polish, Zenas to check). No figures, no results, no competitor named.</span></p>
+<div class="sp2-tabs" role="tablist" aria-label="Choose a report">
+<button class="sp2-tab" role="tab" id="sp2-t0" aria-controls="sp2-p0" aria-selected="true">A report that counts activity</button>
+<button class="sp2-tab" role="tab" id="sp2-t1" aria-controls="sp2-p1" aria-selected="false" tabindex="-1">A report that counts customers</button>
+</div>
+<div class="sp2-panels">
+<div class="sp2-panel act" id="sp2-p0" role="tabpanel" aria-labelledby="sp2-t0">
+<h3>Activity</h3>
+<div role="img" aria-label="Illustration: four bars for impressions, clicks, followers and rankings, all long, with nothing on a calendar."><ul class="sp2-rows" aria-hidden="true">
+<li><span class="nm">Impressions</span><span class="bar" style="--w:92%"></span></li>
+<li><span class="nm">Clicks</span><span class="bar" style="--w:74%"></span></li>
+<li><span class="nm">Followers</span><span class="bar" style="--w:81%"></span></li>
+<li><span class="nm">Rankings</span><span class="bar" style="--w:66%"></span></li>
+</ul></div>
+<p class="sp2-cap">Busy numbers. They can all go up while the phone stays quiet, so they can’t tell you whether you’re better off.</p>
+</div>
+<div class="sp2-panel res" id="sp2-p1" role="tabpanel" aria-labelledby="sp2-t1">
+<h3>Customers</h3>
+<div role="img" aria-label="Illustration: four steps counted separately: estimates booked, estimates held, jobs won, revenue billed."><ul class="sp2-rows" aria-hidden="true">
+<li><span class="nm">Estimates booked</span><span class="bar" style="--w:100%"></span></li>
+<li><span class="nm">Estimates held</span><span class="bar" style="--w:75%"></span></li>
+<li><span class="nm">Jobs won</span><span class="bar" style="--w:45%"></span></li>
+<li><span class="nm">Revenue billed</span><span class="bar" style="--w:30%"></span></li>
+</ul></div>
+<p class="sp2-cap">Fewer, truer numbers, kept as separate lines, each one closer to your bank account. This is the report we build with you, against a baseline we write down first.</p>
+</div>
+</div>
+<p class="small sp2-note">An illustration of the idea. The bars are not data, not a client result and not a promise.</p>
+</div>
+</section>
+
 <section class="grow" id="growth" aria-labelledby="grow-h">
 <div class="wrap">
 <h2 id="grow-h">How we count progress</h2>
@@ -265,9 +300,10 @@ footer p{margin:0}
 <p>© 2026 True North Partners AI L.L.C.</p>
 </div>
 </footer>
-<div class="callbar" id="callbar"><a class="cb-call" href="tel:+18582997551">Call (858) 299-7551</a><a class="cb-book" href="#contact" data-book>Book a call</a></div>
+<div class="callbar" id="callbar" role="region" aria-label="Call or book"><a class="cb-call" href="tel:+18582997551">Call (858) 299-7551</a><a class="cb-book" href="#contact" data-book>Book a call</a></div>
 <script src="/js/compass.js" defer></script>
 <script src="/js/site.js" defer></script>
+<script src="/js/setpiece2.js" defer></script>
 <script>
 /* Growth-above-baseline scenario. Formulas exactly as in the work order (2026-11-13):
    baseline_customers(t)=C0+s*t; baseline_revenue=that*V; lift(t)=0 for t<=0, u*min(t/r,1) for t>0;
