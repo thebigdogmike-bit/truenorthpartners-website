@@ -185,8 +185,10 @@ footer a{display:inline-block;min-height:24px;padding:2px 0}
     <p class="err" id="e-email"></p>
     <!-- Hidden fields = HighLevel's own UTM template exactly (Caleb decision, handoffs/caleb-to-ezra.md 12/23 11am). -->
     <input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_content"><input type="hidden" name="campaign_id">
+    <!-- Shared Lead event id (Abraham rule 12/24): page and GHL server-side Lead carry the SAME id so Meta counts one. An id only; never name, phone or email. -->
+    <input type="hidden" name="lead_event_id">
     <!-- Consent Line B (Zenas YES 12/23 11:10). Line C texting box HELD until TNP's own number is A2P Verified: do not add. -->
-    <p class="fine">By sending this form, you agree that True North Partners AI LLC may email and call you about your Lead Leak Check request. We don't send text messages from this form. <a href="https://truenorthpartners.ai/privacy.html">Privacy Policy</a></p>
+    <p class="fine">By sending this form, you agree that True North Partners AI LLC may email and call you about your free check request. We don't send text messages from this form. <a href="https://truenorthpartners.ai/privacy.html">Privacy Policy</a></p>
     <button class="btn" type="submit" style="margin-top:12px">Get my free Lead Leak Check</button>
     <p class="status" id="status" role="status" aria-live="polite"></p>
   </form>
@@ -230,9 +232,12 @@ footer a{display:inline-block;min-height:24px;padding:2px 0}
   // server-side (CAPI) event must both carry so Meta merges them (Caleb spec 12/24 section 3). No pixel loaded in this draft.
   // The payload is an allow-list: event name, event id, the 5 UTM keys. NEVER name, phone or email (Zenas 12/24 4:35am).
   function newId(){try{var b=new Uint8Array(8);crypto.getRandomValues(b);return Array.prototype.map.call(b,function(x){return ('0'+x.toString(16)).slice(-2)}).join('');}catch(e){return String(Date.now())+Math.floor(Math.random()*1e6);}}
+  // ONE id per event per browser, remembered, so the id the page fires is the same id the form hands to GHL (hidden field below)
+  // and the server-side (CAPI) Lead carries. Abraham's rule 12/24 12:22PM: Lead = free-check form submit OR booking, whichever is first, once per contact.
+  window.tnpEventId=function(ev){var k='tnp_id_'+ev,v=null;try{v=localStorage.getItem(k);}catch(e){}if(!v){v=ev.toLowerCase()+'_'+newId();try{localStorage.setItem(k,v);}catch(e){}}return v;};
   window.tnpFireOnce=function(ev){
     try{if(localStorage.getItem('tnp_fired_'+ev))return false;localStorage.setItem('tnp_fired_'+ev,'1');}catch(e){}
-    var payload={event_name:ev,event_id:ev.toLowerCase()+'_'+newId()};
+    var payload={event_name:ev,event_id:window.tnpEventId(ev)};
     keys.forEach(function(k){if(utm.get(k))payload[k]=utm.get(k);});
     console.log('[draft tracking] would fire',payload);return payload;
   };
@@ -253,6 +258,7 @@ footer a{display:inline-block;min-height:24px;padding:2px 0}
     if(!setErr('phone',(phone.length===10||(phone.length===11&&phone[0]==='1'))?'':'Please enter a 10-digit phone number.')){ok=false;first=first||'f-phone';}
     if(!setErr('email',/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)?'':'Please enter an email like name@company.com.')){ok=false;first=first||'f-email';}
     if(!ok){document.getElementById(first).focus();return;}
+    form.elements['lead_event_id'].value=window.tnpEventId('Lead'); // id only, no personal data; GHL's server-side Lead must carry this same id
     status.textContent='Sending…';
     // Lead fires ONLY on a confirmed success from the form's destination (Nehemiah fix 6), never on a click.
     // In GHL: Lead = the form's own success event / server-side workflow with an event ID (Caleb card 3).
