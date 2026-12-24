@@ -178,6 +178,17 @@ for d, dirs, files in os.walk(ROOT):
 (block if orphans else ok)("image/video diet: %s" % (("%d file(s) over 200 KB that no page loads: %s" % (len(orphans), "; ".join(orphans[:8]))) if orphans else "every big media file is loaded by a page"))
 (block if total > 8 * 1024 * 1024 else ok)("site weight: %.1f MB of files in the repo (limit 8 MB)" % (total / 1048576))
 
+# 8) offer name: "Lead Leak" is someone else's registered trademark (Zenas 12/24 10:43am). No public page may show it at go-live.
+lead_leak = []
+for d, dirs, files in os.walk(ROOT):
+    dirs[:] = [x for x in dirs if x not in (".git", "_tools", "node_modules")]
+    for f in files:
+        if f.endswith((".html", ".txt", ".xml", ".json")):
+            rel = os.path.relpath(os.path.join(d, f), ROOT)
+            if re.search(r"lead[\s-]*leak", read(rel), re.I):
+                lead_leak.append(rel)
+(block if lead_leak else ok)("offer name: %s" % (("old name 'Lead Leak' still on %s (Mike picks the new one; then run _tools/set-offer-name.py from the ad-page PR)" % ", ".join(lead_leak[:6])) if lead_leak else "no page uses the trademarked 'Lead Leak' name"))
+
 print("PASSED CHECKS:")
 for x in passes:
     print("  ok  ", x)
