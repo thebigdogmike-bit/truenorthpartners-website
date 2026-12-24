@@ -6,10 +6,10 @@
 <!-- DRAFT (Ezra, Plan B v1, 12/23). NOT PUBLISHED. noindex until Mike approves through Abraham. -->
 <meta name="robots" content="noindex, nofollow">
 <title>Booked jobs, not more leads | True North Partners AI</title>
-<meta name="description" content="For San Diego remodelers, roofers and home-service owners: we build the ads, the page and the fast reply that turn calls into estimates on your calendar.">
+<meta name="description" content="For San Diego remodelers: we build the ads, the page and the fast reply that turn calls into estimates on your calendar.">
 <link rel="canonical" href="https://truenorthpartners.ai/go/remodelers/">
 <meta property="og:title" content="You don't need more leads. You need more booked jobs.">
-<meta property="og:description" content="For San Diego remodelers, roofers and home-service owners. Pick a time with Mike.">
+<meta property="og:description" content="For San Diego remodelers. Pick a time with Mike.">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="favicon-32.png" sizes="32x32">
@@ -35,13 +35,14 @@ section{padding:28px 20px;border-bottom:1px solid var(--line)}
 .eyebrow{font-size:15px;font-weight:600;color:var(--copper);margin:0 0 6px;text-transform:none}
 h1{font-size:28px;line-height:1.15;margin:0 0 12px;letter-spacing:-.01em}
 .sub{margin:0 0 6px;color:var(--muted);font-size:17px}
-.nudge{margin:0 0 14px;font-size:15px;font-weight:600}
-.who{display:flex;align-items:center;gap:12px;margin:0 0 16px;font-size:15px;color:var(--muted)}
+.nudge{margin:0 0 12px;font-size:15px;font-weight:600}
+.who{display:flex;align-items:center;gap:12px;margin:0 0 14px;font-size:15px;color:var(--muted)}
 .who img{width:56px;height:56px;border-radius:50%;flex:none;background:#d9cfbc}
 .who b{color:var(--ink);display:block}
 .btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:54px;background:var(--copper);color:#fff;font-weight:700;font-size:18px;border:0;border-radius:10px;text-decoration:none;cursor:pointer;padding:12px 16px}
 .btn:hover{background:#7f4518}
-.alt{display:block;text-align:center;margin:12px 0 8px;font-weight:600;min-height:24px}
+.alt{display:flex;align-items:center;justify-content:center;width:100%;min-height:44px;margin:8px 0 0;padding:6px 8px;font-weight:700;font-size:15px;text-align:center;text-decoration:none;color:var(--copper);background:transparent;border:2px solid var(--copper);border-radius:10px}
+.alt:hover{background:#fff}
 .fine{font-size:13px;color:var(--muted);margin:8px 0 0;line-height:1.4}
 .fine a{padding:5px 0}/* inline link in a sentence: WCAG 2.5.8 inline exception; padding enlarges tap area without breaking line spacing */
 .brand{display:inline-flex;align-items:center;min-height:44px;gap:.35em}
@@ -92,7 +93,7 @@ footer a{display:inline-block;min-height:24px;padding:2px 0}
   <p class="sub">We build the ads, the page and the fast reply that turn calls into estimates on your calendar.</p>
   <p class="nudge">Your phone doesn't wait until you're off the ladder.</p>
   <div class="who"><img src="mike-160.jpg" alt="Mike Hatcher" width="56" height="56"><span><b>Mike Hatcher</b>True North Partners AI</span></div>
-  <a class="btn js-book" href="#booking-link-placeholder" data-track="book">Pick a time with Mike</a>
+  <a class="btn js-book" href="#booking-link-placeholder" data-book data-track="book">Pick a time with Mike</a>
   <a class="alt" href="#leak-check">Or get your free Lead Leak Check</a>
   <!-- Consent Line A: Barnabas draft + Zenas edit 12/23 11:10 (knowledge/barnabas/tnp-landing-consent-lines-DRAFT.md). Mike's OK pending. -->
   <p class="fine">We'll email you a confirmation and a reminder. Someone from True North Partners AI LLC may call you about this appointment. We don't send text messages from this page. <a href="https://truenorthpartners.ai/privacy.html">Privacy Policy</a></p>
@@ -164,7 +165,7 @@ footer a{display:inline-block;min-height:24px;padding:2px 0}
 <section id="close" aria-labelledby="close-h">
   <h2 id="close-h" style="position:absolute;left:-9999px">Pick a time</h2>
   <p>If it doesn't make sense for your business, I'll be the first to say so. Pick a time, and let's talk.</p>
-  <a class="btn js-book" href="#booking-link-placeholder" data-track="book">Pick a time with Mike</a>
+  <a class="btn js-book" href="#booking-link-placeholder" data-book data-track="book">Pick a time with Mike</a>
   <p class="fine">We'll email you a confirmation and a reminder. Someone from True North Partners AI LLC may call you about this appointment. We don't send text messages from this page. <a href="https://truenorthpartners.ai/privacy.html">Privacy Policy</a></p>
 </section>
 
@@ -200,7 +201,7 @@ footer a{display:inline-block;min-height:24px;padding:2px 0}
 
 <nav class="bar" id="bar" aria-label="Quick actions">
   <a class="c" href="tel:+18582997551" data-track="call">Call</a>
-  <a class="b js-book" href="#booking-link-placeholder" data-track="book">Pick a time</a>
+  <a class="b js-book" href="#booking-link-placeholder" data-book data-track="book">Pick a time</a>
 </nav>
 
 <script>
@@ -209,8 +210,8 @@ footer a{display:inline-block;min-height:24px;padding:2px 0}
   // Headline variant for the 5-second test: ?h=a shows H-A (backup). Default H-B.
   var h1=document.getElementById('h1');
   if(q.get('h')==='a'){h1.textContent=h1.getAttribute('data-ha');}
-  // ?shot=1 = 5-second-test screenshot mode: hides the review banner only (what an ad click would show).
-  if(q.get('shot')==='1'){var d=document.querySelector('.draft');if(d)d.style.display='none';}
+  // ?shot=1 = 5-second-test screenshot mode: hides the review banner and the yellow video note (Caleb 12/24: no brackets in the test). Test screens only.
+  if(q.get('shot')==='1'){var d=document.querySelector('.draft');if(d)d.style.display='none';document.querySelectorAll('.video .note').forEach(function(n){n.style.display='none';});}
   // Niche swap: WHITELIST only (Nehemiah fix 3). Anything else = default eyebrow. Never write visitor text into the page.
   var NICHES={remodelers:'remodelers',roofers:'roofers',hvac:'HVAC companies',plumbers:'plumbers',electricians:'electricians',painters:'painters',landscapers:'landscapers'};
   var n=(q.get('n')||'').toLowerCase();
@@ -219,14 +220,21 @@ footer a{display:inline-block;min-height:24px;padding:2px 0}
   var keys=['utm_source','utm_medium','utm_campaign','utm_content','campaign_id'];
   var utm=new URLSearchParams();
   keys.forEach(function(k){var v=q.get(k);if(v){utm.set(k,v.slice(0,100));var f=document.querySelector('input[name='+k+']');if(f)f.value=v.slice(0,100);}});
-  var BOOKING_URL=''; // PLACEHOLDER: Abraham gives the real GHL calendar link after Mike's Google Calendar is set as a conflict calendar.
-  document.querySelectorAll('.js-book').forEach(function(a){
-    if(BOOKING_URL){var u=new URL(BOOKING_URL);utm.forEach(function(v,k){u.searchParams.set(k,v)});a.href=u.toString();}
+  // ONE booking address for the whole site: Nehemiah's _tools/set-book-url.py writes it into every <a data-book>.
+  // This page never hard-codes it. At load we only ADD the UTM keys to a real https link (placeholder links are left alone).
+  document.querySelectorAll('a[data-book]').forEach(function(a){
+    var h=a.getAttribute('href')||'';
+    if(/^https:\/\//.test(h)){try{var u=new URL(h);utm.forEach(function(v,k){u.searchParams.set(k,v)});a.href=u.toString();}catch(e){}}
   });
-  // Tracking stub: each event fires ONCE per browser (Lead, Schedule). No pixel loaded in this draft.
+  // Tracking stub: each event fires ONCE per browser (Lead, Schedule), with ONE event ID that the browser pixel and the
+  // server-side (CAPI) event must both carry so Meta merges them (Caleb spec 12/24 section 3). No pixel loaded in this draft.
+  // The payload is an allow-list: event name, event id, the 5 UTM keys. NEVER name, phone or email (Zenas 12/24 4:35am).
+  function newId(){try{var b=new Uint8Array(8);crypto.getRandomValues(b);return Array.prototype.map.call(b,function(x){return ('0'+x.toString(16)).slice(-2)}).join('');}catch(e){return String(Date.now())+Math.floor(Math.random()*1e6);}}
   window.tnpFireOnce=function(ev){
     try{if(localStorage.getItem('tnp_fired_'+ev))return false;localStorage.setItem('tnp_fired_'+ev,'1');}catch(e){}
-    console.log('[draft tracking] would fire',ev,Object.fromEntries(utm));return true;
+    var payload={event_name:ev,event_id:ev.toLowerCase()+'_'+newId()};
+    keys.forEach(function(k){if(utm.get(k))payload[k]=utm.get(k);});
+    console.log('[draft tracking] would fire',payload);return payload;
   };
   // Sticky bar slides away at the closing ask so it never covers the button or the form.
   var bar=document.getElementById('bar');
