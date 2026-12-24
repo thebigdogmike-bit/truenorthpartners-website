@@ -9,7 +9,7 @@ if(b&&m){
   m.addEventListener('click',function(e){if(e.target.tagName==='A')set(false)});
   d.addEventListener('click',function(e){if(m.classList.contains('open')&&!m.contains(e.target)&&!b.contains(e.target))set(false)});
 }
-var bar=d.getElementById('callbar'),end=d.getElementById('talk')||d.querySelector('footer');
+var bar=d.getElementById('callbar'),end=d.getElementById('contact')||d.getElementById('talk')||d.querySelector('footer');
 if(bar&&end&&'IntersectionObserver' in window){
   new IntersectionObserver(function(es){bar.classList.toggle('away',es[0].isIntersecting)},{threshold:.15}).observe(end);
 }

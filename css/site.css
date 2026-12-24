@@ -37,3 +37,10 @@
 main p>a:only-child,main .small a,main .crumbs a{display:inline-block;min-height:24px;padding:2px 0}
 /* WCAG 2.4.11 focus not obscured: the "Skip to content" link must appear above the sticky header */
 .skip{z-index:40!important}
+/* Contact block (booking fallback): phone and email always visible beside the main button */
+#contact{scroll-margin-top:72px}
+.contact-lines{margin-top:var(--s-4);font-size:var(--fs-sm)}
+.contact-lines span{display:block}
+.contact-lines .cl-note{opacity:.9;margin-top:var(--s-1)}
+.contact-lines a{display:inline-block;min-height:24px;padding:4px 2px;font-weight:700}
+.also .contact-lines a{color:var(--navy)}

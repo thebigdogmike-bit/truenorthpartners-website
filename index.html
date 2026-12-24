@@ -1,26 +1,125 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>True North Partners AI | Customers, Not Leads.</title>
-<meta name="description" content="AI marketing and follow-up for San Diego plastic surgeons, orthodontists, fertility clinics, roofers, solar and pool builders. Customers, not leads.">
-<meta name="theme-color" content="#1D2B3A">
+<meta name="description" content="True North Partners AI: San Diego County marketing for home remodelers, ADU, landscape and pool builders and roofers. Booked appointments, not phone numbers.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://truenorthpartners.ai/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://truenorthpartners.ai/">
 <meta property="og:site_name" content="True North Partners AI">
 <meta property="og:title" content="True North Partners AI | Customers, Not Leads.">
-<meta property="og:description" content="AI-assisted marketing and follow-up for San Diego businesses. People lead the conversations; results are measured against an agreed baseline.">
+<meta property="og:description" content="True North Partners AI: San Diego County marketing for home remodelers, ADU, landscape and pool builders and roofers. Booked appointments, not phone numbers.">
 <meta property="og:image" content="https://truenorthpartners.ai/media/share-image_draft_1200x630.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="A still from the True North Partners AI film: points travelling along a rising path toward an arrow.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://truenorthpartners.ai/">
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<script type="application/ld+json">
+
+<!-- DRAFT v2 homepage (Nehemiah, 2026-12-18). Review preview only: not linked from the live site, noindex.
+     Copy: David's Website Drafts Pack v1 (12/14); "What you get" = Mike's approved 12/8 wording (Tasks 122); other sections from the live site. Items marked "OK?" wait on Mike/David.
+     Look: Mood A "Quiet Compass" + type C (Fraunces/Figtree) = Nehemiah's recommendation, pending Mike's pick.
+     Motion: CSS only for now. GSAP Compass Thread comes after launch fixes, per Mike's 12/11 approval. -->
+<link rel="preload" href="/fonts/fraunces-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/tokens.css">
+<link rel="stylesheet" href="/css/compass.css">
+<link rel="stylesheet" href="/css/site.css">
+<noscript><style>@media (max-width:759px){.menubtn{display:none}.menu{display:flex;position:static;background:none;box-shadow:none;border:0;padding:0}.menu a{font-size:var(--fs-sm);min-height:44px;border:0}}</style></noscript>
+<link rel="stylesheet" href="/css/setpiece1.css">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--font-text);font-size:var(--fs-body);line-height:var(--lh-body);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--font-display);color:var(--navy);line-height:var(--lh-head);font-weight:600;margin:0 0 var(--s-4)}
+h1{font-size:var(--fs-h1)}h2{font-size:var(--fs-h2)}h3{font-size:var(--fs-h3)}
+p{margin:0 0 var(--s-4);max-width:var(--measure)}
+a{color:var(--copper-700)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 var(--pad)}
+section{padding:var(--s-9) 0}
+.skip{position:absolute;left:-999px;top:0;background:var(--navy);color:#fff;padding:var(--s-3) var(--s-4);z-index:9}
+.skip:focus{left:var(--s-4)}
+.draftbar{background:#FFF4C2;color:#3a2f00;font-size:var(--fs-xs);text-align:center;padding:var(--s-2) var(--pad)}
+.ok{background:#FFF4C2;color:#3a2f00;font-family:var(--font-text);font-size:var(--fs-xs);font-weight:600;padding:2px 6px;border-radius:4px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:var(--s-4);padding:var(--s-4) var(--pad);background:var(--navy)}
+.brand{color:#fff;text-decoration:none;font-weight:600;line-height:1.2}
+.brand small{display:block;color:var(--copper-300);font-weight:500;font-size:var(--fs-xs)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:var(--tap-min);padding:var(--s-3) var(--s-5);border-radius:var(--r-sm);font-weight:600;text-decoration:none;background:var(--navy);color:#fff;white-space:nowrap;transition:transform var(--t-quick) var(--ease)}
+.btn:hover{transform:translateY(-1px)}
+.on-navy .btn,.top .btn{background:var(--cream);color:var(--navy)}
+.on-navy{background:var(--navy);color:#E8ECF0}
+.on-navy h1,.on-navy h2,.on-navy h3{color:#fff}
+.on-navy a:not(.btn){color:var(--copper-300)}
+/* hero */
+.hero{padding:var(--s-9) 0 var(--s-8)}
+.hero .wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:var(--s-7);align-items:center}
+.hero .lead{font-size:var(--fs-lead);max-width:30em}
+.hero .mark{width:min(320px,70vw);justify-self:center;background:var(--cream);border-radius:50%;padding:var(--s-5)}
+.hero .mark img{display:block;width:100%;height:auto;animation:settle 1.6s var(--ease) both}
+@keyframes settle{0%{transform:rotate(-28deg)}55%{transform:rotate(9deg)}80%{transform:rotate(-3deg)}100%{transform:rotate(0)}}
+.note{font-size:var(--fs-sm);opacity:.9;margin-top:var(--s-3)}
+.whowhere{background:var(--soft);padding:var(--s-6) 0}
+.whowhere p{max-width:52em;margin:0;font-size:var(--fs-sm)}
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s-5);margin-top:var(--s-6)}
+.card{background:#fff;border-radius:var(--r-md);padding:var(--s-6);border-top:4px solid var(--copper);display:flex;flex-direction:column}
+.card h3{font-size:24px}
+.card p{font-size:var(--fs-sm);flex:1}
+.card .tag{font-size:var(--fs-xs);color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-bottom:var(--s-2)}
+.card a{font-weight:600;font-size:var(--fs-sm);min-height:var(--tap-min);display:inline-flex;align-items:center}
+/* them vs us */
+.tvu{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--s-5) var(--s-7);margin:var(--s-6) 0}
+.tvu div{border-left:3px solid var(--copper-300);padding-left:var(--s-5)}
+.tvu q{display:block;font-family:var(--font-display);font-size:22px;color:#fff;margin-bottom:var(--s-2);quotes:"\201C" "\201D"}
+.tvu p{font-size:var(--fs-sm);margin:0}
+/* route */
+.route{list-style:none;counter-reset:r;margin:var(--s-6) 0 0;padding:0;position:relative}
+.route::before{content:"";position:absolute;left:23px;top:8px;bottom:8px;width:2px;background:repeating-linear-gradient(var(--copper) 0 8px,transparent 8px 14px)}
+.route li{counter-increment:r;position:relative;padding:0 0 var(--s-6) 72px}
+.route li::before{content:counter(r);position:absolute;left:0;top:0;width:48px;height:48px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:var(--font-display);font-size:22px}
+.route li.h::before{background:var(--copper-700)}
+.route b{display:block;color:var(--navy);font-size:var(--fs-lead)}
+.route small{color:var(--muted);font-size:var(--fs-sm)}
+.quiet{background:#fff;border-radius:var(--r-md);padding:var(--s-6);margin-top:var(--s-6)}
+.quiet ul{margin:0 0 var(--s-4);padding-left:1.2em}
+/* about */
+.about .wrap{display:grid;grid-template-columns:1fr 1.5fr;gap:var(--s-7);align-items:start}
+.about figure{margin:0}
+.about img{width:100%;height:auto;border-radius:var(--r-md);display:block}
+.about figcaption{font-size:var(--fs-sm);margin-top:var(--s-3)}
+.small{font-size:var(--fs-xs);color:var(--muted)}
+/* get */
+.gl{list-style:none;padding:0;margin:var(--s-6) 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:var(--s-4)}
+.gl li{background:var(--soft);border-radius:var(--r-md);padding:var(--s-5);font-size:var(--fs-sm)}
+.gl li::before{content:"";display:block;width:24px;height:3px;background:var(--copper);margin-bottom:var(--s-3)}
+/* progress */
+.pledge{font-family:var(--font-display);font-size:var(--fs-h3);color:#fff;max-width:28em;margin:var(--s-6) 0 var(--s-4)}
+/* faq */
+details{border-bottom:1px solid var(--soft);padding:var(--s-4) 0}
+summary{cursor:pointer;font-weight:600;color:var(--navy);min-height:var(--tap-min);display:flex;align-items:center;font-size:var(--fs-lead)}
+details p{margin:var(--s-3) 0 0}
+.close{text-align:center}
+.close p,.close h2{margin-left:auto;margin-right:auto}
+footer{padding:var(--s-7) 0;background:var(--navy-950);color:#C9D1D9;font-size:var(--fs-sm)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:var(--s-5) var(--s-8)}
+footer a{color:var(--copper-300);display:inline-block;padding:3px 0}
+footer p{margin:0}
+@media (max-width:860px){
+ .btn{white-space:normal;text-align:center}
+ .hero .wrap,.about .wrap{grid-template-columns:minmax(0,1fr)}
+ .hero{padding:var(--s-6) 0 var(--s-7)}
+ .hero .wrap{gap:var(--s-5)}
+ .hero .mark{order:-1;width:96px;padding:var(--s-3);justify-self:start}
+ .grid{grid-template-columns:1fr}
+ .tvu{grid-template-columns:1fr}
+ section{padding:var(--s-8) 0}
+}
+@media (prefers-reduced-motion:reduce){.hero .mark img{animation:none}.btn{transition:none}}
+</style>
+<script type="application/ld+json" id="ld-home">
 {
  "@context": "https://schema.org",
  "@graph": [
@@ -30,7 +129,7 @@
    "name": "True North Partners AI",
    "legalName": "True North Partners AI L.L.C.",
    "slogan": "Customers, Not Leads.",
-   "description": "True North Partners AI is a marketing agency based in San Diego County, California. It provides AI-assisted marketing and follow-up for plastic surgery, orthodontic and fertility practices and for roofing, solar and pool companies, with people leading the conversations and results measured against an agreed baseline.",
+   "description": "True North Partners AI: San Diego County marketing for home remodelers, ADU, landscape and pool builders and roofers. Booked appointments, not phone numbers.",
    "url": "https://truenorthpartners.ai/",
    "logo": "https://truenorthpartners.ai/images/logo-mark-512.png",
    "image": "https://truenorthpartners.ai/images/logo-mark-512.png",
@@ -53,19 +152,6 @@
    "founder": {
     "@id": "https://truenorthpartners.ai/#michael-hatcher"
    },
-   "knowsAbout": [
-    "Lead generation",
-    "Appointment setting",
-    "Speed to lead",
-    "AI-assisted marketing",
-    "Customer follow-up",
-    "Marketing for plastic surgeons",
-    "Marketing for orthodontists",
-    "Marketing for fertility clinics",
-    "Roofing marketing",
-    "Solar marketing",
-    "Pool builder marketing"
-   ],
    "contactPoint": {
     "@type": "ContactPoint",
     "contactType": "sales",
@@ -81,37 +167,56 @@
      {
       "@type": "Offer",
       "itemOffered": {
-       "@id": "https://truenorthpartners.ai/#service-plastic-surgery"
+       "@type": "Service",
+       "name": "Marketing and booked appointments for home remodelers",
+       "provider": {
+        "@id": "https://truenorthpartners.ai/#organization"
+       },
+       "areaServed": "San Diego County, CA"
       }
      },
      {
       "@type": "Offer",
       "itemOffered": {
-       "@id": "https://truenorthpartners.ai/#service-orthodontics"
+       "@type": "Service",
+       "name": "Marketing and booked appointments for ADU builders",
+       "provider": {
+        "@id": "https://truenorthpartners.ai/#organization"
+       },
+       "areaServed": "San Diego County, CA"
       }
      },
      {
       "@type": "Offer",
       "itemOffered": {
-       "@id": "https://truenorthpartners.ai/#service-fertility"
+       "@type": "Service",
+       "name": "Marketing and booked appointments for landscape design-build firms",
+       "provider": {
+        "@id": "https://truenorthpartners.ai/#organization"
+       },
+       "areaServed": "San Diego County, CA"
       }
      },
      {
       "@type": "Offer",
       "itemOffered": {
-       "@id": "https://truenorthpartners.ai/#service-roofing"
+       "@type": "Service",
+       "name": "Marketing and booked appointments for pool builders",
+       "provider": {
+        "@id": "https://truenorthpartners.ai/#organization"
+       },
+       "areaServed": "San Diego County, CA"
       }
      },
      {
       "@type": "Offer",
       "itemOffered": {
-       "@id": "https://truenorthpartners.ai/#service-solar"
-      }
-     },
-     {
-      "@type": "Offer",
-      "itemOffered": {
-       "@id": "https://truenorthpartners.ai/#service-pools"
+       "@type": "Service",
+       "name": "Marketing and booked appointments for roofers",
+       "provider": {
+        "@id": "https://truenorthpartners.ai/#organization"
+       },
+       "areaServed": "San Diego County, CA"
       }
      }
     ]
@@ -127,8 +232,7 @@
    "worksFor": {
     "@id": "https://truenorthpartners.ai/#organization"
    },
-   "image": "https://truenorthpartners.ai/images/michael-hatcher.jpg",
-   "description": "Founder of True North Partners AI. He launched a computer business in 1999 and later built his own mortgage banking company, advertising on the radio."
+   "image": "https://truenorthpartners.ai/images/michael-hatcher.jpg"
   },
   {
    "@type": "WebSite",
@@ -151,860 +255,303 @@
    "about": {
     "@id": "https://truenorthpartners.ai/#organization"
    },
-   "primaryImageOfPage": "https://truenorthpartners.ai/images/hero-poster.jpg",
    "inLanguage": "en-US"
   },
   {
-   "@type": "Service",
-   "@id": "https://truenorthpartners.ai/#service-plastic-surgery",
-   "name": "Marketing and enquiry follow-up for plastic surgery practices",
-   "serviceType": "Marketing and customer follow-up",
-   "description": "AI-assisted marketing and enquiry follow-up for plastic surgery practices in San Diego County, with people leading the conversations.",
-   "provider": {
-    "@id": "https://truenorthpartners.ai/#organization"
-   },
-   "areaServed": [
+   "@type": "FAQPage",
+   "@id": "https://truenorthpartners.ai/#faq",
+   "mainEntity": [
     {
-     "@type": "AdministrativeArea",
-     "name": "San Diego County, CA"
-    }
-   ],
-   "audience": {
-    "@type": "BusinessAudience",
-    "name": "Plastic surgery practices"
-   }
-  },
-  {
-   "@type": "Service",
-   "@id": "https://truenorthpartners.ai/#service-orthodontics",
-   "name": "Marketing and enquiry follow-up for orthodontic practices",
-   "serviceType": "Marketing and customer follow-up",
-   "description": "AI-assisted marketing and enquiry follow-up for orthodontic practices in San Diego County, with people leading the conversations.",
-   "provider": {
-    "@id": "https://truenorthpartners.ai/#organization"
-   },
-   "areaServed": [
+     "@type": "Question",
+     "name": "What is True North Partners AI?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "True North Partners AI is a marketing agency based in San Diego County, run by me, Mike Hatcher. We use AI-assisted advertising and fast follow-up to help home remodelers, ADU builders, landscape design-build firms, pool builders and roofers turn ad money into booked appointments and paying customers. Customers, not leads."
+     }
+    },
     {
-     "@type": "AdministrativeArea",
-     "name": "San Diego County, CA"
-    }
-   ],
-   "audience": {
-    "@type": "BusinessAudience",
-    "name": "Orthodontic practices"
-   }
-  },
-  {
-   "@type": "Service",
-   "@id": "https://truenorthpartners.ai/#service-fertility",
-   "name": "Marketing and enquiry follow-up for fertility clinics",
-   "serviceType": "Marketing and customer follow-up",
-   "description": "AI-assisted marketing and enquiry follow-up for fertility clinics in San Diego County, with people leading the conversations.",
-   "provider": {
-    "@id": "https://truenorthpartners.ai/#organization"
-   },
-   "areaServed": [
+     "@type": "Question",
+     "name": "Who do you work with?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Home-improvement businesses in San Diego County: home remodelers, ADU builders, landscape design-build firms, pool builders and roofers. Most are established and already advertising, and they want more of that money to turn into customers. We take a few other trades each year when the fit is right, and we only take on clients we believe we can help."
+     }
+    },
     {
-     "@type": "AdministrativeArea",
-     "name": "San Diego County, CA"
-    }
-   ],
-   "audience": {
-    "@type": "BusinessAudience",
-    "name": "Fertility clinics"
-   }
-  },
-  {
-   "@type": "Service",
-   "@id": "https://truenorthpartners.ai/#service-roofing",
-   "name": "Marketing and follow-up for roofing companies",
-   "serviceType": "Marketing and customer follow-up",
-   "description": "AI-assisted marketing and follow-up for roofing companies in San Diego County, with people leading the conversations and results measured against an agreed baseline.",
-   "provider": {
-    "@id": "https://truenorthpartners.ai/#organization"
-   },
-   "areaServed": [
+     "@type": "Question",
+     "name": "Where are you located, and what areas do you serve?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We’re based in San Diego County. Our mailing address is 13446 Poway Rd, Suite 1037, Poway, CA 92064. We like to meet clients face to face, so we come to you, and we serve businesses across San Diego County first. Orange County, Los Angeles and the Inland Empire come next."
+     }
+    },
     {
-     "@type": "AdministrativeArea",
-     "name": "San Diego County, CA"
-    }
-   ],
-   "audience": {
-    "@type": "BusinessAudience",
-    "name": "Roofing companies"
-   }
-  },
-  {
-   "@type": "Service",
-   "@id": "https://truenorthpartners.ai/#service-solar",
-   "name": "Marketing and follow-up for solar installers",
-   "serviceType": "Marketing and customer follow-up",
-   "description": "AI-assisted marketing and follow-up for solar installers in San Diego County, with people leading the conversations and results measured against an agreed baseline.",
-   "provider": {
-    "@id": "https://truenorthpartners.ai/#organization"
-   },
-   "areaServed": [
+     "@type": "Question",
+     "name": "Do you sell leads?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. We run your advertising and follow-up under your business name, so the people who respond are yours alone. We never sell them or send them to a competitor. What we count is booked appointments, customers and revenue, not a pile of phone numbers, because an inquiry is only a start."
+     }
+    },
     {
-     "@type": "AdministrativeArea",
-     "name": "San Diego County, CA"
-    }
-   ],
-   "audience": {
-    "@type": "BusinessAudience",
-    "name": "Solar installers"
-   }
-  },
-  {
-   "@type": "Service",
-   "@id": "https://truenorthpartners.ai/#service-pools",
-   "name": "Marketing and follow-up for pool installation companies",
-   "serviceType": "Marketing and customer follow-up",
-   "description": "AI-assisted marketing and follow-up for pool installation companies in San Diego County, with people leading the conversations and results measured against an agreed baseline.",
-   "provider": {
-    "@id": "https://truenorthpartners.ai/#organization"
-   },
-   "areaServed": [
+     "@type": "Question",
+     "name": "How is this different from a lead marketplace?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A lead marketplace charges you per lead, and the same person can be sent to several businesses at once. We don’t charge per lead, and the people who answer your ads are never shared. Your ads run under your own name, and the appointment goes on your calendar."
+     }
+    },
     {
-     "@type": "AdministrativeArea",
-     "name": "San Diego County, CA"
+     "@type": "Question",
+     "name": "How do you get paid?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We start with a 60-day startup at $2,000 a month. After that, part of our pay depends on your growth above a baseline we agree on together: 20% of the additional revenue, and the other 80% stays in your business. If you don’t grow above your baseline, we don’t earn a growth share."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens if my revenue doesn’t go up?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "After the startup, if there’s no growth above your baseline, we don’t earn a growth share. The startup fee still applies, and I’ll tell you that up front. If results disappoint, we sit down together, go through the numbers and find where things stalled. I can’t promise growth, and I won’t. But I won’t dress up activity and call it success."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do you guarantee results?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. I can’t promise growth, and I won’t. What we do instead is share the risk: after the 60-day startup, part of our pay depends on growth above your baseline. And you’ll see the same numbers we see, on a dashboard you can check from your phone."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do you measure the growth?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Before we start, we write down your baseline: your current revenue and its normal pattern, seasons included. Then we count new business above that line, using a method we both sign off on. Inquiries, appointments, paying customers and billed revenue are different numbers, and we keep them separate. That way nobody argues later about what counts."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How will I know how it’s going?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You’ll have a dashboard you can check on your phone. Once a month we sit down together, over lunch if you like, and go through it: how many people reached out, how many booked, how many showed up and how many became customers. Most people just carry it around in their head. I prefer a dashboard approach."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I have to understand AI to work with you?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. You know your business and your customers, and that’s the hard part. We bring the AI tools and the people who run them. You tell us what a good customer looks like and make sure the work sounds like you. Nothing runs under your name until you’ve said yes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there a long contract or a cancellation fee?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No long contract. Either of us can end it with 30 days’ notice, and your written agreement spells out exactly how. If it isn’t working for both of us, we shake hands and go our separate ways, and nobody has to call a lawyer to do it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is my ad budget included?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Your ad budget is separate, and you set it. You pay Google and Meta directly, in your own accounts, so you can always see exactly what was spent. Our startup fee and our share of the growth are the only things you pay us. Your written agreement spells out both."
+     }
     }
-   ],
-   "audience": {
-    "@type": "BusinessAudience",
-    "name": "Pool builders"
-   }
+   ]
   }
  ]
 }
 </script>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "FAQPage",
- "mainEntity": [
-  {
-   "@type": "Question",
-   "name": "Do I have to understand AI to work with you?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "No. You bring the knowledge of your business, your customers and what a good outcome looks like. I help turn that knowledge into useful AI-assisted work. You still need to tell me what matters and check that the work represents your business accurately; you do not need to become an AI specialist."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "What does True North Partners AI do, and what do I do?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "My role is to help improve the marketing, answers and follow-up that bring suitable customers toward your business. Your role is to provide the business knowledge, deliver the service and take part in the human conversations that turn interest into trust. AI can help prepare and organize the work; it does not remove the need for a capable person to handle the customer relationship."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Why do you say “Customers, Not Leads”?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "An enquiry is a beginning, not a finished business result. I want to understand what happens after someone raises a hand: whether the conversation takes place, whether the customer is a good fit and whether new business is actually won. Leads still matter, but counting them alone does not tell us whether your investment is working."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "How do you measure additional revenue?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "We begin with an agreed baseline for the business’s existing revenue and expected trend. Then we examine the new business above that baseline, using the reporting and counting method we agree together. Enquiries, appointments, paying customers and billed revenue are different measures; a before-and-after increase by itself is not proof that AI caused it."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "What happens if there is no growth, or results fall?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "After the 60-day startup, we don’t earn a growth share when there is no additional revenue above the agreed baseline. The startup fee is separate. If results disappoint, the useful next step is to examine the work and the numbers together—what changed, what reached customers, and where the process stalled—rather than disguise activity as success."
-   }
-  }
- ]
-}
-</script>
-
-<style>
-:root{--navy:#1D2B3A;--copper:#B8692F;--cream:#F5F0E6;--ink:#33414F;--soft:#E9E2D4;--pad:clamp(20px,5vw,64px)}
-*{box-sizing:border-box}
-body{margin:0;font-family:"Avenir Next",Avenir,"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:500;color:var(--ink);background:var(--cream);-webkit-font-smoothing:antialiased}
-.bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px var(--pad);background:var(--cream)}
-.bar svg{width:clamp(176px,22vw,240px);height:auto;display:block}
-.bar nav{display:flex;gap:28px;align-items:center;font-size:15px}
-.bar nav a{color:var(--navy);text-decoration:none}
-.btn{display:inline-block;padding:16px 28px;border-radius:6px;font-weight:600;font-size:17px;text-decoration:none;text-align:center}
-.bar nav a.btn{padding:10px 18px;font-size:14px;background:var(--navy);color:#fff}
-.hero{position:relative;isolation:isolate;background:#1B2836;color:#fff;min-height:calc(100vh - 76px);min-height:calc(100svh - 76px);display:flex;flex-direction:column;justify-content:center;padding:clamp(28px,6vh,72px) var(--pad);overflow:hidden}
-.film{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:58% 50%;z-index:-2;background:#1B2836}
-.hero:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgba(23,34,47,.97) 0%,rgba(23,34,47,.95) 34%,rgba(23,34,47,.8) 42%,rgba(23,34,47,.25) 50%,rgba(23,34,47,0) 56%),linear-gradient(180deg,rgba(17,27,38,0) 72%,rgba(17,27,38,.5) 100%)}
-.copy{max-width:min(43vw,640px)}
-.say{transition:opacity .8s ease}
-.say.out{opacity:0}
-.hero h1{font-size:clamp(32px,4.2vw,58px);line-height:1.1;font-weight:600;margin:0 0 22px;letter-spacing:-.01em}
-.rule{width:56px;height:3px;background:#D98A4E;margin:0 0 24px;transform-origin:left center}
-.hero p{font-size:clamp(18px,2vw,27px);line-height:1.4;color:var(--cream);margin:0 0 6px;max-width:24em}
-.act{margin-top:clamp(20px,4vh,40px)}
-.hero p.c{font-weight:600;color:var(--soft);font-size:clamp(14px,1.25vw,16px);margin:0 0 20px;max-width:none}
-.hero .btn{background:var(--cream);color:var(--navy)}
-/* words read on one at a time; without JavaScript they are simply all there */
-/* 12/14: the headline and subline show at first paint (they used to wait 3-8 s for the film); motion stays in the film and banner only */
-.js .say .w{display:inline-block;opacity:1;transform:none;filter:none}
-.js .say .w.on{opacity:1;transform:none;filter:none}
-.js .rule{transform:scaleX(0);transition:transform .8s cubic-bezier(.2,.7,.2,1)}
-.js .rule.on{transform:none}
-.js .act{animation:rise 1.1s ease .3s both}
-@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-/* the logo banner: a cream band that crosses the film after the words clear; the 04A logo inside is unchanged */
-.ban{position:absolute;z-index:1;left:0;right:0;top:46%;height:clamp(150px,27vh,236px);transform:translateY(-50%);background:var(--cream);display:flex;align-items:center;justify-content:center;box-shadow:0 22px 70px rgba(0,0,0,.4);clip-path:inset(-90px 100% -90px 0);transition:clip-path 1s cubic-bezier(.7,0,.2,1);pointer-events:none}
-.ban.on{clip-path:inset(-90px 0 -90px 0)}
-.ban.gone{clip-path:inset(-90px 0 -90px 100%)}
-.ban svg{display:block;width:min(74vw,620px);height:auto;opacity:0;transform:translateX(-18px);transition:opacity .5s ease,transform .5s ease}
-.ban.on svg{opacity:1;transform:none;transition:opacity .7s ease .45s,transform .9s cubic-bezier(.2,.7,.2,1) .45s}
-.pause{position:absolute;right:var(--pad);bottom:16px;z-index:2;font:inherit;font-size:14px;color:var(--soft);background:rgba(17,27,38,.45);border:1px solid rgba(255,255,255,.3);border-radius:20px;padding:7px 14px;cursor:pointer}
-/* still state: reduced-motion setting or the Pause button. The whole message stays readable and nothing moves */
-.js .hero.still .say{opacity:1}
-.js .hero.still .say .w{opacity:1;transform:none;filter:none;transition:none}
-.js .hero.still .rule{transform:none}
-.hero.still .ban{display:none}
-section{padding:clamp(56px,9vw,112px) var(--pad)}
-h2{font-size:clamp(28px,3.6vw,44px);line-height:1.15;color:var(--navy);font-weight:600;margin:0 0 18px;letter-spacing:-.005em}
-.lead{font-size:clamp(17px,1.6vw,21px);line-height:1.5;max-width:36em;margin:0}
-.work{background:var(--cream)}
-.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:0 0 28px}
-.card{background:#fff;border-radius:12px;padding:26px 26px 30px;font-size:clamp(18px,1.7vw,22px);line-height:1.3;font-weight:600;color:var(--navy);box-shadow:0 1px 0 #e4dac8}
-.card i{display:block;width:0;height:0;border-left:11px solid transparent;border-right:11px solid transparent;border-bottom:19px solid var(--copper);margin:0 0 18px}
-.steps{background:#fff}
-.track{position:relative;margin:44px 0 0;padding:34px 0 0}
-.track:before{content:"";position:absolute;left:12.5%;right:12.5%;top:9px;height:2px;background:repeating-linear-gradient(90deg,var(--copper) 0 4px,transparent 4px 12px)}
-.dot{position:absolute;top:0;left:12.5%;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:var(--copper);box-shadow:0 0 0 6px rgba(184,105,47,.18)}
-.track ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:s}
-.track li{counter-increment:s;text-align:center;font-size:clamp(15px,1.3vw,18px);line-height:1.35;color:var(--navy);padding:0 6px}
-.track li:before{content:counter(s);display:block;font-weight:700;color:var(--copper);font-size:15px;margin:0 0 6px}
-.track li.h{font-weight:600}
-.close{background:var(--navy);color:var(--soft);text-align:center}
-.close h2{color:#fff;max-width:22em;margin:0 auto 26px;font-size:clamp(22px,2.6vw,32px);line-height:1.3;font-weight:500}
-.close .btn{background:var(--cream);color:var(--navy)}
-.me{margin:0 auto 30px;text-align:center}
-.me img{display:block;width:clamp(136px,14vw,176px);height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:50%;margin:0 auto 16px;box-shadow:0 0 0 3px var(--cream),0 16px 44px rgba(0,0,0,.45)}
-.me figcaption{font-size:14px;line-height:1.4;color:var(--soft)}
-.me b{display:block;color:#fff;font-size:19px;font-weight:600}
-footer{padding:18px var(--pad);font-size:14px;line-height:1.5;color:#6a7480;background:var(--cream)}
-footer p{margin:0;max-width:36em}
-.niches{background:var(--cream)}
-.nw{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(280px,1fr);gap:22px;margin-top:26px;align-items:start}
-.reel{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#0f1822}
-.reel video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .9s ease}
-.reel video.on{opacity:1}
-.reel:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,24,34,.4) 0%,rgba(15,24,34,0) 28%,rgba(15,24,34,0) 52%,rgba(15,24,34,.82) 100%);pointer-events:none}
-.bars{position:absolute;z-index:2;left:16px;right:16px;top:12px;display:flex;gap:6px}
-.bars button{flex:1;padding:6px 0;border:0;background:none;cursor:pointer}
-.bars button i{display:block;height:4px;border-radius:2px;background:rgba(255,255,255,.35);overflow:hidden}
-.bars button i b{display:block;height:100%;width:0;background:#fff}
-.lt{position:absolute;z-index:2;left:22px;right:120px;bottom:18px;color:#fff}
-.lt b{display:block;font-size:clamp(24px,3.2vw,40px);font-weight:600;line-height:1.1;letter-spacing:-.01em}
-.lt span{display:block;font-size:14px;color:var(--soft);margin-top:4px}
-.rp{position:absolute;z-index:2;right:16px;bottom:16px;font:inherit;font-size:14px;color:#fff;background:rgba(15,24,34,.45);border:1px solid rgba(255,255,255,.4);border-radius:20px;padding:7px 14px;cursor:pointer}
-.np{background:var(--navy);color:var(--soft);border-radius:18px;padding:22px 24px;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
-.nk{font-size:14px;color:#F0B27E;font-weight:600;margin:0 0 12px}
-.nrow{padding:11px 0;border-top:1px solid rgba(255,255,255,.12)}
-.nrow span{display:block;font-size:14px;line-height:1.3;color:#C9D3DD}
-.nrow b{display:block;font-size:clamp(26px,3vw,40px);color:#fff;font-weight:600;font-variant-numeric:tabular-nums;line-height:1.15;letter-spacing:-.01em}
-.nrow.k b{color:#F0B27E}
-.nn{font-size:14px;line-height:1.45;color:#56616d;margin:14px 0 0;max-width:36em}
-.nl{display:inline-block;margin-top:12px;color:#fff;font-weight:600;font-size:14px}
-.cred{font-size:14px;line-height:1.45;color:#6a7480;margin:12px 0 0;max-width:36em}
-.src{font-size:14px;line-height:1.5;color:#56616d;margin:10px 0 0;max-width:36em}
-.src summary{cursor:pointer;font-weight:600;color:#33414F;width:max-content;max-width:100%;padding:4px 0}
-.src ul{margin:6px 0 0;padding-left:18px}
-.src li{margin:4px 0}
-.src p{margin:8px 0 0}
-@media (max-width:1080px){.nw{grid-template-columns:1fr}.nrows{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 22px}}
-@media (max-width:600px){.nrows{display:block}}
-.grow{background:linear-gradient(180deg,#152130 0%,#1D2B3A 100%);color:var(--soft)}
-.grow h2{color:#fff;max-width:18em}
-.grow .lead{color:var(--soft)}
-.pledge{font-size:clamp(18px,2vw,24px);line-height:1.35;color:#fff;font-weight:600;border-left:3px solid #D98A4E;padding:4px 0 4px 18px;margin:26px 0 0;max-width:34em}
-.dash{display:grid;grid-template-columns:minmax(240px,300px) minmax(0,1fr);gap:22px;margin-top:36px}
-.ctl,.plot{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.10);border-radius:18px;padding:22px}
-.ctl{margin:0}
-.ctl label{display:block;font-size:14px;line-height:1.35;color:#C9D3DD;margin:0 0 16px}
-.ctl input[type=number],.ctl select{display:block;width:100%;margin-top:6px;padding:10px 12px;font:inherit;font-size:16px;font-weight:600;color:#fff;background:rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.18);border-radius:8px}
-.ctl select option{color:#1D2B3A}
-.ctl input[type=range]{display:block;width:100%;margin-top:10px;accent-color:#D98A4E}
-.ctl output{float:right;font-weight:700;color:#F0B27E}
-.ctl small{display:block;margin-top:6px;font-size:14px;line-height:1.35;color:#9FB0C0}
-.err{color:#FFB4A1;font-size:14px;line-height:1.4;margin:0 0 12px}
-.err:empty{display:none}
-.disc{font-size:14px;line-height:1.45;color:#AEBBC9;margin:14px 0 0;max-width:36em}
-.plot{position:relative;min-width:0}
-.ph{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;color:#C9D3DD;margin-bottom:6px}
-.ph button{font:inherit;font-size:14px;color:var(--soft);background:none;border:1px solid rgba(255,255,255,.28);border-radius:16px;padding:5px 12px;cursor:pointer}
-#chart{display:block;width:100%;touch-action:pan-y;font-family:inherit;cursor:crosshair}
-.tip{position:absolute;pointer-events:none;background:#F5F0E6;color:#1D2B3A;border-radius:10px;padding:10px 12px;font-size:14px;line-height:1.45;box-shadow:0 8px 24px rgba(0,0,0,.35);width:238px;opacity:0;transition:opacity .2s}
-.tip.on{opacity:1}.tip b{font-size:15px}.tip i{font-style:normal;color:#6a7480}
-.boxes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
-.box{background:rgba(0,0,0,.22);border-radius:14px;padding:16px 18px}
-.box span{display:block;font-size:14px;line-height:1.3;color:#C9D3DD;min-height:2.6em}
-.box b{display:block;font-size:clamp(24px,2.7vw,38px);line-height:1.15;color:#fff;font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
-.box.k b{color:#F0B27E}
-.box em{display:block;font-style:normal;font-size:14px;line-height:1.35;color:#9FB0C0;margin-top:4px}
-.rr{font-size:14px;line-height:1.45;color:#9FB0C0;margin:12px 0 0;max-width:36em}
-@media (max-width:860px){.dash{grid-template-columns:1fr}.boxes{grid-template-columns:1fr}.box span{min-height:0}}
-.js .rv{opacity:0;transform:translateY(30px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
-.js .rv.in{opacity:1;transform:none}
-.cards .rv:nth-child(2){transition-delay:.15s}.cards .rv:nth-child(3){transition-delay:.3s}
-@keyframes go{0%,6%{left:12.5%}24%,30%{left:37.5%}48%,74%{left:62.5%}92%,100%{left:87.5%}}
-.dot{animation:go 9s cubic-bezier(.5,0,.3,1) infinite}
-@media (max-width:860px){
-.bar nav a:not(.btn){display:none}
-.hero{min-height:0;justify-content:flex-start;padding-top:0;padding-bottom:64px}
-.film{position:relative;inset:auto;z-index:0;display:block;width:calc(100% + 2*var(--pad));max-width:none;height:auto;aspect-ratio:1/1;margin:0 calc(-1*var(--pad)) 26px;object-position:74% 50%}
-.hero:before{display:none}
-.copy{max-width:none}
-.ban{top:50vw;height:clamp(110px,34vw,170px)}
-.cards{grid-template-columns:1fr}
-.track{padding-top:0}.track:before,.dot{display:none}
-.track ol{grid-template-columns:1fr 1fr;gap:26px 16px}
-}
-@media (prefers-reduced-motion:reduce){
-.js .rv{opacity:1;transform:none;transition:none}
-.dot{animation:none;left:62.5%}
-}
-/* ---- v6 ---- */
-@media (min-width:861px){.shot .hero{min-height:0;height:700px}}
-.shot .rv{opacity:1!important;transform:none!important;transition:none!important}
-.hero p.ex{font-size:clamp(16px,1.42vw,19.5px);line-height:1.5;max-width:31em;margin:0 0 16px;text-wrap:balance}
-.hero p.c{margin:0 0 40px;line-height:1.5;font-size:clamp(14px,1.2vw,15.5px);overflow:hidden}
-.cl{display:flex;flex-wrap:wrap;margin-left:-1.1em}
-.cl span{position:relative;padding-left:1.1em;white-space:nowrap}
-.cl span:before{content:"·";position:absolute;left:.42em}
-@media (min-width:861px){.hero h1{margin-bottom:26px}.rule{margin-bottom:36px}}
-.js .hero p.c,.js .hero a.btn{animation:rise 1.1s ease .3s both}
-.hero.still p.c,.hero.still a.btn{animation:none}
-@media (min-width:861px){
-.ban{left:52%;top:50%;border-radius:16px 0 0 16px}
-.ban svg{width:min(40vw,520px)}
-}
-h3{font-size:clamp(22px,2.4vw,30px);line-height:1.2;font-weight:600;margin:0 0 12px}
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,3vw,48px);margin-top:8px}
-.two .lead{max-width:none}
-.how{background:#fff}
-.how .cards{margin:28px 0 14px}
-.how .card{background:var(--cream);box-shadow:none}
-.aside{font-size:15.5px;line-height:1.5;color:#56616d;margin:0 0 40px;max-width:36em}
-.how .track{margin-top:52px}
-.track li small{display:block;margin-top:6px;font-size:14px;line-height:1.35;font-weight:500;color:#6a7480}
-.get{background:var(--cream)}
-.gl{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;counter-reset:g}
-.gl li{counter-increment:g;background:#fff;border-radius:14px;padding:24px 26px 28px;font-size:clamp(17px,1.5vw,20px);line-height:1.4;font-weight:600;color:var(--navy);box-shadow:0 1px 0 #e4dac8}
-.gl li:before{content:"0" counter(g);display:block;color:var(--copper);font-size:14px;font-weight:700;letter-spacing:.06em;margin-bottom:10px}
-.note{font-size:15.5px;color:#56616d;margin:22px 0 0}
-.grow .two .lead{color:var(--soft)}
-.grow h3{color:#fff;margin-top:clamp(48px,6vw,72px)}
-.proof{background:var(--cream)}
-.cs2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:30px}
-.cs{background:#fff;border-radius:16px;padding:26px 28px;box-shadow:0 1px 0 #e4dac8}
-.cs.mid,.cs2.small{margin-top:18px}
-.cs.sm{background:none;box-shadow:none;border:1px solid #d9cfbc;padding:20px 22px}
-.who{font-size:15px;line-height:1.3;font-weight:600;color:#9a5522;margin:0 0 16px}
-.m{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.m.three{grid-template-columns:repeat(3,minmax(0,1fr))}
-.m i,.line i{display:block;font-style:normal;font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#6a7480;margin-bottom:5px}
-.m b{display:block;font-size:clamp(25px,2.9vw,38px);line-height:1.1;color:var(--navy);font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
-.cs.mid .m b{font-size:clamp(22px,2.4vw,31px)}
-.m span{display:block;font-size:14px;line-height:1.35;margin-top:6px}
-.q{font-size:14px;line-height:1.45;color:#56616d;margin:16px 0 0;padding-top:12px;border-top:1px solid #ece4d4}
-.cs.sm .who{margin-bottom:10px}
-.line{font-size:16px;line-height:1.4;color:var(--navy);margin:0}
-.cs.sm .q{border:0;padding:0;margin-top:8px}
-.foot{font-size:14px;line-height:1.5;margin:22px 0 0;max-width:36em}
-.int{display:inline-block;font-size:14px;line-height:1.4;font-weight:500;font-style:normal;color:#8a4a1c;background:#fff6ec;border:1px dashed #B8692F;border-radius:6px;padding:3px 8px;vertical-align:middle}
-.int.blk{display:block;margin:16px 0 0;max-width:36em;padding:8px 12px}
-.about{background:var(--soft)}
-.ab{display:grid;grid-template-columns:minmax(180px,260px) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start;max-width:1120px}
-.me{margin:6px 0 0;text-align:center}
-.me img{width:clamp(150px,17vw,200px);height:auto;margin:0 auto 16px;box-shadow:0 0 0 4px var(--cream),0 0 0 5px #cfc3ad}
-.me figcaption{color:#56616d;font-size:14px}
-.me b{color:var(--navy);font-size:17px}
-.abt p{font-size:clamp(17px,1.5vw,19.5px);line-height:1.55;margin:0 0 16px;max-width:36em}
-.abt p.fine{font-size:14px;color:#6a7480}
-.book{background:var(--soft)}
-.bk{display:grid;grid-template-columns:minmax(150px,240px) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center;max-width:980px}
-.cov{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 18px 44px rgba(29,43,58,.28)}
-.kick{font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#9a5522;margin:0 0 10px}
-.book h2{margin-bottom:8px}
-.sub{font-size:clamp(16px,1.5vw,19px);line-height:1.4;font-style:italic;color:var(--navy);margin:0 0 18px;max-width:34em}
-.bd{font-size:clamp(16px,1.4vw,18.5px);line-height:1.55;margin:0 0 22px;max-width:36em}
-.buy{margin:0;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.btn.off{border:2px solid var(--navy);color:var(--navy);padding:12px 22px;font-size:16px;opacity:.5;cursor:not-allowed}
-.go{margin:26px 0 0}
-.grow .go{margin-top:40px}
-.btn.dk{background:var(--navy);color:#fff}
-.btn.cr{background:var(--cream);color:var(--navy)}
-.faq{background:#fff}
-.faq h2{margin-bottom:26px}
-.qa{border-top:1px solid #d9cfbc;max-width:840px}
-.qa:last-of-type{border-bottom:1px solid #d9cfbc}
-.qa summary{cursor:pointer;list-style:none;position:relative;padding:18px 40px 18px 0;font-size:clamp(17px,1.5vw,20px);line-height:1.35;font-weight:600;color:var(--navy)}
-.qa summary::-webkit-details-marker{display:none}
-.qa summary:after{content:"+";position:absolute;right:6px;top:13px;font-size:26px;font-weight:400;color:var(--copper)}
-.qa[open] summary:after{content:"\2212"}
-.qa p{font-size:16.5px;line-height:1.55;margin:0 0 20px;max-width:36em}
-.stat{position:absolute;inset:0;opacity:0;transition:opacity .9s ease;background:linear-gradient(135deg,#243a50 0%,#152130 100%)}
-.stat.on{opacity:1}
-.stat svg{position:absolute;inset:0;width:100%;height:100%}
-.stat span{position:absolute;right:16px;top:34px;font-size:14px;color:#C9D3DD;background:rgba(15,24,34,.5);border-radius:12px;padding:4px 10px}
-@media (max-width:1080px){.bar nav{gap:18px;font-size:14px}}
-@media (max-width:860px){
-.film{aspect-ratio:5/4;margin-bottom:24px;object-position:96% 50%}
-.hero{padding-bottom:40px}
-.pause{top:calc(80vw - 46px);bottom:auto}
-.copy{display:flex;flex-direction:column;align-items:flex-start}
-.say{display:contents}
-.hero h1{order:2;margin-bottom:14px}.rule{order:3;margin-bottom:22px}
-.hero p.ex{order:4;margin-bottom:12px}.hero p.c{order:5;margin-bottom:28px}.hero a.btn{order:6;align-self:stretch}
-.ban{top:40vw;height:clamp(92px,30vw,150px)}
-.two,.gl,.cs2,.m.three,.ab,.bk{grid-template-columns:1fr}
-.m{gap:14px}
-.cov{max-width:190px}
-.me{text-align:left}.me img{margin-left:4px;width:150px}
-.tip{position:static;width:auto;margin:12px 0 0;box-shadow:none}.tip:not(.on){display:none}
-}
-@media (max-width:420px){.m{grid-template-columns:1fr}}
-/* ---- v11 ---- */
-.gl.five{grid-template-columns:repeat(6,minmax(0,1fr))}
-.gl.five li{grid-column:span 2}.gl.five li:nth-child(n+4){grid-column:span 3}
-.next{background:var(--cream)}
-.nx{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3.4vw,48px);counter-reset:n;max-width:1120px}
-.nx li{counter-increment:n;border-top:2px solid var(--copper);padding:18px 0 0;font-size:clamp(16px,1.35vw,18px);line-height:1.5}
-.nx li:before{content:"0" counter(n);display:block;color:var(--copper);font-size:14px;font-weight:700;letter-spacing:.06em;margin-bottom:10px}
-.nx b{display:block;color:var(--navy);font-size:clamp(18px,1.7vw,22px);line-height:1.3;font-weight:600;margin-bottom:6px}
-.nx .rv:nth-child(2){transition-delay:.15s}.nx .rv:nth-child(3){transition-delay:.3s}
-/* ---- v12 ---- */
-p.bn,.hero p.bn,.abt p.bn{font-size:14px;line-height:1.4;font-weight:500;margin:12px 0 0;max-width:none;color:#56616d;text-wrap:balance}
-.hero p.bn,.grow p.bn,.close p.bn{color:#C9D3DD}
-.abt p.bn{margin-bottom:22px}
-.js .hero p.bn{animation:rise 1.1s ease .3s both}.hero.still p.bn{animation:none}
-@media (max-width:860px){.hero p.bn{order:7;align-self:stretch;text-align:center}}
-@media (max-width:860px){.gl.five,.nx{grid-template-columns:1fr}.gl.five li,.gl.five li:nth-child(n+4){grid-column:auto}.nx{gap:26px}.nx .rv{transition-delay:0s}}
-/* ---- v13 ---- */
-.me img{width:clamp(170px,19vw,260px);aspect-ratio:4/5;border-radius:12px}
-@media (max-width:860px){.me img{width:170px}}
-.whowhere{margin:0 0 16px;max-width:52em;font-size:15px;line-height:1.55;color:var(--ink)}.sitefoot{display:flex;flex-wrap:wrap;gap:14px 48px;margin:0 0 16px;padding:0 0 16px;border-bottom:1px solid var(--soft);color:var(--ink);font-size:15px;line-height:1.5}.sitefoot p{margin:0;max-width:none}.sitefoot a{color:var(--navy)}.sitefoot strong{color:var(--navy);font-weight:600}.termslink{font-size:15.5px;margin:14px 0 0}.termslink a{color:#fff}.feenote{font-size:14px;line-height:1.5;margin:12px 0 0;max-width:40em;opacity:.85}</style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-<defs>
-<path id="g0" d="M221-598h-217v-110h560v110h-217v598h-126z"/>
-<path id="g1" d="M72-480h115v80h2q20-42 56-68 36-26 84-26 7 0 15 0 8 1 14 3v110q-12-3-20-4-9-1-17-1-41 0-66 15-25 15-39 36-14 21-19 43-5 22-5 35v257h-120z"/>
-<path id="g2" d="M510 0h-114v-77h-2q-16 36-55 63-40 28-94 28-47 0-80-17-34-16-55-43-22-27-32-62-10-35-10-72v-300h120v266q0 21 3 44 3 23 13 41 10 19 28 31 17 12 46 12 28 0 50-12 21-11 35-29 13-18 20-42 7-23 7-47v-264h120z"/>
-<path id="g3" d="M410-288q0-23-6-44-7-21-21-37-14-16-35-26-22-9-51-9-54 0-91 32-38 33-42 84zM530-234q0 8 0 16 0 8-1 16h-365q2 26 14 47 11 22 30 37 19 16 43 25 24 9 50 9 45 0 76-17 31-16 51-45l80 64q-71 96-206 96-56 0-103-18-47-17-81-49-35-32-54-79-20-46-20-105 0-58 20-106 19-47 53-81 34-33 81-52 46-18 100-18 50 0 93 16 42 17 73 49 31 33 49 81 17 49 17 114z"/>
-<path id="g4" d="M78-708h167l329 530h2v-530h126v708h-160l-336-547h-2v547h-126z"/>
-<path id="g5" d="M44-242q0-57 21-104 20-46 55-79 35-33 83-51 48-18 102-18 54 0 102 18 48 18 83 51 35 33 56 79 20 47 20 104 0 57-20 104-21 47-56 80-35 34-83 53-48 19-102 19-54 0-102-19-48-19-83-53-35-33-55-80-21-47-21-104zM166-242q0 28 9 56 8 28 25 50 17 22 43 36 26 14 62 14 36 0 62-14 26-14 43-36 17-22 26-50 8-28 8-56 0-28-8-56-9-27-26-49-17-22-43-36-26-13-62-13-36 0-62 13-26 14-43 36-17 22-25 49-9 28-9 56z"/>
-<path id="g6" d="M3-384v-96h84v-139h118v139h120v96h-120v223q0 32 12 53 11 21 51 21 12 0 26-3 14-2 25-7l4 94q-16 6-38 10-22 3-42 3-48 0-78-14-30-13-47-37-18-23-24-54-7-30-7-65v-224z"/>
-<path id="g7" d="M339-494q47 0 81 16 33 17 55 44 21 27 31 62 10 35 10 72v300h-120v-264q0-21-3-44-3-22-12-41-10-18-27-30-18-12-47-12-29 0-50 11-21 11-35 29-14 19-21 42-7 23-7 47v262h-120v-756h120v343h2q7-15 21-30 13-14 31-26 18-11 41-18 23-7 50-7z"/>
-<path id="g8" d="M78-708h231q61 0 110 11 49 11 84 36 35 25 54 64 19 39 19 94 0 59-22 99-22 40-59 64-38 25-88 36-50 11-106 11h-97v293h-126zM292-399q31 0 59-5 28-4 50-16 22-11 35-31 13-20 13-52 0-31-13-51-13-19-34-30-22-11-49-15-28-3-57-3h-92v203z"/>
-<path id="g9" d="M370-61h-3q-18 32-58 52-40 21-91 21-29 0-60-7-32-8-58-26-27-17-44-46-18-28-18-70 0-54 31-86 30-32 78-49 48-17 107-23 58-5 114-5v-12q0-45-32-67-33-21-78-21-38 0-73 16-35 16-58 39l-62-73q41-38 95-57 53-19 108-19 64 0 106 18 41 18 65 47 24 29 34 65 9 36 9 72v292h-112zM368-219h-27q-29 0-61 2-32 3-59 11-27 9-45 24-18 16-18 43 0 17 8 28 7 12 19 19 12 7 27 10 15 3 30 3 62 0 94-33 32-33 32-90z"/>
-<path id="ga" d="M72-480h114v77h2q16-36 56-64 39-27 93-27 47 0 81 16 33 17 55 44 21 27 31 62 10 35 10 72v300h-120v-266q0-21-3-44-3-23-13-42-10-18-27-30-18-12-47-12-29 0-50 11-21 12-34 30-14 18-21 41-7 24-7 48v264h-120z"/>
-<path id="gb" d="M335-352q-16-21-44-37-28-15-61-15-29 0-53 12-24 12-24 40 0 28 27 39 26 12 77 24 27 6 55 16 27 10 50 26 22 17 36 41 14 25 14 60 0 44-16 74-17 31-44 50-28 19-64 28-37 8-76 8-56 0-109-21-53-20-88-58l79-74q20 26 52 43 32 17 71 17 13 0 27-3 13-3 25-10 11-6 18-17 7-11 7-27 0-30-27-43-28-13-83-26-27-6-52-16-26-9-46-25-20-15-32-38-12-23-12-57 0-40 17-69 16-29 43-48 27-18 61-27 34-9 70-9 52 0 102 18 49 18 78 55z"/>
-<path id="gc" d="M300-708h109l305 708h-144l-66-162h-307l-64 162h-141zM460-270l-109-288-111 288z"/>
-<path id="gd" d="M78-708h126v708h-126z"/>
-<path id="ge" d="M693-110q-42 57-109 92-67 36-161 36-81 0-149-28-69-27-118-77-50-49-78-118-28-68-28-150 0-83 29-152 28-68 79-117 50-48 119-75 69-27 150-27 36 0 73 7 37 7 71 21 34 14 62 34 28 21 48 48l-78 60q-26-36-73-60-48-23-103-23-62 0-111 22-50 23-85 62-35 39-54 90-19 52-19 110 0 60 19 112 18 52 53 90 34 39 84 61 49 22 110 22 60 0 109-24 49-24 81-70z"/>
-<path id="gf" d="M415 0q-2-18-3-41-1-22-1-37h-2q-18 38-60 64-43 27-95 27-46 0-79-15-34-15-55-42-22-26-32-61-11-35-11-75v-294h94v262q0 29 5 55 4 27 16 47 12 20 33 32 21 12 54 12 57 0 92-43 35-42 35-113v-252h94v372q0 19 1 49 1 30 3 53z"/>
-<path id="g10" d="M337-354q-16-26-45-43-29-16-65-16-16 0-32 3-16 4-28 11-13 8-20 19-8 12-8 29 0 30 27 44 27 15 81 27 34 8 63 19 29 11 51 27 21 17 33 40 12 23 12 54 0 42-16 71-16 29-42 47-27 19-61 27-34 8-70 8-54 0-105-21-52-21-86-64l67-57q19 28 53 47 33 19 73 19 18 0 35-4 16-3 30-11 13-8 21-21 8-13 8-33 0-33-31-49-32-16-93-30-24-6-48-15-25-8-45-23-20-15-32-38-13-22-13-55 0-38 16-66 15-27 40-45 25-17 57-26 32-8 66-8 51 0 99 20 47 20 73 58z"/>
-<path id="g11" d="M313-397h-126v247q0 43 16 61 16 19 51 19 13 0 28-3 15-3 27-9l3 77q-17 6-37 10-21 3-43 3-67 0-102-37-36-37-36-111v-257h-91v-77h91v-136h93v136h126z"/>
-<path id="g12" d="M561-238q0 55-19 101-20 46-54 79-35 34-82 52-47 19-101 19-54 0-101-19-47-18-81-52-34-33-53-79-20-46-20-101 0-55 20-101 19-45 53-78 34-33 81-52 47-18 101-18 54 0 101 18 47 19 82 52 34 33 54 78 19 46 19 101zM463-238q0-34-10-65-11-31-31-55-20-23-49-37-30-14-68-14-38 0-67 14-30 14-50 37-20 24-30 55-11 31-11 65 0 34 11 65 10 31 30 55 20 24 50 38 29 14 67 14 38 0 68-14 29-14 49-38 20-24 31-55 10-31 10-65z"/>
-<path id="g13" d="M173-396q18-38 58-65 39-26 93-26 48 0 87 22 38 22 60 73 24-46 67-71 43-24 94-24 46 0 79 15 33 16 55 42 22 26 33 61 10 35 10 75v294h-94v-263q0-29-5-55-5-26-17-46-12-20-32-32-20-12-51-12-32 0-55 13-23 14-37 35-15 22-21 49-7 27-7 55v256h-94v-282q0-28-5-51-5-23-17-40-12-16-31-26-19-9-47-9-52 0-86 42-35 43-35 114v252h-94v-372q0-19-1-49-1-30-3-53h89q2 18 3 40 1 23 1 38z"/>
-<path id="g14" d="M428-279q-1-28-9-53-9-24-25-42-17-18-41-29-25-10-58-10-30 0-56 10-27 11-46 29-20 18-32 42-13 25-15 53zM523-241q0 8 0 16 0 8-1 16h-376q1 30 14 56 12 27 33 46 21 20 49 31 27 11 58 11 48 0 83-21 35-21 55-51l66 53q-38 50-89 73-52 24-115 24-54 0-100-18-46-18-79-51-33-32-52-78-19-46-19-102 0-55 19-102 18-46 51-79 33-33 78-52 45-18 97-18 52 0 95 17 42 17 72 49 29 32 45 77 16 46 16 103z"/>
-<path id="g15" d="M81-372q0-19-1-49-1-30-3-53h89q2 18 3 41 1 24 1 39h3q20-42 59-68 38-25 86-25 22 0 37 4l-4 87q-20-5-43-5-34 0-59 12-25 13-41 34-17 21-25 48-8 28-8 58v249h-94z"/>
-<path id="g16" d="M114 133h-80l69-250h94z"/>
-<path id="g17" d="M585-142h2v-566h99v708h-125l-374-578h-2v578h-99v-708h129z"/>
-<path id="g18" d="M185-88h316v88h-415v-708h99z"/>
-<path id="g19" d="M376-307q0-53-32-79-32-25-85-25-40 0-75 15-36 16-60 40l-50-60q35-33 86-52 50-19 108-19 51 0 89 14 37 15 61 40 24 25 36 59 12 34 12 73v207q0 24 2 50 1 27 5 44h-85q-8-34-8-68h-3q-26 38-65 59-40 21-94 21-28 0-58-7-31-8-56-25-25-17-41-45-17-28-17-69 0-54 29-86 29-31 76-48 47-16 106-21 59-5 119-5zM353-226q-35 0-72 3-38 3-68 12-31 9-51 27-20 18-20 48 0 21 9 35 8 14 22 23 14 9 31 12 17 4 35 4 66 0 102-40 35-39 35-99v-25z"/>
-<path id="g1a" d="M459-75q-27 43-73 65-47 23-98 23-55 0-99-20-44-19-75-53-31-34-48-80-17-46-17-98 0-52 17-98 17-45 49-79 31-34 75-53 44-19 97-19 58 0 101 24 43 25 68 60h2v-353h94v756h-91v-75zM147-238q0 33 10 64 10 31 30 55 20 24 49 38 29 15 68 15 36 0 66-14 29-14 50-38 21-23 33-54 11-31 11-65 0-34-11-65-12-31-33-55-21-24-50-38-30-14-66-14-39 0-68 14-29 14-49 38-20 24-30 55-10 31-10 64z"/>
-<path id="g1b" d="M197-60q0 26-19 46-19 20-48 20-28 0-47-20-20-19-20-45 0-27 19-47 19-19 48-19 29 0 48 19 19 19 19 46z"/>
-</defs>
-<symbol id="l04a" viewBox="0 0 402.1 80"><g transform="translate(8.0,8.0) scale(0.6400)"><polyline points="22,92 22,24 78,80 78,30" fill="none" stroke="#1D2B3A" stroke-width="13" stroke-linejoin="miter" stroke-miterlimit="10"/><polygon points="78,4 95,30 61,30" fill="#B8692F"/></g><g transform="translate(89.9,37.9) scale(0.03)" fill="#1D2B3A"><use href="#g0"/><use href="#g1" x="568"/><use href="#g2" x="932"/><use href="#g3" x="1514"/><use href="#g4" x="2338"/><use href="#g5" x="3118"/><use href="#g1" x="3728"/><use href="#g6" x="4092"/><use href="#g7" x="4432"/><use href="#g8" x="5266"/><use href="#g9" x="5876"/><use href="#g1" x="6426"/><use href="#g6" x="6790"/><use href="#ga" x="7130"/><use href="#g3" x="7712"/><use href="#g1" x="8286"/><use href="#gb" x="8650"/><use href="#gc" x="9344"/><use href="#gd" x="10050"/></g><g transform="translate(89.9,63.4) scale(0.017)" fill="#B8692F"><use href="#ge"/><use href="#gf" x="708"/><use href="#g10" x="1290"/><use href="#g11" x="1734"/><use href="#g12" x="2063"/><use href="#g13" x="2673"/><use href="#g14" x="3560"/><use href="#g15" x="4133"/><use href="#g10" x="4495"/><use href="#g16" x="4939"/><use href="#g17" x="5449"/><use href="#g12" x="6221"/><use href="#g11" x="6831"/><use href="#g18" x="7410"/><use href="#g14" x="7921"/><use href="#g19" x="8494"/><use href="#g1a" x="9036"/><use href="#g10" x="9671"/><use href="#g1b" x="10115"/></g></symbol>
-</svg>
-<div class="bar">
-<svg viewBox="0 0 402.1 80" role="img" aria-label="True North Partners AI — Customers, Not Leads."><use href="#l04a" width="402.1" height="80"/></svg>
-<nav><a href="#niches">Who it’s for</a><a href="#how">How it works</a><a href="#about">About</a><a href="#faq">Questions</a><a class="btn" href="https://calendly.com/thebigdogmike/merchant-meeting">Let’s talk</a></nav>
-</div>
-<header class="hero" id="hero">
-<video class="film" id="film" muted playsinline loop preload="none" poster="images/hero-poster.jpg" data-wide="media/film/the-course_heroloop_v4_1080p.mp4" data-small="media/film/the-course_heroloop_v4_360p.mp4" aria-label="Film: a solid form shaped like the path in the True North symbol draws itself. Points gather and travel along it toward the arrow."></video>
-<div class="copy">
-<div class="say" id="say">
-<h1 data-at=".5" data-step=".22">More than leads.<br>A clearer path to customers.</h1>
-<div class="rule" id="rule"></div>
-<p class="ex" data-at="2.9" data-step=".085">AI-assisted marketing and follow-up for business owners. People lead the conversations; results are measured against an agreed baseline.</p>
-</div>
-<p class="c"><span class="cl"><span>Orthodontics</span><span>Fertility clinics</span><span>Plastic surgery</span><span>Roofing</span><span>Solar</span><span>Pool installation</span></span></p>
-<a class="btn" href="https://calendly.com/thebigdogmike/merchant-meeting">Let’s talk about your business.</a>
-<p class="bn">A 30-minute introductory conversation with Mike. No obligation.</p>
-</div>
-<div class="ban" id="ban" aria-hidden="true"><svg viewBox="0 0 402.1 80"><use href="#l04a" width="402.1" height="80"/></svg></div>
-<button class="pause" id="pause" type="button" aria-pressed="false">Pause motion</button>
+<a class="skip" href="#main">Skip to content</a>
+<div class="draftbar" role="note">DRAFT v2 for Mike's review. Not live. Highlighted "OK?" items are waiting on a yes from Mike or David.</div>
+<header class="top">
+<div class="lock"><svg class="cmp" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><circle class="ring" cx="60" cy="60" r="52" stroke-width="5"/><g stroke="#F5F0E6" stroke-linecap="round" stroke-width="5"><line x1="60" y1="8" x2="60" y2="20"/><line x1="112" y1="60" x2="100" y2="60"/><line x1="60" y1="112" x2="60" y2="100"/><line x1="8" y1="60" x2="20" y2="60"/></g><g id="n"><polygon class="head" points="60,16 73,60 47,60"/><polygon class="tail" points="47,60 73,60 60,102"/><circle class="hub" cx="60" cy="60" r="6"/></g></svg><a class="brand" href="/">True North Partners AI<small>Customers, Not Leads.</small></a></div>
+<span class="bearing" aria-hidden="true"></span>
+<button class="menubtn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+<nav class="menu" id="menu" aria-label="Main"><a href="" aria-current="page">Home</a><a href="/who-we-help/">Who we help</a><a href="/how-it-works/">How it works</a></nav>
+<a class="btn" href="#contact" data-book>Let’s talk</a>
+<span class="thread" aria-hidden="true"></span>
 </header>
 <main id="main">
-<section class="niches" id="niches">
-<h2 class="rv">Who this is for</h2>
-<div class="nw rv">
-<div class="reel" id="reel">
-<div class="bars" id="bars"></div>
-<div class="lt"><b id="lt1">Orthodontics</b><span id="lt2">Example: an orthodontic practice</span></div>
-<button class="rp" id="rp" type="button" aria-pressed="false">Pause</button>
-</div>
-<aside class="np" id="np">
-<p class="nk" id="nk">Example: an orthodontic practice</p>
-<div class="nrows"><div class="nrow"><span>Monthly revenue today</span><b id="n1">$0</b></div>
-<div class="nrow k"><span>Modeled added monthly revenue, month 3</span><b id="n2">$0</b></div>
-<div class="nrow k"><span>Modeled additional revenue, first 12 months</span><b id="n3">$0</b></div></div>
-<a class="nl" href="#growth" id="nlk">Change these numbers ↓</a>
-</aside>
-</div>
-<p class="nn">Illustrative scenario—not a forecast, guarantee or client result.</p>
-<details class="src"><summary>Where these figures come from</summary>
-<p id="nn"></p>
-<p>Revenue per customer is based on published prices for San Diego and Southern California. Customer counts for orthodontics, fertility care and plastic surgery are national survey averages for one practice. Counts for roofing, solar and pools are examples of an established company with roughly $5 million or more a year in revenue, not averages; many companies in those fields are smaller. These are starting points, not results or promises. Change any number to match your business.</p>
-<ul>
-<li><b>Orthodontics.</b> 2025 Orthodontic Practice Survey (Levin Group, reported in Orthodontic Products): 295 treatment starts a year for one orthodontist; average fees of $6,219 for braces and $6,301 for aligners. California and Los Angeles price guides, 2026.</li>
-<li><b>Fertility care.</b> CDC, 2022: 251,542 patients at 457 reporting clinics. A San Diego clinic’s published IVF price of $14,000–$18,000+ a cycle.</li>
-<li><b>Plastic surgery.</b> The Aesthetic Society: 320 surgical procedures for the average plastic surgeon in 2021. A San Diego practice’s published prices, from about $9,000 to $25,000 for common procedures.</li>
-<li><b>Roofing.</b> A San Diego roofing contractor’s 2026 price guide: most replacements $11,000–$17,000.</li>
-<li><b>Solar.</b> EnergySage, San Diego, November 2026: an average of $16,562 for a 6.52 kW system before incentives.</li>
-<li><b>Pools.</b> San Diego pool builders’ published prices: $65,000–$100,000 for a custom pool.</li>
-</ul><p>Sources checked 14 November 2026. Example business sizes for roofing, solar and pools changed 16 November 2026.</p>
-<p>Footage from Pexels under its free licence. The people shown are not True North Partners AI clients and do not endorse it. The roofing panel is a drawing; no roofing footage is shown.</p></details>
-</section>
-<section class="how" id="how">
-<h2 class="rv">How it works</h2>
-<div class="cards">
-<div class="card rv"><i></i>The follow-up to last Thursday’s estimate.</div>
-<div class="card rv"><i></i>The service reminder.</div>
-<div class="card rv"><i></i>The thank-you for a referral.</div>
-</div>
-<p class="aside rv">They hold a referral business together, and they’re always last on the list. That’s the work I look at first.</p>
-<div class="track rv"><span class="dot"></span>
-<ol><li>Know the niche and the customer<small>Your knowledge</small></li><li>Useful communication and follow-up<small>AI-assisted, reviewed by your team</small></li><li class="h">A real human conversation<small>People, not AI</small></li><li>Customers and revenue, measured<small>Looked at together</small></li></ol>
-</div>
-</section>
-<section class="about" id="about">
-<div class="ab">
-<figure class="me rv"><img src="images/michael-hatcher.jpg" width="640" height="800" alt="Photograph of Michael Hatcher" loading="lazy" decoding="async"><figcaption><b>Michael Hatcher</b>Founder, True North Partners AI</figcaption></figure>
-<div class="abt">
-<h2 class="rv">About Mike</h2>
-<p class="rv">I’ve been in your position, paying for leads and wondering whether the money was well spent. I know the difference between a busy marketing report and business that actually comes through the door.</p>
-<p class="rv">I launched a computer business in 1999; by 2001 it had reached approximately $4 million in annual revenue. In mortgage banking, I built my own company and positioned myself on the radio, spending $20,000 a month on advertising. In the mid-2000s it reached $80 million a year in loans funded and real estate transactions. My work has also taken me through marketing and real estate. Those experiences shaped how I think about growth: useful work, honest communication and people who follow through.</p>
-<p class="rv">I’ve also written a book for business owners, <i>True North: Winning Customers with AI</i>. It is not on sale yet.</p>
-<p class="rv">That is the spirit of True North Partners AI. It’s not just what I do to create leads. It’s what we do together to create new business for you.</p>
-<p class="go rv"><a class="btn dk" href="https://calendly.com/thebigdogmike/merchant-meeting">Let’s talk about your business.</a></p>
-<p class="bn rv">A 30-minute introductory conversation with Mike. No obligation.</p>
-<p class="fine rv">These are facts about Mike’s earlier businesses. They are not results of True North Partners AI.</p>
-</div>
-</div>
-</section>
-<section class="get" id="get">
-<h2 class="rv">What you get</h2>
-<ul class="gl five">
-<li class="rv">Campaigns built around your business and the customers you want more of.</li>
-<li class="rv">Ad copy, images and creatives drafted for you.</li>
-<li class="rv">Our team and AI tools draft. You decide what runs.</li>
-<li class="rv">Launch and ongoing management, with personal follow-through.</li>
-<li class="rv">Clear measurement of customers won and revenue added.</li>
-</ul>
-<p class="note rv">The exact scope is agreed in writing before we begin.</p>
-</section>
-<section class="grow" id="growth">
-<h2 class="rv">How we count progress</h2>
-<div class="two">
-<p class="lead rv">More messages and more leads show that a process is busier. Customers—and what they contribute after the cost of serving them—help show whether it is working.</p>
-<p class="lead rv">We start with an agreed baseline for existing revenue and its expected trend, then examine the additional business above it. Enquiries, appointments, paying customers and billed revenue are different measures. They should not be blended into one impressive number. We also need to understand the sources of change; a rise after AI is introduced does not, by itself, prove that AI caused it.</p>
-</div>
 
-<p class="pledge rv">After a 60-day startup, part of our pay depends on your growth above your agreed baseline.* If you don’t grow, we don’t earn a growth share.</p>
-<p class="termslink rv"><a href="terms.html">See the current terms: how we work together, and what it costs</a></p>
-<p class="feenote rv">* Medical, dental and other licensed healthcare practices: we work for a flat fee, in place of the startup and revenue-based terms. That fee is agreed in advance, based on the scope of the work and the circumstances of the practice. It is not tied to the number of patients or to patient revenue.</p>
-<h3 class="rv">See what growth above your baseline could look like.</h3>
-<p class="lead rv">Your existing trend keeps going. The shaded area shows the additional revenue in this example, using the improvement and build time you choose.</p>
-<div class="dash rv" id="dash">
-<form class="ctl" id="ctl" onsubmit="return false">
-<label>Business niche<select id="niche"><option value="roof" data-l="a roofing business">Roofing</option><option value="solar" data-l="a solar installer">Solar</option><option value="pool" data-l="a pool-installation business">Pool installation</option><option value="ortho" data-l="an orthodontic practice">Orthodontics</option><option value="ivf" data-l="a fertility clinic">Fertility care (IVF)</option><option value="plastic" data-l="a plastic-surgery practice">Plastic surgery</option></select><small>Loads starting figures for that kind of business. Change any of them.</small></label>
-<label>Customers or jobs per month today<input id="c0" type="number" min="0" step="1" value="10" inputmode="numeric"><small id="c0n"></small></label>
-<label>Existing trend: change in that monthly count, each month<input id="tr" type="number" step="1" value="0" inputmode="numeric"></label>
-<label>Average billed revenue per new customer or job ($)<input id="val" type="number" min="0" step="100" value="15000" inputmode="numeric"><small id="valn"></small></label>
-<label>Assumed improvement above baseline <output id="uo">20%</output><input id="u" type="range" min="0" max="50" step="1" value="20"></label>
-<label>Build period <output id="ro">3 months</output><input id="r" type="range" min="1" max="12" step="1" value="3"></label>
-<p class="err" id="err" role="alert"></p>
-</form>
-<div class="plot" id="plot">
-<div class="ph"><span id="ex">Example: a roofing business · monthly billed revenue ($)</span><button id="replay" type="button">Replay</button></div>
-<svg id="chart" role="img" aria-label="Line chart of monthly billed revenue: an illustrative prior trend, a projected baseline, and a modeled growth scenario that starts today, with the gap between them shaded."></svg>
-<div class="tip" id="tip"></div>
-<div class="boxes">
-<div class="box"><span>Monthly revenue today</span><b id="b1">$0</b><em>Current baseline</em></div>
-<div class="box k"><span>Modeled added monthly revenue</span><b id="b2">$0</b><em id="b2n">Month 3</em></div>
-<div class="box k"><span>Modeled additional revenue in the first 12 months</span><b id="b3">$0</b><em id="b3n">Sum of the twelve monthly gaps</em></div>
+<section class="hero on-navy" aria-labelledby="h1">
+<div class="wrap">
+<div>
+<h1 id="h1">Booked appointments, not phone numbers.</h1>
+<p class="lead">Marketing for San Diego County home remodelers, ADU builders, landscape design-build firms, pool builders and roofers. Your name is on the ads, and the right people show up on your calendar.</p>
+<p class="note"><span class="ok">OK? hero subhead option B (from Mike’s 12/16 positioning statement):</span> “We become your outsourced AI advertising and marketing department. Better leads, and more important, more customers.”</p>
+<a class="btn" href="#contact" data-book>Let’s talk</a>
+<p class="note">A 30-minute introductory conversation with Mike. No obligation.</p>
 </div>
-<p class="rr" id="rr"></p>
-<p class="disc">Illustrative scenario—not a forecast, guarantee or client result. Actual outcomes depend on your business, implementation, customer decisions and human follow-through.</p>
+<div class="mark"><img src="/images/compass-mark.svg" width="120" height="120" alt=""></div>
 </div>
-</div>
-<p class="go rv"><a class="btn cr" href="https://calendly.com/thebigdogmike/merchant-meeting">Let’s talk about your business.</a></p>
-<p class="bn rv">A 30-minute introductory conversation with Mike. No obligation.</p>
 </section>
-<section class="faq" id="faq">
-<h2 class="rv">Questions and answers</h2>
-<details class="qa"><summary>Do I have to understand AI to work with you?</summary><p>No. You bring the knowledge of your business, your customers and what a good outcome looks like. I help turn that knowledge into useful AI-assisted work. You still need to tell me what matters and check that the work represents your business accurately; you do not need to become an AI specialist.</p></details>
-<details class="qa"><summary>What does True North Partners AI do, and what do I do?</summary><p>My role is to help improve the marketing, answers and follow-up that bring suitable customers toward your business. Your role is to provide the business knowledge, deliver the service and take part in the human conversations that turn interest into trust. AI can help prepare and organize the work; it does not remove the need for a capable person to handle the customer relationship.</p></details>
-<details class="qa"><summary>Why do you say “Customers, Not Leads”?</summary><p>An enquiry is a beginning, not a finished business result. I want to understand what happens after someone raises a hand: whether the conversation takes place, whether the customer is a good fit and whether new business is actually won. Leads still matter, but counting them alone does not tell us whether your investment is working.</p></details>
-<details class="qa"><summary>How do you measure additional revenue?</summary><p>We begin with an agreed baseline for the business’s existing revenue and expected trend. Then we examine the new business above that baseline, using the reporting and counting method we agree together. Enquiries, appointments, paying customers and billed revenue are different measures; a before-and-after increase by itself is not proof that AI caused it.</p></details>
-<details class="qa"><summary>What happens if there is no growth, or results fall?</summary><p>After the 60-day startup, we don’t earn a growth share when there is no additional revenue above the agreed baseline. The startup fee is separate. If results disappoint, the useful next step is to examine the work and the numbers together—what changed, what reached customers, and where the process stalled—rather than disguise activity as success.</p></details>
+
+<div class="whowhere"><div class="wrap"><p>True North Partners AI is a marketing agency based in San Diego County for home remodelers, ADU builders, landscape design-build firms, pool builders and roofers. We use AI-assisted advertising and fast follow-up, and we book appointments on your calendar.</p></div></div>
+
+<section id="who" aria-labelledby="who-h">
+<div class="wrap">
+<h2 id="who-h">Who we help</h2>
+<p>Five kinds of home-improvement businesses in San Diego County. Each has its own customers and its own worries, so each gets its own plan.</p>
+<div class="grid">
+<article class="card"><span class="tag">Trades</span><h3>Home remodeling</h3><p>A kitchen or whole-home remodel is a big check, and many homeowners collect a few bids before they pick. We run your ads under your name, get back to them fast and put the in-home consult on your calendar. Then we follow up while your bid is still on the table.</p><a href="/who-we-help/#remodeling">See how we help remodelers</a></article>
+<article class="card"><span class="tag">Trades</span><h3>ADU builders</h3><p>A backyard home is a long decision: permits, budget and family all weigh in. We aim your ads at homeowners who are serious about building, book the site visit and keep following up for as long as they’re deciding. The homeowners from your ads are yours alone.</p><a href="/who-we-help/#adu">See how we help ADU builders</a></article>
+<article class="card"><span class="tag">Trades</span><h3>Landscape design-build</h3><p>A backyard makeover starts as a picture in someone’s head and a budget they haven’t said out loud. We aim your ads at homeowners planning a real project, not weekly mowing, book the design meeting and follow up while they decide.</p><a href="/who-we-help/#landscape">See how we help landscape design-build firms</a></article>
+<article class="card"><span class="tag">Trades</span><h3>Pools</h3><p>A new pool gets decided at the kitchen table, sometimes over several weekends. We aim your ads at people planning a build, not fixing a pump, book the design appointment, and keep following up while the drawings are still on that table.</p><a href="/who-we-help/#pools">See how we help pool builders</a></article>
+<article class="card"><span class="tag">Trades</span><h3>Roofing</h3><p>A leaking roof doesn’t wait, and a lot of homeowners hire whoever gets back to them first. We run your ads and follow-up under your name, so you’re the one who calls back. The homeowners from your ads are yours alone. We never send them to another roofer.</p><a href="/who-we-help/#roofing">See how we help roofers</a></article>
+<article class="card" style="border-top-color:var(--navy)"><span class="tag">Also</span><h3>Heating and air?</h3><p>We take on a few each year when the fit is right. Let’s talk.</p><a href="#contact" data-book>Let’s talk</a></article>
+</div>
+</div>
 </section>
-<section class="next" id="next">
-<h2 class="rv">What happens next</h2>
-<ol class="nx">
-<li class="rv"><b>A first conversation.</b>We talk about your business and whether we’re a good fit.</li>
-<li class="rv"><b>A 60-day startup.</b>We agree the baseline for your existing revenue and set up the work. Then we both decide whether to go on.</li>
-<li class="rv"><b>Ongoing work.</b>The work continues, and we look at customers won and additional revenue together.</li>
+
+<section class="on-navy" id="familiar" aria-labelledby="tvu-h">
+<div class="wrap">
+<h2 id="tvu-h">If any of this sounds familiar, we should talk.</h2>
+<div class="tvu">
+<div><q>I’m paying for phone numbers, not customers.</q><p>Lots of marketing gets graded on clicks and form fills. We count the people who book, show up and become customers, because those are the only numbers that pay your bills.</p></div>
+<div><q>The same lead went to four other guys.</q><p>The people who answer your ads are yours alone. They come from your own ads under your own name, and we never send them to a competitor.</p></div>
+<div><q>Nobody called them back.</q><p>An inquiry gets cold fast. We answer quickly, and a real person puts the appointment on your calendar.</p></div>
+<div><q>I can’t tell if it’s working.</q><p>You get a dashboard you can check on your phone, and once a month we sit down and walk through it together.</p></div>
+<div><q>I’m locked into a contract for something that doesn’t work.</q><p>There’s no long contract. Either of us can end it with 30 days’ notice.</p></div>
+<div><q>I never talk to the person who sold me.</q><p>You’ll talk to me. I’m Mike Hatcher, and my name is on the door. <span class="ok">OK? every client, year one</span></p></div>
+</div>
+<a class="btn" href="#contact" data-book>Let’s talk</a>
+</div>
+</section>
+
+<section class="sp1" id="customers" aria-labelledby="cust-h">
+<div class="wrap">
+<h2 id="cust-h">Customers, Not Leads.</h2>
+<p class="lead">A lead is a phone number. A customer is a person who shows up on your calendar. Keep scrolling and watch the difference.</p>
+<div class="track">
+<div class="pin">
+<div class="stage" role="img" aria-label="Illustration: a cloud of grey dots stands for phone numbers. Most fade away. A few turn copper and move onto a weekly calendar as booked appointments.">
+<div class="dots" aria-hidden="true"><i class="d" style="--x:6.9;--y:8.7"></i><i class="d" style="--x:19.5;--y:6"></i><i class="d" style="--x:33.7;--y:9.9"></i><i class="d" style="--x:41.8;--y:6.3"></i><i class="d" style="--x:55.2;--y:15.9"></i><i class="d" style="--x:72.3;--y:13.6"></i><i class="d" style="--x:77.1;--y:6.6"></i><i class="d" style="--x:92.1;--y:6"></i><i class="d" style="--x:8.7;--y:36.7"></i><i class="d" style="--x:16.7;--y:26.6"></i><i class="d" style="--x:28.4;--y:27.3"></i><i class="d" style="--x:44.0;--y:32.8"></i><i class="d" style="--x:52.4;--y:24.4"></i><i class="d" style="--x:66.8;--y:31.9"></i><i class="d" style="--x:82.9;--y:35.4"></i><i class="d" style="--x:91.2;--y:24.4"></i><i class="d" style="--x:4.1;--y:43.3"></i><i class="d" style="--x:18.8;--y:49.5"></i><i class="d" style="--x:35.6;--y:55.9"></i><i class="d" style="--x:39.5;--y:50.3"></i><i class="d" style="--x:58.5;--y:56.2"></i><i class="d" style="--x:66.9;--y:56.7"></i><i class="d" style="--x:80.5;--y:53.8"></i><i class="d" style="--x:90.6;--y:50.3"></i><i class="d w" style="--x:8.5;--y:64.4" data-s="0"></i><i class="d" style="--x:18.1;--y:72.6"></i><i class="d w" style="--x:32.9;--y:76.9" data-s="1"></i><i class="d" style="--x:39.4;--y:70.6"></i><i class="d" style="--x:54.1;--y:63.9"></i><i class="d" style="--x:64.9;--y:67.0"></i><i class="d" style="--x:85.0;--y:68.3"></i><i class="d w" style="--x:91.8;--y:71.4" data-s="4"></i><i class="d" style="--x:8.3;--y:86.3"></i><i class="d" style="--x:15.5;--y:87.7"></i><i class="d" style="--x:35.5;--y:90.0"></i><i class="d" style="--x:41.8;--y:93.0"></i><i class="d w" style="--x:53.6;--y:85.5" data-s="2"></i><i class="d w" style="--x:70.2;--y:89.5" data-s="3"></i><i class="d" style="--x:77.3;--y:84.0"></i><i class="d" style="--x:92.2;--y:92.5"></i></div>
+<div class="cal" aria-hidden="true"><div class="cal-h"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span></div><div class="cal-g"><i class="slot"></i><i class="slot b" data-s="0"><span>2:00</span></i><i class="slot b" data-s="1"><span>10:00</span></i><i class="slot"></i><i class="slot"></i><i class="slot b" data-s="2"><span>2:00</span></i><i class="slot b" data-s="3"><span>10:00</span></i><i class="slot"></i><i class="slot"></i><i class="slot b" data-s="4"><span>2:00</span></i></div></div>
+</div>
+<ol class="phases">
+<li class="on"><b>1</b> Phone numbers</li>
+<li><b>2</b> Most go quiet</li>
+<li><b>3</b> A few say yes</li>
+<li><b>4</b> On your calendar</li>
 </ol>
+<p class="small">An illustration of the idea. Not a client result and not a promise.</p>
+</div>
+</div>
+</div>
 </section>
-<section class="close" id="talk">
-<h2 class="rv">If the way I think about this speaks to you, I’d enjoy a conversation. We’ll both know fairly early whether it’s the right match.</h2>
-<a class="btn rv" href="https://calendly.com/thebigdogmike/merchant-meeting">Let’s talk about your business.</a>
-<p class="bn rv">A 30-minute introductory conversation with Mike. No obligation.</p>
+
+<section id="how" aria-labelledby="how-h">
+<div class="wrap">
+<h2 id="how-h">How it works</h2>
+<ol class="route">
+<li><span class="bw">Bearing 1 · Know</span><b>Know the niche and the customer</b><small>Your knowledge</small></li>
+<li><span class="bw">Bearing 2 · Reply</span><b>Useful communication and follow-up</b><small>AI-assisted, reviewed by your team</small></li>
+<li class="h"><span class="bw">Bearing 3 · Talk</span><b>A real human conversation</b><small>People, not AI</small></li>
+<li><span class="bw">Bearing 4 · Measure</span><b>Customers and revenue, measured</b><small>Looked at together</small></li>
+</ol>
+<div class="quiet">
+<p><strong>The quiet work that pays:</strong></p>
+<ul><li>The follow-up to last Thursday’s estimate.</li><li>The service reminder.</li><li>The thank-you for a referral.</li></ul>
+<p>They hold a referral business together, and they’re always last on the list. That’s the work I look at first.</p>
+</div>
+</div>
+</section>
+
+<section class="about" id="about" aria-labelledby="about-h" style="background:var(--soft)">
+<div class="wrap">
+<figure><img src="/images/michael-hatcher.jpg" width="640" height="800" alt="Photograph of Michael Hatcher" loading="lazy" decoding="async"><figcaption><b>Michael Hatcher</b><br>Founder, True North Partners AI</figcaption></figure>
+<div>
+<h2 id="about-h">Let’s fish on the same side of the boat.</h2>
+<p class="lead" style="font-family:var(--font-display);color:var(--navy);font-size:var(--fs-lead)">True North Partners AI partners with you, using cutting-edge AI. Wait until you meet my AI staff. You already know AI is coming to your industry, and your competitors are already headed that way. <span class="ok">OK? competitor line: Mike’s own words, no source</span> Our AI brings you better leads, and more important, more customers. We become your outsourced AI advertising and marketing department. After a paid 60-day startup, part of our pay depends on your growth above your baseline. <span class="ok">OK? startup qualifier added per the 12/16 copy rule</span> Customers, not leads.</p>
+<p>I’ve been in your position, paying for leads and wondering whether the money was well spent. I know the difference between a busy marketing report and business that actually comes through the door.</p>
+<p>I launched a computer business in 1999; by 2001 it had reached approximately $4 million in annual revenue. In mortgage banking, I built my own company and positioned myself on the radio, spending $20,000 a month on advertising. In the mid-2000s it reached $80 million a year in loans funded and real estate transactions. My work has also taken me through marketing and real estate. Those experiences shaped how I think about growth: useful work, honest communication and people who follow through.</p>
+<p>I’ve also written a book for business owners, <i>True North: Winning Customers with AI</i>. It is not on sale yet.</p>
+<p>That is the spirit of True North Partners AI. It’s not just what I do to create leads. It’s what we do together to create new business for you.</p>
+<a class="btn" href="#contact" data-book>Let’s talk about your business.</a>
+<p class="small" style="margin-top:var(--s-4)">These are facts about Mike’s earlier businesses. They are not results of True North Partners AI.</p>
+</div>
+</div>
+</section>
+
+<section id="get" aria-labelledby="get-h">
+<div class="wrap">
+<h2 id="get-h">What you get</h2>
+<ul class="gl">
+<li>Every inquiry answered fast and booked onto your calendar, not left in an inbox.</li>
+<li>Campaigns built around your practice and the patients you want more of. <span class="ok">OK? widen to “your business and the customers you want” for trades</span></li>
+<li>Proven ad messaging, written for you. Nothing runs without your OK.</li>
+<li>Launch, ongoing management, and a monthly sit-down with Mike to look at what’s working.</li>
+<li>Clear counts of customers won and revenue added. Customers, not leads.</li>
+</ul>
+<p class="small">The exact scope is agreed in writing before we begin.</p>
+</div>
+</section>
+
+<section class="on-navy" id="growth" aria-labelledby="grow-h">
+<div class="wrap">
+<h2 id="grow-h">Activity is not the same as results.</h2>
+<p>More messages and more leads show that a process is busier. Customers, and what they contribute after the cost of serving them, help show whether it is working.</p>
+<p>We start with an agreed baseline for existing revenue and its expected trend, then examine the additional business above it. Enquiries, appointments, paying customers and billed revenue are different measures. They should not be blended into one impressive number.</p>
+<p class="pledge">After a 60-day startup, part of our pay depends on your growth above your agreed baseline.* If you don’t grow, we don’t earn a growth share.</p>
+<p><a href="/terms.html">See the current terms: how we work together, and what it costs</a></p>
+<p class="small" style="color:#C9D1D9">* Medical, dental and other licensed healthcare practices: we work for a flat fee, in place of the startup and revenue-based terms. It is not tied to the number of patients or to patient revenue.</p>
+<p class="small" style="color:#C9D1D9">The growth calculator from the current homepage moves here in the next build.</p>
+</div>
+</section>
+
+<section id="faq" aria-labelledby="faq-h">
+<div class="wrap">
+<h2 id="faq-h">Questions and answers</h2>
+<p class="small">Final FAQ from David’s Website Copy v4 (12/21). One more answer, “Do you use this yourself?”, is held until our own ads are running.</p>
+<details><summary>What is True North Partners AI?</summary><p>True North Partners AI is a marketing agency based in San Diego County, run by me, Mike Hatcher. We use AI-assisted advertising and fast follow-up to help home remodelers, ADU builders, landscape design-build firms, pool builders and roofers turn ad money into booked appointments and paying customers. Customers, not leads.</p></details>
+<details><summary>Who do you work with?</summary><p>Home-improvement businesses in San Diego County: home remodelers, ADU builders, landscape design-build firms, pool builders and roofers. Most are established and already advertising, and they want more of that money to turn into customers. We take a few other trades each year when the fit is right, and we only take on clients we believe we can help.</p></details>
+<details><summary>Where are you located, and what areas do you serve?</summary><p>We’re based in San Diego County. Our mailing address is 13446 Poway Rd, Suite 1037, Poway, CA 92064. We like to meet clients face to face, so we come to you, and we serve businesses across San Diego County first. Orange County, Los Angeles and the Inland Empire come next.</p></details>
+<details><summary>Do you sell leads?</summary><p>No. We run your advertising and follow-up under your business name, so the people who respond are yours alone. We never sell them or send them to a competitor. What we count is booked appointments, customers and revenue, not a pile of phone numbers, because an inquiry is only a start.</p></details>
+<details><summary>How is this different from a lead marketplace?</summary><p>A lead marketplace charges you per lead, and the same person can be sent to several businesses at once. We don’t charge per lead, and the people who answer your ads are never shared. Your ads run under your own name, and the appointment goes on your calendar.</p></details>
+<details><summary>How do you get paid?</summary><p>We start with a 60-day startup at $2,000 a month. After that, part of our pay depends on your growth above a baseline we agree on together: 20% of the additional revenue, and the other 80% stays in your business. If you don’t grow above your baseline, we don’t earn a growth share.</p></details>
+<details><summary>What happens if my revenue doesn’t go up?</summary><p>After the startup, if there’s no growth above your baseline, we don’t earn a growth share. The startup fee still applies, and I’ll tell you that up front. If results disappoint, we sit down together, go through the numbers and find where things stalled. I can’t promise growth, and I won’t. But I won’t dress up activity and call it success.</p></details>
+<details><summary>Do you guarantee results?</summary><p>No. I can’t promise growth, and I won’t. What we do instead is share the risk: after the 60-day startup, part of our pay depends on growth above your baseline. And you’ll see the same numbers we see, on a dashboard you can check from your phone.</p></details>
+<details><summary>How do you measure the growth?</summary><p>Before we start, we write down your baseline: your current revenue and its normal pattern, seasons included. Then we count new business above that line, using a method we both sign off on. Inquiries, appointments, paying customers and billed revenue are different numbers, and we keep them separate. That way nobody argues later about what counts.</p></details>
+<details><summary>How will I know how it’s going?</summary><p>You’ll have a dashboard you can check on your phone. Once a month we sit down together, over lunch if you like, and go through it: how many people reached out, how many booked, how many showed up and how many became customers. Most people just carry it around in their head. I prefer a dashboard approach.</p></details>
+<details><summary>Do I have to understand AI to work with you?</summary><p>No. You know your business and your customers, and that’s the hard part. We bring the AI tools and the people who run them. You tell us what a good customer looks like and make sure the work sounds like you. Nothing runs under your name until you’ve said yes.</p></details>
+<details><summary>Is there a long contract or a cancellation fee?</summary><p>No long contract. Either of us can end it with 30 days’ notice, and your written agreement spells out exactly how. If it isn’t working for both of us, we shake hands and go our separate ways, and nobody has to call a lawyer to do it.</p></details>
+<details><summary>Is my ad budget included?</summary><p>No. Your ad budget is separate, and you set it. You pay Google and Meta directly, in your own accounts, so you can always see exactly what was spent. Our startup fee and our share of the growth are the only things you pay us. Your written agreement spells out both.</p></details>
+</div>
+</section>
+
+<section class="close on-navy" id="contact" aria-labelledby="talk-h">
+<div class="wrap">
+<h2 id="talk-h">If the way I think about this speaks to you, I’d enjoy a conversation.</h2>
+<p>We’ll both know fairly early whether it’s the right match.</p>
+<a class="btn" href="mailto:hello@truenorthpartners.ai?subject=Introductory%20conversation" data-book="close">Let’s talk about your business.</a>
+<p class="note">A 30-minute introductory conversation with Mike. No obligation.</p>
+<p class="contact-lines"><span>Call <a href="tel:+18582997551">(858) 299-7551</a></span><span>or email <a href="mailto:hello@truenorthpartners.ai">hello@truenorthpartners.ai</a></span><span class="cl-note">We’ll find a time that works.</span></p>
+</div>
 </section>
 </main>
-<footer><p class="whowhere">True North Partners AI is a marketing agency based in San Diego County, for plastic surgery, orthodontic and fertility practices and for roofers, solar installers and pool builders. We use AI-assisted advertising and fast follow-up, we book appointments on your calendar, and real people lead every conversation.</p><div class="sitefoot"><p><strong>True North Partners AI L.L.C.</strong><br>13446 Poway Rd Ste 1037<br>Poway, CA 92064</p><p><a href="tel:+18582997551">(858) 299-7551</a><br><a href="mailto:hello@truenorthpartners.ai">hello@truenorthpartners.ai</a></p><p><a href="terms.html">How we work together, and what it costs</a><br><a href="privacy.html">Privacy notice</a><br><a href="terms-of-use.html">Website terms of use</a></p><p>© 2026 True North Partners AI L.L.C.</p></div></footer>
-<script type="text/plain" id="film64">
+<footer>
+<div class="wrap">
+<p><strong>True North Partners AI L.L.C.</strong><br>Mailing address:<br>13446 Poway Rd Ste 1037<br>Poway, CA 92064</p>
+<p><a href="tel:+18582997551">(858) 299-7551</a><br><a href="mailto:hello@truenorthpartners.ai">hello@truenorthpartners.ai</a></p>
+<p><a href="/terms.html">How we work together, and what it costs</a><br><a href="/privacy.html">Privacy notice</a><br><a href="/terms-of-use.html">Website terms of use</a></p>
+<p>© 2026 True North Partners AI L.L.C.</p>
+</div>
+</footer>
+<div class="callbar" id="callbar"><a class="cb-call" href="tel:+18582997551">Call (858) 299-7551</a><a class="cb-book" href="#contact" data-book>Book a call</a></div>
 
-</script>
-<script>
-(function(){
-"use strict";
-var root=document.documentElement;root.classList.add("js");
-if(/[?&]shot=1/.test(location.search))root.classList.add("shot");   /* for full-page preview pictures only: fixes the first screen's height */
-var reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
-var io=("IntersectionObserver" in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.18}):null;
-[].forEach.call(document.querySelectorAll(".rv"),function(el){io?io.observe(el):el.classList.add("in")});
-/* ---- first screen: the film loops; the words read on, hold, clear; the logo banner crosses; repeat ---- */
-var hero=document.getElementById("hero"),v=document.getElementById("film"),say=document.getElementById("say"),rule=document.getElementById("rule"),
- ban=document.getElementById("ban"),pb=document.getElementById("pause"),words=[];
-[].forEach.call(say.querySelectorAll("[data-at]"),function(el){
- var at=parseFloat(el.getAttribute("data-at")),step=parseFloat(el.getAttribute("data-step")),k=0;
- [].slice.call(el.childNodes).forEach(function(nd){if(nd.nodeType!==3)return;var fr=document.createDocumentFragment();
-  nd.nodeValue.split(/(\s+)/).forEach(function(s){if(!s)return;if(/^\s+$/.test(s)){fr.appendChild(document.createTextNode(" "));return}
-   var sp=document.createElement("span");sp.className="w";sp.textContent=s;fr.appendChild(sp);words.push({el:sp,t:at+step*k});k++});
-  el.replaceChild(fr,nd)})});
-/* the film travels inside this file as text; hand it to the player as a file */
-var src=document.getElementById("film64"),small=!!(window.matchMedia&&matchMedia("(max-width:860px)").matches),sd=!!(navigator.connection&&navigator.connection.saveData);
-/* the film is a separate file (a smaller copy for phones), asked for only after the page itself has loaded; a single-file build carries it as text instead */
-function setFilm(){if(loaded)return;loaded=true;
- if(src&&src.textContent.length>1000){try{var bin=atob(src.textContent.replace(/\s+/g,"")),n=bin.length,u=new Uint8Array(n),i;for(i=0;i<n;i++)u[i]=bin.charCodeAt(i);
-  v.src=URL.createObjectURL(new Blob([u],{type:"video/mp4"}));return}catch(e){if(window.console)console.error(e)}}
- v.src=v.getAttribute(small?"data-small":"data-wide")}
-v.muted=true;v.defaultMuted=true;
-/* one cycle = two passes of the 12-second film. Times in seconds. */
-var D=12,RULE=2.3,BAN=19.4,BOFF=23,loops=0,lastV=0,T=0,still=false,vis=true,clock=false,played=false,c0=0,born=null,done=false,LASTW=0,loaded=false;
-words.forEach(function(w){if(w.t>LASTW)LASTW=w.t});
-function apply(t){if(t>LASTW+.4)done=true;          /* the words read on once and then stay; only the banner repeats */
- for(var i=0;i<words.length;i++)words[i].el.classList.toggle("on",done||t>=words[i].t);
- rule.classList.toggle("on",done||t>=RULE);ban.classList.toggle("on",t>=BAN&&t<BOFF);ban.classList.toggle("gone",t>=BOFF)}
-function play(){setFilm();var p=v.play();if(p&&p.catch)p.catch(function(){})}
-function tick(now){if(born===null)born=now;
- if(!still){
-  if(!clock){var ct=v.currentTime||0;if(ct>.2)played=true;if(ct<lastV-1)loops++;lastV=ct;T=(loops%2)*D+ct;
-   if(!played&&vis&&now-born>3500){clock=true;c0=now}}       /* the film cannot play here: run the words on a plain clock */
-  else if(vis){T=((now-c0)/1000)%(2*D)}
-  apply(T)}
- requestAnimationFrame(tick)}
-function setStill(s){still=s;hero.classList.toggle("still",s);pb.setAttribute("aria-pressed",String(s));pb.textContent=s?"Play motion":"Pause motion";if(s)v.pause();else play()}
-pb.addEventListener("click",function(){setStill(!still)});
-if(reduce||sd){still=true;hero.classList.add("still");pb.setAttribute("aria-pressed","true");pb.textContent="Play motion"}
-else{v.addEventListener("canplay",function(){if(!still&&vis)play()});if(document.readyState==="complete")play();else window.addEventListener("load",function(){if(!still&&vis)play()})}
-if(io){new IntersectionObserver(function(es){vis=es[0].isIntersecting;if(!still){if(vis){if(loaded||document.readyState==="complete")play()}else v.pause()}},{threshold:0}).observe(hero)}
-requestAnimationFrame(tick);
-window.__tnpHero={state:function(){return{T:Math.round(T*100)/100,loops:loops,clock:clock,still:still,words:words.length,on:say.querySelectorAll(".w.on").length,
- out:say.classList.contains("out"),ban:ban.classList.contains("on"),ct:v.currentTime,paused:v.paused,ready:v.readyState,dur:v.duration,done:done,src:(v.currentSrc||"").indexOf("blob:")===0?"embedded":(v.currentSrc||"").split("/").pop(),err:v.error?v.error.code:0}}};
-})();
-</script>
-<script>
-/* Growth-above-baseline scenario. Formulas exactly as in the work order (2026-11-13):
-   baseline_customers(t)=C0+s*t; baseline_revenue=that*V; lift(t)=0 for t<=0, u*min(t/r,1) for t>0;
-   scenario=baseline*(1+lift); additional=scenario-baseline; first_year=sum of additional for months 1..12. */
-(function(){
-"use strict";
-var $=function(id){return document.getElementById(id)},svg=$("chart");if(!svg)return;
-var NS="http://www.w3.org/2000/svg",reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
-var money=new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",maximumFractionDigits:0});
-function model(C0,s,V,u,r){var tmin=-24;if(s>0&&C0+s*tmin<0)tmin=Math.ceil(-C0/s);
- var o={tmin:tmin,C0:C0,s:s,V:V,u:u,r:r,first:0};
- o.cust=function(t){return C0+s*t};o.base=function(t){return(C0+s*t)*V};o.lift=function(t){return t<=0?0:u*Math.min(t/r,1)};
- o.scen=function(t){return o.base(t)*(1+o.lift(t))};o.add=function(t){return o.scen(t)-o.base(t)};
- for(var m=1;m<=12;m++)o.first+=o.add(m);return o}
-window.__tnpCheck=(function(){var m=model(30,1,10000,.2,3),z=model(30,1,10000,0,3),g=0;for(var t=-24;t<=12;t++)g=Math.max(g,Math.abs(z.add(t)));
- return{today:m.base(0),m3base:m.base(3),m3total:m.scen(3),m3add:m.add(3),firstYear:Math.round(m.first*100)/100,runRate12:m.add(12)*12,zeroLiftMaxGap:g,zeroLiftFirstYear:z.first}})();
-function el(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);(p||svg).appendChild(e);return e}
-var W=900,H=440,ml=64,mr=18,mt=34,mb=40,pw,ph,ymax=1,M=null;
-var defs=el("defs",{}),cb=el("rect",{x:0,y:0,width:0,height:0},el("clipPath",{id:"tnpcb"},defs)),cs=el("rect",{x:0,y:0,width:0,height:0},el("clipPath",{id:"tnpcs"},defs));
-var gGrid=el("g",{}),area=el("path",{fill:"#D98A4E","fill-opacity":".24","clip-path":"url(#tnpcs)"}),
- pPast=el("path",{fill:"none",stroke:"#8FA0B3","stroke-width":3,"clip-path":"url(#tnpcb)"}),
- pFut=el("path",{fill:"none",stroke:"#8FA0B3","stroke-width":3,"stroke-dasharray":"7 7","clip-path":"url(#tnpcb)"}),
- pScen=el("path",{fill:"none",stroke:"#D98A4E","stroke-width":4,"stroke-linejoin":"round","stroke-linecap":"round","clip-path":"url(#tnpcs)"}),
- today=el("line",{stroke:"#F5F0E6","stroke-width":1.5,"stroke-dasharray":"3 5"}),gLab=el("g",{}),
- head=el("g",{}),hl=el("line",{stroke:"#F5F0E6","stroke-width":1,opacity:".55"},head),hb=el("circle",{r:5,fill:"#8FA0B3"},head),hs=el("circle",{r:6.5,fill:"#D98A4E",stroke:"#fff","stroke-width":2},head);
-function X(t){return ml+(t+24)/36*pw}function Y(v){return mt+ph-v/ymax*ph}
-function nice(v){if(!(v>0))return 1;var p=Math.pow(10,Math.floor(Math.log(v)/Math.LN10)),f=v/p;return(f<=1?1:f<=2?2:f<=2.5?2.5:f<=5?5:10)*p}
-function short(v){return v>=1e6?"$"+(Math.round(v/1e5)/10)+"M":v>=1e3?"$"+Math.round(v/1e3)+"k":"$"+Math.round(v)}
-function txt(x,y,s,a,o){var t=el("text",{x:x,y:y,fill:o&&o.f||"#AEBBC9","font-size":o&&o.z||12.5,"text-anchor":a||"start","font-weight":o&&o.w||500},gLab);t.textContent=s;return t}
-var st={reveal:reduce?1:0,sweep:reduce?12:0,sel:3,hover:null,playing:false,t0:0,D:[0,0,0],T:[0,0,0],started:false,raf:0};
-function read(){var C0=parseFloat($("c0").value),s=parseFloat($("tr").value),V=parseFloat($("val").value),u=parseFloat($("u").value)/100,r=parseInt($("r").value,10),e="";
- if(!isFinite(C0)||C0<0)e="Enter the customers or jobs per month as zero or more.";
- else if(!isFinite(s))e="Enter the monthly trend as a number. Use 0 for no change.";
- else if(!isFinite(V)||V<0)e="Enter the average billed revenue as zero or more.";
- else if(!(r>=1))e="The build period must be at least one month.";
- else if(C0+s*12<0)e="With this trend the monthly count falls below zero within the year. Enter a smaller decline.";
- $("err").textContent=e;$("uo").textContent=Math.round(u*100)+"%";$("ro").textContent=r+(r===1?" month":" months");
- if(e)return null;return model(C0,s,V,u,r)}
-function layout(){var w=svg.clientWidth||svg.getBoundingClientRect().width||900;W=Math.max(300,Math.round(w));H=W>640?430:W>440?360:310;ml=W>440?66:52;
- svg.setAttribute("viewBox","0 0 "+W+" "+H);svg.style.height=H+"px";pw=W-ml-mr;ph=H-mt-mb}
-function line(f,a,b){var d="";for(var t=a;t<=b;t++)d+=(t===a?"M":"L")+X(t).toFixed(1)+" "+Y(f(t)).toFixed(1);return d}
-function render(){layout();var m=read();if(m)M=m;if(!M)return;m=M;
- var top=Math.max(m.scen(12),m.base(12),m.base(m.tmin),m.base(0),1),step=nice(top/4);ymax=Math.ceil(top*1.06/step)*step;
- while(gGrid.firstChild)gGrid.removeChild(gGrid.firstChild);while(gLab.firstChild)gLab.removeChild(gLab.firstChild);
- for(var v=0;v<=ymax+1;v+=step){el("line",{x1:ml,x2:W-mr,y1:Y(v),y2:Y(v),stroke:"#fff","stroke-opacity":v===0?".28":".08"},gGrid);txt(ml-8,Y(v)+4,short(v),"end")}
- var xs=W>440?[[-24,"2 years ago"],[-12,"1 year ago"],[0,"Today"],[12,"Month 12"]]:[[-24,"−24 mo"],[-12,"−12"],[0,"Today"],[12,"+12"]];
- xs.forEach(function(q){txt(X(q[0]),H-14,q[1],q[0]===-24?"start":q[0]===12?"end":"middle")});
- pPast.setAttribute("d",line(m.base,m.tmin,0));pFut.setAttribute("d",line(m.base,0,12));pScen.setAttribute("d",line(m.scen,0,12));
- var d=line(m.scen,0,12);for(var t=12;t>=0;t--)d+="L"+X(t).toFixed(1)+" "+Y(m.base(t)).toFixed(1);area.setAttribute("d",d+"Z");
- today.setAttribute("x1",X(0));today.setAttribute("x2",X(0));today.setAttribute("y1",mt-8);today.setAttribute("y2",mt+ph);
- txt(X(0),mt-14,"Partnership begins","middle",{f:"#F5F0E6",w:600});
- var mid=Math.round((m.tmin)/2);txt(X(mid),Y(m.base(mid))-(m.s>=0?14:-24),"Illustrative prior trend","end");
- var gap=Y(m.base(12))-Y(m.scen(12));
- txt(W-mr-2,Y(Math.min(m.base(7),m.base(12)))+24,"Projected baseline","end");
- if(gap>10)txt(W-mr-2,Y(m.scen(12))-12,"Modeled growth scenario","end",{f:"#F0B27E",w:600});
- if(m.tmin>-24)txt(ml+6,mt+ph-8,"Prior trend shortened: this trend starts from zero "+(-m.tmin)+" months ago.","start",{z:11.5});
- $("ex").textContent="Example: "+($("niche").selectedOptions[0]?$("niche").selectedOptions[0].getAttribute("data-l"):"")+" · monthly billed revenue ($)";
- $("rr").textContent="For comparison only: the month-12 gap, annualized, would be "+money.format(m.add(12)*12)+". That is a run rate, not the first-year total above.";
- paint()}
-function paint(){if(!M)return;var m=M,x0=X(m.tmin),xr=x0+(X(12)-x0)*st.reveal;
- cb.setAttribute("x",0);cb.setAttribute("width",Math.max(0,xr+3));cb.setAttribute("height",H);
- cs.setAttribute("x",X(0));cs.setAttribute("width",Math.max(0,X(st.sweep)-X(0)+ (st.sweep>=12?6:0)));cs.setAttribute("height",H);
- today.setAttribute("opacity",st.reveal>=((X(0)-x0)/(X(12)-x0))?1:0);
- var t=st.hover!==null?st.hover:(st.playing?st.sweep:st.sel),show=st.sweep>0||st.hover!==null;
- head.setAttribute("opacity",show?1:0);hl.setAttribute("x1",X(t));hl.setAttribute("x2",X(t));hl.setAttribute("y1",mt);hl.setAttribute("y2",mt+ph);
- hb.setAttribute("cx",X(t));hb.setAttribute("cy",Y(m.base(t)));hs.setAttribute("cx",X(t));hs.setAttribute("cy",Y(m.scen(t)));hs.setAttribute("opacity",t>0?1:0);
- var mo=st.playing?Math.max(1,Math.min(12,Math.round(st.sweep))):st.sel,cum=0;for(var k=1;k<=mo;k++)cum+=m.add(k);
- st.T[0]=m.base(0);st.T[1]=m.add(mo);st.T[2]=st.playing?cum:m.first;
- var pc=Math.round(m.lift(mo)*1000)/10;
- $("b2n").textContent="Month "+mo+" · "+pc+"% above that month’s baseline";
- $("b3n").textContent=st.playing?"Running total through month "+mo:"Sum of the twelve monthly gaps, build period included";
- var tip=$("tip"),ti=Math.round(t);
- if(show){var h="<b>"+(ti===0?"Today":ti<0?(-ti)+" months ago":"Month "+ti)+"</b><br>";
-  if(ti<=0)h+="<i>Illustrative prior trend</i><br>Baseline "+money.format(m.base(ti))+"<br><i>"+(Math.round(m.cust(ti)*10)/10)+" customers that month</i>";
-  else h+="Projected baseline "+money.format(m.base(ti))+"<br>Modeled total "+money.format(m.scen(ti))+"<br>Added "+money.format(m.add(ti))+"<br><i>Expected customers: "+(Math.round(m.cust(ti)*10)/10)+" baseline, "+(Math.round(m.cust(ti)*(1+m.lift(ti))*10)/10)+" modeled</i>";
-  tip.innerHTML=h;var sr=svg.getBoundingClientRect(),pr=$("plot").getBoundingClientRect(),px=sr.left-pr.left+X(t)/W*sr.width,left=px+14;
-  if(ti>0||left+214>pr.width-8)left=px-232;tip.style.left=Math.max(8,left)+"px";tip.style.top=(sr.top-pr.top+mt+6)+"px";tip.classList.add("on")}else tip.classList.remove("on")}
-function nums(force){var moving=false;for(var i=0;i<3;i++){var d=st.T[i]-st.D[i];if(force||reduce||Math.abs(d)<1)st.D[i]=st.T[i];else{st.D[i]+=d*.16;moving=true}$("b"+(i+1)).textContent=money.format(Math.round(st.D[i]))}return moving}
-function ease(x){x=Math.min(1,Math.max(0,x));return x*x*(3-2*x)}
-function tick(now){var busy=false;
- if(st.playing){var s=(now-st.t0)/1000;st.reveal=ease(s/1.5);st.sweep=12*ease((s-1.3)/3.6);
-  if(s>=5.1){st.playing=false;st.reveal=1;st.sweep=12;st.sel=3}else busy=true}
- paint();if(nums(false))busy=true;st.raf=busy?requestAnimationFrame(tick):0}
-function kick(){if(!st.raf)st.raf=requestAnimationFrame(tick)}
-function play(){if(reduce){st.reveal=1;st.sweep=12;st.playing=false;render();nums(true);return}
- st.playing=true;st.hover=null;st.t0=performance.now();st.reveal=0;st.sweep=0;st.D=[0,0,0];render();kick()}
-var SETS={},KEYS=["ortho","ivf","roof","solar","pool","plastic"],FLD=["c0","tr","val","u","r"],subs=[];
-/* Starting figures per niche, proposed 14 Nov 2026 and put here with Mike's yes the same day. Sources and limits:
-   RESEARCH_niche-figures_SoCal_2026-11-14.md beside this page. cn = where the customer count comes from, vn = where the
-   revenue figure comes from. Roofing, solar and pool counts are examples: no published average was found.
-   v15, 16 Nov 2026: counts for orthodontics, plastic surgery, roofing, solar and pools resized to an established business
-   with roughly $5 million or more a year (Mike, 16 Nov). Prices unchanged. Fertility care unchanged.
-   v16, 16 Nov 2026: orthodontics and plastic surgery set back to the one-practice survey figures (Mike, 16 Nov: about $2 million and up for practices). */
-var DEF={
-ortho:{c0:"25",tr:"1",val:"6000",cn:"a national survey average for one orthodontist (2025)",vn:"published national and California treatment fees"},
-ivf:{c0:"45",tr:"1",val:"16000",cn:"the national CDC average for one clinic (2022)",vn:"one IVF cycle at a published San Diego clinic price; medication and repeat cycles are left out"},
-plastic:{c0:"25",tr:"1",val:"12000",cn:"a national society average of surgical procedures for one surgeon (2021)",vn:"a mid-point of published San Diego prices, not a published average"},
-roof:{c0:"30",tr:"0",val:"15000",cn:"an example of an established contractor, not an average",vn:"published San Diego roof-replacement prices"},
-solar:{c0:"30",tr:"0",val:"16500",cn:"an example of an established installer, not an average",vn:"the published San Diego average for a panel system before incentives, without a battery"},
-pool:{c0:"6",tr:"0",val:"85000",cn:"an example of an established builder, not an average",vn:"published San Diego builder prices for a custom pool"}};
-KEYS.forEach(function(k){SETS[k]={c0:DEF[k].c0,tr:DEF[k].tr,val:DEF[k].val,u:"20",r:"3"}});
-function notes(k){var d=DEF[k],s=SETS[k];$("c0n").textContent=s.c0===d.c0?"Starting figure: "+d.cn+".":"Your figure.";
- $("valn").textContent="Assumed to stay the same for the whole period. "+(s.val===d.val?"Starting figure: "+d.vn+".":"Your figure.")}
-function saveSet(){var k=$("niche").value;FLD.forEach(function(f){SETS[k][f]=$(f).value});notes(k);subs.forEach(function(fn){fn(k)})}
-function loadSet(k){$("niche").value=k;FLD.forEach(function(f){$(f).value=SETS[k][f]});notes(k)}
-function fresh(){if(!st.playing){st.reveal=1;st.sweep=12}render();kick()}
-FLD.forEach(function(id){$(id).addEventListener("input",function(){saveSet();fresh()})});
-$("niche").addEventListener("input",function(){loadSet($("niche").value);fresh()});
-window.__tnpGrowth={model:model,money:money,sets:SETS,defs:DEF,keys:KEYS,select:function(k){loadSet(k);fresh()},subscribe:function(fn){subs.push(fn)},
- calc:function(k){var s=SETS[k],C0=parseFloat(s.c0),t=parseFloat(s.tr),V=parseFloat(s.val),u=parseFloat(s.u)/100,r=parseInt(s.r,10);
-  if(!isFinite(C0)||C0<0||!isFinite(t)||!isFinite(V)||V<0||!(r>=1)||C0+t*12<0)return null;return model(C0,t,V,u,r)}};
-$("replay").addEventListener("click",play);
-function pick(e){if(!M||st.playing)return;var r=svg.getBoundingClientRect(),t=Math.round(((e.clientX-r.left)/r.width*W-ml)/pw*36-24);t=Math.max(M.tmin,Math.min(12,t));st.hover=t;if(t>=1)st.sel=t;paint();kick()}
-svg.addEventListener("pointermove",pick);svg.addEventListener("pointerdown",pick);
-svg.addEventListener("pointerleave",function(){st.hover=null;paint()});
-window.addEventListener("resize",function(){render()});
-loadSet($("niche").value);render();nums(true);
-if(reduce||!("IntersectionObserver" in window)){st.reveal=1;st.sweep=12;render();nums(true)}
-else{var o=new IntersectionObserver(function(es){if(es[0].isIntersecting&&!st.started){st.started=true;o.disconnect();play()}},{threshold:.3});o.observe($("plot"))}
-})();
-</script>
-<script>
-/* Six-niche reel with a numbers panel. Clips are Pexels free-licence footage. Saved copies sit in media/niches/ (downloaded
-   14 Nov 2026 with Mike's OK); if that folder is not beside this page, the same clips stream from Pexels instead. The numbers come from the same scenario model as the dashboard below. */
-(function(){
-"use strict";
-var G=window.__tnpGrowth,reel=document.getElementById("reel");if(!G||!reel)return;
-var $=function(id){return document.getElementById(id)},reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
-var V="https://videos.pexels.com/video-files/",I="https://images.pexels.com/videos/";
-var N=[
-{k:"ortho",t:"Orthodontics",l:"an orthodontic practice",v:V+"6529149/6529149-hd_1366_720_25fps.mp4",f:"media/niches/01_orthodontics_pexels-6529149.mp4",m:"media/niches-small/01_orthodontics_pexels-6529149_8s-small.mp4",q:"media/niche-stills/01_orthodontics_pexels-6529149.jpg",p:I+"6529149/pexels-photo-6529149.jpeg"},
-{k:"ivf",t:"Fertility care",l:"a fertility clinic",v:V+"6998081/6998081-hd_1280_720_25fps.mp4",f:"media/niches/02_fertility-care_pexels-6998081.mp4",m:"media/niches-small/02_fertility-care_pexels-6998081_8s-small.mp4",q:"media/niche-stills/02_fertility-care_pexels-6998081.jpg",p:I+"6998081/pexels-photo-6998081.jpeg"},
-{k:"roof",t:"Roofing",l:"a roofing business",s:1},   /* no footage: the clip on file showed framing on a new building, so a drawing is shown instead */
-{k:"solar",t:"Solar",l:"a solar installer",v:V+"8853483/8853483-hd_1280_720_24fps.mp4",f:"media/niches/04_solar_pexels-8853483.mp4",m:"media/niches-small/04_solar_pexels-8853483_8s-small.mp4",q:"media/niche-stills/04_solar_pexels-8853483.jpg",p:I+"8853483/adult-appoint-construction-construction-worker-8853483.jpeg"},
-{k:"pool",t:"Pools",l:"a pool-installation business",v:V+"34719447/14717125_960_540_30fps.mp4",f:"media/niches/05_pools_pexels-34719447.mp4",m:"media/niches-small/05_pools_pexels-34719447_8s-small.mp4",q:"media/niche-stills/05_pools_pexels-34719447.jpg",p:I+"34719447/pexels-photo-34719447.jpeg"},
-{k:"plastic",t:"Plastic surgery",l:"a plastic-surgery practice",v:V+"7585486/7585486-hd_1366_720_25fps.mp4",f:"media/niches/06_plastic-surgery_pexels-7585486.mp4",m:"media/niches-small/06_plastic-surgery_pexels-7585486_8s-small.mp4",q:"media/niche-stills/06_plastic-surgery_pexels-7585486.jpg",p:I+"7585486/aid-asian-blepharoplasty-caliper-7585486.jpeg"}];
-var small=!!(window.matchMedia&&matchMedia("(max-width:860px)").matches)||!!(navigator.connection&&navigator.connection.saveData);
-var ROOF='<svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke="#D98A4E" stroke-linecap="round" stroke-linejoin="round"><path d="M18 66L80 24L142 66" stroke-width="1.4"/><path d="M31 66L80 33L129 66" stroke-width=".5" opacity=".7"/><path d="M44 66L80 42L116 66" stroke-width=".5" opacity=".5"/><path d="M57 66L80 51L103 66" stroke-width=".5" opacity=".35"/><path d="M8 66H152" stroke-width=".5" opacity=".5"/></g></svg><span>Drawing, not footage</span>';
-var DUR=6000,cur=-1,acc=0,last=0,playing=!reduce,inView=false,vids=[],segs=[],raf=0,D=[0,0,0],T=[0,0,0],started=false;
-N.forEach(function(n,i){var v;
- if(n.s){v=document.createElement("div");v.className="stat";v.setAttribute("aria-hidden","true");v.innerHTML=ROOF;v.play=v.pause=function(){}}
- else{v=document.createElement("video");v.muted=true;v.defaultMuted=true;v.playsInline=true;v.setAttribute("playsinline","");v.setAttribute("muted","");v.loop=true;v.preload="none";v.setAttribute("aria-hidden","true")}
- reel.insertBefore(v,$("bars"));vids.push(v);
- var b=document.createElement("button");b.type="button";b.setAttribute("aria-label","Show "+n.t);b.innerHTML="<i><b></b></i>";b.addEventListener("click",function(){go(i)});$("bars").appendChild(b);segs.push(b.querySelector("b"))});
-function pst(j){if(!N[j].s&&!vids[j].getAttribute("poster"))vids[j].poster=N[j].q}   /* stills are fetched only when a clip is about to show */
-function load(i){var v=vids[i];if(N[i].s||v.getAttribute("src"))return;v.preload="auto";
- v.addEventListener("error",function h(){v.removeEventListener("error",h);v.poster=N[i].p+"?auto=compress&w=1280";v.src=N[i].v;   /* no saved copy beside the page: stream it */
-  if(i===cur&&playing&&inView){var p=v.play();if(p&&p.catch)p.catch(function(){})}});
- v.src=(small&&N[i].m)?N[i].m:N[i].f}
-function nums(){var m=G.calc(N[cur].k),s=G.sets[N[cur].k];T=m?[m.base(0),m.add(3),m.first]:[NaN,NaN,NaN];
- var d=G.defs[N[cur].k],tr=parseFloat(s.tr),same=s.c0===d.c0&&s.val===d.val;
- $("nn").textContent="Starting figures: "+s.c0+" customers a month, "+(tr===0?"flat month to month":(tr>0?"+":"")+s.tr+" each month")+", $"+Number(s.val).toLocaleString("en-US")+" per customer, "+s.u+"% improvement built over "+s.r+(s.r==="1"?" month":" months")+". "+(same?"Customer count: "+d.cn+". Revenue per customer: "+d.vn+".":"You have changed these figures.")}
-function go(i){i=(i+N.length)%N.length;if(cur>=0&&cur!==i){var old=vids[cur];old.classList.remove("on");setTimeout(function(){if(old!==vids[cur])old.pause()},950)}
- cur=i;acc=0;var v=vids[i];pst(i);v.classList.add("on");
- if(!reduce){load(i);var nx=(i+1)%N.length;setTimeout(function(){if(cur===i){pst(nx);load(nx)}},2500)}   /* only this clip and the next one are fetched, not all six */
- if(playing&&inView){try{v.currentTime=0}catch(e){}var p=v.play();if(p&&p.catch)p.catch(function(){})}
- 
- $("lt1").textContent=N[i].t;$("lt2").textContent="Example: "+N[i].l;$("nk").textContent="Example: "+N[i].l;
- segs.forEach(function(s,j){s.style.width=j<i?"100%":"0"});D=[0,0,0];nums();kick()}
-function tick(now){var dt=last?Math.min(100,now-last):0;last=now;var busy=false;
- if(playing&&inView){acc+=dt;segs[cur].style.width=Math.min(100,acc/DUR*100)+"%";if(acc>=DUR)go(cur+1);busy=true}
- for(var i=0;i<3;i++){var el=$("n"+(i+1));if(isNaN(T[i])){el.textContent="—";continue}var d=T[i]-D[i];
-  if(reduce||Math.abs(d)<1)D[i]=T[i];else{D[i]+=d*.12;busy=true}el.textContent=G.money.format(Math.round(D[i]))}
- if(busy)raf=requestAnimationFrame(tick);else{raf=0;last=0}}
-function kick(){if(!raf)raf=requestAnimationFrame(tick)}
-$("rp").addEventListener("click",function(){playing=!playing;this.setAttribute("aria-pressed",String(!playing));this.textContent=playing?"Pause":"Play";
- var v=vids[cur];if(playing){var p=v.play();if(p&&p.catch)p.catch(function(){});kick()}else v.pause()});
-$("nlk").addEventListener("click",function(){G.select(N[cur].k)});
-G.subscribe(function(k){if(cur>=0&&k===N[cur].k){nums();kick()}});
-if(reduce){$("rp").style.display="none";inView=false;go(0)}
-else if("IntersectionObserver" in window){new IntersectionObserver(function(es){inView=es[0].isIntersecting;
- if(inView){if(!started){started=true;go(0)}else if(playing){var p=vids[cur].play();if(p&&p.catch)p.catch(function(){});kick()}}
- else if(cur>=0)vids[cur].pause()},{threshold:.35}).observe(reel)}
-else{inView=true;go(0)}
-window.__tnpReel={state:function(){return{cur:cur,acc:Math.round(acc),playing:playing,inView:inView,t:cur>=0?vids[cur].currentTime:null,ready:cur>=0?vids[cur].readyState:null,err:cur>=0&&vids[cur].error?vids[cur].error.code:null,from:cur>=0?(N[cur].s?"drawing":((vids[cur].currentSrc||"").indexOf("media/niches")>=0?"saved copy":"pexels stream")):null,file:cur>=0&&!N[cur].s?(vids[cur].currentSrc||"").split("/").pop():null,fetched:vids.filter(function(x){return x.getAttribute&&x.getAttribute("src")}).length}}};
-})();
-</script>
+<script src="/js/compass.js" defer></script>
+<script src="/js/site.js" defer></script>
+<script src="/js/setpiece1.js" defer></script>
 </body>
 </html>

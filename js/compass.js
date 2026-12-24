@@ -7,7 +7,7 @@ var d=document,r=d.documentElement,n=d.getElementById('n');
 if(!n)return;
 var btn=d.querySelector('header.top .btn'),cmp=d.querySelector('.cmp'),th=d.querySelector('.thread'),
     lab=d.querySelector('.bearing'),route=d.querySelector('.route'),steps=[].slice.call(d.querySelectorAll('.route li')),
-    endEl=d.getElementById('talk')||d.querySelector('footer'),
+    endEl=d.getElementById('contact')||d.getElementById('talk')||d.querySelector('footer'),
     NAMES=['Know','Reply','Talk','Measure'],BEAR=[-32,28,-14,18],
     still=window.matchMedia('(prefers-reduced-motion: reduce)').matches,
     settled=false,cur=-2,tick=false;
