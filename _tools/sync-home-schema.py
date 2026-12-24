@@ -40,7 +40,7 @@ def graph(s):
         "slogan": "Customers, Not Leads.", "description": html.unescape(desc), "url": SITE + "/",
         "logo": SITE + "/images/logo-mark-512.png", "image": SITE + "/images/logo-mark-512.png",
         "telephone": "+1-858-299-7551", "email": "hello@truenorthpartners.ai",
-        "address": {"@type": "PostalAddress", "streetAddress": "13446 Poway Rd Ste 1037", "addressLocality": "Poway",
+        "address": {"@type": "PostalAddress", "streetAddress": "13446 Poway Rd #1037", "addressLocality": "Poway",
                     "addressRegion": "CA", "postalCode": "92064", "addressCountry": "US"},
         "areaServed": [{"@type": "AdministrativeArea", "name": "San Diego County, CA"}],
         "founder": {"@id": SITE + "/#michael-hatcher"},
