@@ -88,6 +88,21 @@ for script, name in (("set-book-url.py", "booking URL"), ("sync-home-schema.py",
     out = (r.stdout + r.stderr).strip().splitlines()
     (ok if r.returncode == 0 else block)("%s: %s" % (name, out[-1] if out else "no output"))
 
+# 4b) go-live: the one booking address must be a real https link (not the interim #contact), and no
+#     data-book anchor anywhere may still point at a placeholder/fragment (an ad must never land on #contact)
+_bu = open(os.path.join(ROOT, "_tools", "book-url.txt"), encoding="utf-8").read().strip()
+if not _bu.startswith("https://"):
+    block("booking URL is still the interim value %r (_tools/book-url.txt): swap in the GHL calendar link and run set-book-url.py before go-live" % _bu)
+for d, dirs, files in os.walk(ROOT):
+    dirs[:] = [x for x in dirs if x not in (".git", "_tools", "media", "fonts", "images")]
+    for f in files:
+        if f.endswith(".html"):
+            p = os.path.relpath(os.path.join(d, f), ROOT)
+            for m in re.finditer(r'<a\b[^>]*\bdata-book\b[^>]*>', read(p)):
+                h = re.search(r'href="([^"]*)"', m.group(0))
+                if h and not h.group(1).startswith("https://") and p.startswith("go/"):
+                    block("%s: ad-page booking link %r is not a real https link" % (p, h.group(1)))
+
 # 5) every local link / asset / fragment resolves
 ids = {}
 
@@ -162,6 +177,17 @@ for d, dirs, files in os.walk(ROOT):
             orphans.append("%s (%d KB)" % (rel, sz // 1024))
 (block if orphans else ok)("image/video diet: %s" % (("%d file(s) over 200 KB that no page loads: %s" % (len(orphans), "; ".join(orphans[:8]))) if orphans else "every big media file is loaded by a page"))
 (block if total > 8 * 1024 * 1024 else ok)("site weight: %.1f MB of files in the repo (limit 8 MB)" % (total / 1048576))
+
+# 8) offer name: "Lead Leak" is someone else's registered trademark (Zenas 12/24 10:43am). No public page may show it at go-live.
+lead_leak = []
+for d, dirs, files in os.walk(ROOT):
+    dirs[:] = [x for x in dirs if x not in (".git", "_tools", "node_modules")]
+    for f in files:
+        if f.endswith((".html", ".txt", ".xml", ".json")):
+            rel = os.path.relpath(os.path.join(d, f), ROOT)
+            if re.search(r"lead[\s-]*leak", read(rel), re.I):
+                lead_leak.append(rel)
+(block if lead_leak else ok)("offer name: %s" % (("old name 'Lead Leak' still on %s (Mike picks the new one; then run _tools/set-offer-name.py from the ad-page PR)" % ", ".join(lead_leak[:6])) if lead_leak else "no page uses the trademarked 'Lead Leak' name"))
 
 print("PASSED CHECKS:")
 for x in passes:
