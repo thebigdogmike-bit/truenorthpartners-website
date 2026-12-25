@@ -100,7 +100,7 @@ for d, dirs, files in os.walk(ROOT):
             p = os.path.relpath(os.path.join(d, f), ROOT)
             for m in re.finditer(r'<a\b[^>]*\bdata-book\b[^>]*>', read(p)):
                 h = re.search(r'href="([^"]*)"', m.group(0))
-                if h and not h.group(1).startswith("https://") and p.startswith("go/"):
+                if h and not h.group(1).startswith("https://") and p.startswith(("go/", "book/")):
                     block("%s: ad-page booking link %r is not a real https link" % (p, h.group(1)))
 
 # 5) every local link / asset / fragment resolves
