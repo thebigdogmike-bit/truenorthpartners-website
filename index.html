@@ -309,7 +309,7 @@ footer p{margin:0}
      "name": "Who do you work with?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Home-improvement businesses in San Diego County: home remodelers, roofers, ADU builders, landscape design-build firms and pool builders. Most are established and already advertising, and they want more of that money to turn into customers. We take a few other trades each year when the fit is right, and we only take on clients we believe we can help."
+      "text": "Home-improvement businesses in San Diego County: home remodelers, roofers, ADU builders, landscape design-build firms and pool builders. Most are established and already advertising, and they want more of that money to turn into customers. We take a few other trades when the fit is right, and we only take on clients we believe we can help."
      }
     },
     {
@@ -444,7 +444,7 @@ footer p{margin:0}
 <article class="card"><span class="tag">Trades</span><h3>ADU builders</h3><p>A backyard home is a long decision: permits, budget and family all weigh in. We aim your ads at homeowners who are serious about building, book the site visit and keep following up for as long as they’re deciding. Every lead from your ads goes to you. We don’t sell them or pass them to another ADU builder, and you can leave with 30 days’ notice.</p><a href="/who-we-help/#adu">See how we help ADU builders</a></article>
 <article class="card"><span class="tag">Trades</span><h3>Landscape design-build</h3><p>A backyard makeover starts as a picture in someone’s head and a budget they haven’t said out loud. We aim your ads at homeowners planning a real project, not weekly mowing, book the design meeting and follow up while they decide.</p><a href="/who-we-help/#landscape">See how we help landscape design-build firms</a></article>
 <article class="card"><span class="tag">Trades</span><h3>Pools</h3><p>A new pool gets decided at the kitchen table, sometimes over several weekends. We aim your ads at people planning a build, not fixing a pump, book the design appointment, and keep following up while the drawings are still on that table.</p><a href="/who-we-help/#pools">See how we help pool builders</a></article>
-<article class="card" style="border-top-color:var(--navy)"><span class="tag">Also</span><h3>Heating and air?</h3><p>We take on a few each year when the fit is right. Let’s talk.</p><a href="#contact" data-book>Let’s talk</a></article>
+<article class="card" style="border-top-color:var(--navy)"><span class="tag">Also</span><h3>Heating and air?</h3><p>We take on a few when the fit is right. Let’s talk.</p><a href="#contact" data-book>Let’s talk</a></article>
 </div>
 </div>
 </section>
@@ -511,7 +511,7 @@ footer p{margin:0}
 <p class="lead" style="font-family:var(--font-display);color:var(--navy);font-size:var(--fs-lead)">True North Partners AI partners with you, using cutting-edge AI. Wait until you meet my AI staff. You already know AI is coming to your industry, and many of your competitors are already headed that way. Our job is better leads and, more important, more customers. We become your outsourced AI advertising and marketing department. After a paid 60-day startup, part of our pay depends on your growth above your baseline. Customers, not leads.</p>
 <p>I’ve been in your position, paying for leads and wondering whether the money was well spent. I know the difference between a busy marketing report and business that actually comes through the door.</p>
 <p>I launched a computer business in 1999; by 2001 it had reached approximately $4 million in annual revenue. In mortgage banking I built my own company, and I spent up to $20,000 a month of my own money on mail and radio advertising. My work has also taken me through marketing and real estate. Those experiences shaped how I think about growth: useful work, honest communication and people who follow through.</p>
-<p>I’ve also written a book for business owners, <i>True North: Winning Customers with AI</i>. It is not on sale yet.</p>
+<p>I’m finishing a book for business owners. It is not on sale yet.</p>
 <p>That is the spirit of True North Partners AI. It’s not just what I do to create leads. It’s what we do together to create new business for you.</p>
 <a class="btn" href="#contact" data-book>Let’s talk about your business.</a>
 <p class="small" style="margin-top:var(--s-4)">These are facts about Mike’s earlier businesses. They are not results of True North Partners AI.</p>
@@ -563,7 +563,7 @@ footer p{margin:0}
 <label>Customers or jobs per month today<input id="c0" type="number" min="0" step="1" value="10" inputmode="numeric"><small id="c0n"></small></label>
 <label>Existing trend: change in that monthly count, each month<input id="tr" type="number" step="1" value="0" inputmode="numeric"></label>
 <label>Average billed revenue per new customer or job ($)<input id="val" type="number" min="0" step="100" value="15000" inputmode="numeric"><small id="valn"></small></label>
-<label>Assumed improvement above baseline <output id="uo">20%</output><input id="u" type="range" min="0" max="50" step="1" value="20" aria-describedby="un"><small id="un" class="assume">An assumed number you can change, not a promise.</small></label>
+<label>Assumed improvement above baseline (not our fee) <output id="uo">10%</output><input id="u" type="range" min="0" max="50" step="1" value="10" aria-describedby="un"><small id="un" class="assume">An assumed number you can change, not a promise.</small></label>
 <label>Build period <output id="ro">3 months</output><input id="r" type="range" min="1" max="12" step="1" value="3"></label>
 <p class="err" id="err" role="alert"></p>
 </form>
@@ -671,7 +671,7 @@ var SETS={},KEYS=["roof","pool"],FLD=["c0","tr","val","u","r"],subs=[];
 var DEF={
 roof:{c0:"30",tr:"0",val:"15000",cn:"an example of an established contractor, not an average",vn:"an example based on one contractor's published range (Ascent Roofing San Diego: most projects $11,000 to $17,000, checked Dec 25 2026); sellers disagree; change it to your own"},
 pool:{c0:"6",tr:"0",val:"85000",cn:"an example of an established builder, not an average",vn:"an example based on one San Diego builder's published prices (Premier Pools & Spas of San Diego: most custom pools start around $70,000, and $80,000 to $150,000 or more with a spa or upgrades, checked Dec 25 2026); change it to your own"}};
-KEYS.forEach(function(k){SETS[k]={c0:DEF[k].c0,tr:DEF[k].tr,val:DEF[k].val,u:"20",r:"3"}});
+KEYS.forEach(function(k){SETS[k]={c0:DEF[k].c0,tr:DEF[k].tr,val:DEF[k].val,u:"10",r:"3"}});
 function notes(k){var d=DEF[k],s=SETS[k];$("c0n").textContent=s.c0===d.c0?"Starting figure: "+d.cn+".":"Your figure.";
  $("valn").textContent="Assumed to stay the same for the whole period. "+(s.val===d.val?"Starting figure: "+d.vn+".":"Your figure.")}
 function saveSet(){var k=$("niche").value;FLD.forEach(function(f){SETS[k][f]=$(f).value});notes(k);subs.forEach(function(fn){fn(k)})}
@@ -700,7 +700,7 @@ else{var o=new IntersectionObserver(function(es){if(es[0].isIntersecting&&!st.st
 <h2 id="faq-h">Questions and answers</h2>
 <p class="small">Final FAQ from David’s Website Copy v5 (12/23). One more answer, “Do you use this yourself?”, is held until our own ads are running.</p>
 <details><summary>What is True North Partners AI?</summary><p>True North Partners AI is a marketing agency based in San Diego County, run by me, Mike Hatcher. We use AI-assisted advertising and quick follow-up to help home remodelers, roofers, ADU builders, landscape design-build firms and pool builders turn ad money into booked appointments and paying customers. Customers, not leads.</p></details>
-<details><summary>Who do you work with?</summary><p>Home-improvement businesses in San Diego County: home remodelers, roofers, ADU builders, landscape design-build firms and pool builders. Most are established and already advertising, and they want more of that money to turn into customers. We take a few other trades each year when the fit is right, and we only take on clients we believe we can help.</p></details>
+<details><summary>Who do you work with?</summary><p>Home-improvement businesses in San Diego County: home remodelers, roofers, ADU builders, landscape design-build firms and pool builders. Most are established and already advertising, and they want more of that money to turn into customers. We take a few other trades when the fit is right, and we only take on clients we believe we can help.</p></details>
 <details><summary>Where are you located, and what areas do you serve?</summary><p>We’re based in San Diego County. Our mailing address is 13446 Poway Rd #1037, Poway, CA 92064. We like to meet clients face to face, so we come to you, and we serve businesses across San Diego County first. Orange County, Los Angeles and the Inland Empire come next.</p></details>
 <details><summary>Do you sell leads?</summary><p>No. We run your advertising and follow-up under your business name, so every lead from your ads goes to you. We don’t sell them or pass them to another business, and you can leave with 30 days’ notice. What we count is booked appointments, customers and revenue, not a pile of phone numbers, because an inquiry is only a start.</p></details>
 <details><summary>How is this different from a lead marketplace?</summary><p>A lead marketplace charges you per lead, and the same person can be sent to several businesses at once. We don’t charge per lead, and the people who answer your ads are not sold or passed to anyone else. Your ads run under your own name, and the appointment goes on your calendar.</p></details>
