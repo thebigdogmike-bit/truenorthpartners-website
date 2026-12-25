@@ -1,0 +1,31 @@
+/* Set piece 1: "Customers, Not Leads" (Nehemiah, 2026-12-22). Phone-number dots fade; a few move onto a calendar.
+   Scroll-scrubbed (you control it), transform + opacity only, no library. Default (no JS or reduced motion) = the finished picture. */
+.sp1{background:var(--soft)}
+.sp1 .lead{font-size:var(--fs-lead);max-width:30em}
+.stage{--f:1;--c:1;--ex:1;--ey:1;--s:1;--g:1;max-width:760px;margin:var(--s-5) auto 0}
+.dots{position:relative;height:0}
+.sp-on .dots{height:clamp(190px,30vh,260px)}
+.d{position:absolute;left:calc(var(--x)*1%);top:calc(var(--y)*1%);width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:#56616D;opacity:calc(1 - var(--f))}
+.d:not(.w){transform:translateY(calc(var(--f)*14px))}
+.d.w{opacity:calc(1 - var(--g));background:#56616D;transform:translate(calc(var(--dx,0px)*var(--ex)),calc(var(--dy,0px)*var(--ey))) scale(calc(1 + var(--c)*.5))}
+.d.w::after{content:"";position:absolute;inset:0;border-radius:50%;background:var(--copper);opacity:var(--c)}
+.cal{background:#fff;border-radius:var(--r-md);padding:var(--s-4);margin-top:var(--s-4);border-top:4px solid var(--copper)}
+.cal-h,.cal-g{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.cal-h{font-size:var(--fs-xs);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);text-align:center;margin-bottom:8px}
+.cal-g{grid-auto-flow:column;grid-template-rows:repeat(2,40px)}
+.slot{position:relative;display:grid;place-items:center;border:2px dashed #C9C1B0;border-radius:8px;font-style:normal;font-size:var(--fs-xs);font-weight:600}
+.slot.b::before{content:"";position:absolute;inset:-2px;border-radius:8px;background:var(--copper-700);opacity:var(--s);transform:scale(calc(.85 + var(--s)*.15))}
+.slot.b span{position:relative;color:#fff;opacity:var(--s)}
+.phases{list-style:none;margin:var(--s-5) auto 0;padding:0;max-width:760px;display:grid;grid-template-columns:repeat(2,1fr);gap:var(--s-2) var(--s-4);color:var(--ink)}
+.phases li{font-size:var(--fs-sm);min-height:28px;display:flex;align-items:center;gap:var(--s-2);border-bottom:2px solid transparent}
+.phases b{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--navy);color:#fff;font-size:var(--fs-xs)}
+.sp1 .small{max-width:760px;margin:var(--s-4) auto 0}
+@media (min-width:640px){.phases{grid-template-columns:repeat(4,1fr)}}
+/* live tier: the stage pins under the header while the dots travel */
+.sp-on{padding-bottom:0}
+.sp-on .track{height:230vh}
+.sp-on .pin{position:sticky;top:84px;padding-bottom:var(--s-7)}
+.sp-on .phases li{transition:border-color .2s linear}
+.sp-on .phases li.on{font-weight:600;color:var(--navy);border-bottom-color:var(--copper)}
+.sp-on .phases li.on b{background:var(--copper-700)}
+@media (prefers-reduced-motion:reduce){.sp-on .phases li{transition:none}}
