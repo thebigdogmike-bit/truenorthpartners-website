@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How it works: ad to booked estimate | True North Partners AI</title>
+<meta name="description" content="How True North Partners AI works with San Diego County home-improvement companies: four steps, how we count new customers, and a calculator to try.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://truenorthpartners.ai/how-it-works/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://truenorthpartners.ai/how-it-works/">
+<meta property="og:site_name" content="True North Partners AI">
+<meta property="og:title" content="How it works: ad to booked estimate | True North Partners AI">
+<meta property="og:description" content="How True North Partners AI works with San Diego County home-improvement companies: four steps, how we count new customers, and a calculator to try.">
+<meta property="og:image" content="https://truenorthpartners.ai/media/share-image-1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="True North Partners AI: “Customers, not leads.” Marketing for San Diego County home-service owners, with a copper compass on navy.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://truenorthpartners.ai/media/share-image-1200x630.jpg">
+<meta name="twitter:image:alt" content="True North Partners AI: “Customers, not leads.” Marketing for San Diego County home-service owners, with a copper compass on navy.">
+
+<!-- DRAFT /how-it-works/ (Nehemiah, 2026-12-23). Review preview only: noindex, not linked from the live site. Canonical + sitemap entry added at release.
+     Moved here from the live homepage: "How we count progress" + the growth calculator + the longer FAQ (wireframe 12/14: the homepage keeps what earns the call).
+     Words: every sentence is already in the live homepage, David's Website Copy FINAL v4 or the Mike-approved pricing PR #2, except the page intro and step explainers marked OK?.
+     Calculator: TRADES ONLY. The medical niches (orthodontics, fertility, plastic surgery) are removed on purpose: dollar projections for a medical practice are a CA B&P 651/650 risk (flagged 12/14).
+     Pricing: unchanged from the live terms (60-day startup $2,000/mo, then 20% of lift; medical = flat fee). -->
+<link rel="preload" href="/fonts/fraunces-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/tokens.css">
+<link rel="stylesheet" href="/css/compass.css">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/setpiece2.css">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<noscript><style>@media (max-width:759px){.menubtn{display:none}.menu{display:flex;position:static;background:none;box-shadow:none;border:0;padding:0}.menu a{font-size:var(--fs-sm);min-height:44px;border:0}}</style></noscript>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--font-text);font-size:var(--fs-body);line-height:var(--lh-body);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--font-display);color:var(--navy);line-height:var(--lh-head);font-weight:600;margin:0 0 var(--s-4)}
+h1{font-size:var(--fs-h1)}h2{font-size:var(--fs-h2)}h3{font-size:var(--fs-h3)}
+p{margin:0 0 var(--s-4);max-width:var(--measure)}
+a{color:var(--copper-700)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 var(--pad)}
+section{padding:var(--s-9) 0}
+.skip{position:absolute;left:-999px;top:0;background:var(--navy);color:#fff;padding:var(--s-3) var(--s-4);z-index:30}
+.skip:focus{left:var(--s-4)}
+.ok{background:#FFF4C2;color:#3a2f00;font-family:var(--font-text);font-size:var(--fs-xs);font-weight:600;padding:2px 6px;border-radius:4px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:var(--s-4);padding:var(--s-4) var(--pad);background:var(--navy)}
+.brand{color:#fff;text-decoration:none;font-weight:600;line-height:1.2}
+.brand small{display:block;color:var(--copper-300);font-weight:500;font-size:var(--fs-xs)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:var(--tap-min);padding:var(--s-3) var(--s-5);border-radius:var(--r-sm);font-weight:600;text-decoration:none;background:var(--navy);color:#fff;transition:transform var(--t-quick) var(--ease)}
+.btn:hover{transform:translateY(-1px)}
+.on-navy .btn,.top .btn{background:var(--cream);color:var(--navy)}
+.on-navy{background:var(--navy);color:#E8ECF0}
+.on-navy h1,.on-navy h2,.on-navy h3{color:#fff}
+.on-navy a:not(.btn){color:var(--copper-300)}
+.crumbs{font-size:var(--fs-sm);margin:0 0 var(--s-5)}
+.crumbs a{display:inline-flex;align-items:center;min-height:24px}
+.hero{padding:var(--s-8) 0 var(--s-8)}
+.hero .lead{font-size:var(--fs-lead);max-width:34em}
+.small{font-size:var(--fs-sm);color:var(--muted)}
+.on-navy .small{color:#C9D1D9}
+/* the four bearings, in full */
+.steps{list-style:none;counter-reset:st;margin:var(--s-6) 0 0;padding:0;display:grid;gap:var(--s-5)}
+.steps li{counter-increment:st;display:grid;grid-template-columns:56px minmax(0,1fr);gap:var(--s-5);background:#fff;border-radius:var(--r-md);border-left:4px solid var(--copper);padding:var(--s-6)}
+.steps li::before{content:counter(st);width:48px;height:48px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:var(--font-display);font-size:24px}
+.steps .bw{display:block;font-size:var(--fs-xs);letter-spacing:.08em;text-transform:uppercase;color:var(--copper-700);font-weight:600}
+.steps h3{margin:var(--s-1) 0 var(--s-3)}
+.steps p{margin:0 0 var(--s-3);font-size:var(--fs-sm);max-width:44em}
+.steps .who{font-size:var(--fs-xs);color:var(--muted);font-weight:600;margin:0}
+.steps.route::before,.steps.route::after{display:none}
+.steps li.h{border-left-color:var(--navy);background:var(--soft)}
+.steps li.h .bw{color:var(--navy)}
+/* the first 90 days */
+.timeline{list-style:none;margin:var(--s-6) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s-5)}
+.timeline li{border-top:4px solid var(--copper-300);padding-top:var(--s-4)}
+.timeline b{display:block;font-family:var(--font-display);font-size:var(--fs-h3);color:#fff;margin-bottom:var(--s-2)}
+.timeline span{font-size:var(--fs-sm);color:#E8ECF0}
+/* both sides */
+.both{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--s-6);margin-top:var(--s-6)}
+.both div{background:#fff;border-radius:var(--r-md);padding:var(--s-6);border-top:4px solid var(--navy)}
+.both ul{margin:var(--s-3) 0 0;padding-left:1.2em}.both li{margin-bottom:var(--s-3);font-size:var(--fs-sm)}
+/* growth / calculator, moved from the homepage */
+.grow{background:linear-gradient(180deg,#152130 0%,#1D2B3A 100%);color:#E8ECF0}
+.grow .lead{font-size:var(--fs-lead)}
+.pledge{font-family:var(--font-display);font-size:var(--fs-h3);color:#fff;max-width:26em;line-height:1.25;margin:var(--s-6) 0 var(--s-4)}
+.feenote{font-size:var(--fs-sm);color:#C9D1D9;max-width:48em}
+.dash{display:grid;grid-template-columns:minmax(240px,300px) minmax(0,1fr);gap:22px;margin-top:36px}
+.ctl,.plot{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.10);border-radius:18px;padding:22px}
+.ctl{margin:0}
+.ctl label{display:block;font-size:14px;line-height:1.35;color:#C9D3DD;margin:0 0 16px}
+.ctl input[type=number],.ctl select{display:block;width:100%;margin-top:6px;padding:10px 12px;font:inherit;font-size:16px;font-weight:600;color:#fff;background:rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.18);border-radius:8px}
+.ctl select option{color:#1D2B3A}
+.ctl input[type=range]{display:block;width:100%;margin-top:10px;accent-color:#D98A4E}
+.ctl output{float:right;font-weight:700;color:#F0B27E}
+.ctl small{display:block;margin-top:6px;font-size:14px;line-height:1.35;color:#9FB0C0}
+.err{color:#FFB4A1;font-size:14px;line-height:1.4;margin:0 0 12px}
+.err:empty{display:none}
+.disc{font-size:14px;line-height:1.45;color:#AEBBC9;margin:14px 0 0;max-width:36em}
+.plot{position:relative;min-width:0}
+.ph{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;color:#C9D3DD;margin-bottom:6px}
+.ph button{font:inherit;font-size:14px;color:var(--soft);background:none;border:1px solid rgba(255,255,255,.28);border-radius:16px;padding:5px 12px;cursor:pointer}
+#chart{display:block;width:100%;touch-action:pan-y;font-family:inherit;cursor:crosshair}
+.tip{position:absolute;pointer-events:none;background:#F5F0E6;color:#1D2B3A;border-radius:10px;padding:10px 12px;font-size:14px;line-height:1.45;box-shadow:0 8px 24px rgba(0,0,0,.35);width:238px;opacity:0;transition:opacity .2s}
+.tip.on{opacity:1}.tip b{font-size:15px}.tip i{font-style:normal;color:#6a7480}
+.boxes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+.box{background:rgba(0,0,0,.22);border-radius:14px;padding:16px 18px}
+.box span{display:block;font-size:14px;line-height:1.3;color:#C9D3DD;min-height:2.6em}
+.box b{display:block;font-size:clamp(24px,2.7vw,38px);line-height:1.15;color:#fff;font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.box.k b{color:#F0B27E}
+.box em{display:block;font-style:normal;font-size:14px;line-height:1.35;color:#9FB0C0;margin-top:4px}
+.rr{font-size:14px;line-height:1.45;color:#9FB0C0;margin:12px 0 0;max-width:36em}
+@media (max-width:860px){.dash{grid-template-columns:1fr}.boxes{grid-template-columns:1fr}.box span{min-height:0}}
+.ctl label{font-size:16px}.ctl small,.box em,.rr,.disc,.ph,.ph button{font-size:14px}
+.ctl select,.ctl input[type=number]{min-height:44px}
+.ctl input[type=range]{min-height:44px}
+.go{margin-top:var(--s-7)}
+/* faq */
+details{border-bottom:1px solid var(--soft);padding:var(--s-4) 0}
+summary{cursor:pointer;font-weight:600;color:var(--navy);min-height:var(--tap-min);display:flex;align-items:center;font-size:var(--fs-lead)}
+details p{margin:var(--s-3) 0 0}
+.close{text-align:center}.close p,.close h2{margin-left:auto;margin-right:auto}
+footer{padding:var(--s-7) 0;background:var(--navy-950);color:#C9D1D9;font-size:var(--fs-sm)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:var(--s-5) var(--s-8)}
+footer a{color:var(--copper-300);display:inline-block;padding:3px 0}
+footer p{margin:0}
+@media (max-width:860px){
+ .btn{text-align:center}
+ section{padding:var(--s-8) 0}
+ .hero{padding:var(--s-6) 0 var(--s-7)}
+ .timeline,.both{grid-template-columns:1fr}
+ .steps li{grid-template-columns:40px minmax(0,1fr);gap:var(--s-4);padding:var(--s-5) var(--s-4)}
+ .steps li::before{width:40px;height:40px;font-size:20px}
+}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+</style>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://truenorthpartners.ai/"}, {"@type": "ListItem", "position": 2, "name": "How it works", "item": "https://truenorthpartners.ai/how-it-works/"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do you get paid?", "acceptedAnswer": {"@type": "Answer", "text": "We start with a paid 60-day startup. After that, part of our pay depends on your growth above a baseline we agree on together, figured the way your agreement spells out. If you don’t grow above your baseline, we don’t earn a growth share."}}, {"@type": "Question", "name": "What happens if my revenue doesn’t go up?", "acceptedAnswer": {"@type": "Answer", "text": "After the startup, if there’s no growth above your baseline, we don’t earn a growth share. The startup fee still applies, and I’ll tell you that up front. If results disappoint, we sit down together, go through the numbers and find where things stalled. I can’t promise growth, and I won’t. But I won’t dress up activity and call it success."}}, {"@type": "Question", "name": "Do you guarantee results?", "acceptedAnswer": {"@type": "Answer", "text": "No. I can’t promise growth, and I won’t. What we do instead is share the risk: after the 60-day startup, part of our pay depends on growth above your baseline. And you’ll see the same numbers we see, on a dashboard you can check from your phone."}}, {"@type": "Question", "name": "How do you measure the growth?", "acceptedAnswer": {"@type": "Answer", "text": "Before we start, we write down your baseline: your current revenue and its normal pattern, seasons included. Then we count new business above that line, using a method we both sign off on. Inquiries, booked estimates, paying customers and revenue won (contract value) are different numbers, and we keep them separate. That way nobody argues later about what counts."}}, {"@type": "Question", "name": "How will I know how it’s going?", "acceptedAnswer": {"@type": "Answer", "text": "You’ll have a dashboard you can check on your phone. Once a month we sit down together, over lunch if you like, and go through it: how many people reached out, how many booked, how many showed up and how many became customers. Most people just carry it around in their head. I prefer a dashboard approach."}}, {"@type": "Question", "name": "Do I have to understand AI to work with you?", "acceptedAnswer": {"@type": "Answer", "text": "No. You know your business and your customers, and that’s the hard part. We bring the AI tools and the people who run them. You tell us what a good customer looks like and make sure the work sounds like you. Nothing runs under your name until you’ve said yes."}}, {"@type": "Question", "name": "Is there a long contract or a cancellation fee?", "acceptedAnswer": {"@type": "Answer", "text": "No long contract. Either of us can end it with 30 days’ notice, and your written agreement spells out exactly how. If it isn’t working for both of us, we shake hands and go our separate ways, and nobody has to call a lawyer to do it."}}, {"@type": "Question", "name": "Is my ad budget included?", "acceptedAnswer": {"@type": "Answer", "text": "No. Your ad budget is separate, and you set it. You pay Google and Meta directly, in your own accounts, so you can always see exactly what was spent. Our startup fee and our share of the growth are what you pay us, plus phone and texting costs at cost. Your written agreement spells out all of it."}}]}]</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<div class="lock"><svg class="cmp" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><circle class="ring" cx="60" cy="60" r="52" stroke-width="5"/><g stroke="#F5F0E6" stroke-linecap="round" stroke-width="5"><line x1="60" y1="8" x2="60" y2="20"/><line x1="112" y1="60" x2="100" y2="60"/><line x1="60" y1="112" x2="60" y2="100"/><line x1="8" y1="60" x2="20" y2="60"/></g><g id="n"><polygon class="head" points="60,16 73,60 47,60"/><polygon class="tail" points="47,60 73,60 60,102"/><circle class="hub" cx="60" cy="60" r="6"/></g></svg><a class="brand" href="/">True North Partners AI<small>Customers, Not Leads.</small></a></div>
+<span class="bearing" aria-hidden="true"></span>
+<button class="menubtn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+<nav class="menu" id="menu" aria-label="Main"><a href="/">Home</a><a href="/who-we-help/">Who we help</a><a href="/how-it-works/" aria-current="page">How it works</a></nav>
+<a class="btn" href="#contact" data-book>Let’s talk</a>
+<span class="thread" aria-hidden="true"></span>
+</header>
+<main id="main">
+
+<section class="hero on-navy" aria-labelledby="h1">
+<div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › How it works</nav>
+<h1 id="h1">From a stranger to a booked customer.</h1>
+<p class="lead">Four steps, in this order, and a real person at the one that matters most. Here’s what happens, what it costs, and how we’ll know it worked.</p>
+<a class="btn" href="#contact" data-book>Let’s talk</a>
+<p class="small" style="margin-top:var(--s-3)">A 30-minute introductory conversation with Mike. No obligation.</p>
+</div>
+</section>
+
+<section id="route" aria-labelledby="route-h">
+<div class="wrap">
+<h2 id="route-h">The four steps</h2>
+<p>The same four steps from the home page, one level deeper. We keep some of the playbook for the conversation, because the right moves depend on your business.</p>
+<ol class="steps route">
+<li><div><span class="bw">Bearing 1 · Know</span><h3>Know the niche and the customer</h3><p>Everything starts with the person you want more of: who they are, what worries them, what they ask before they call. You know this better than anyone. We ask, listen and write it down, so the ads and the follow-up sound like you and speak to them.</p><p class="who">Your knowledge, our questions.</p></div></li>
+<li><div><span class="bw">Bearing 2 · Reply</span><h3>Useful communication and follow-up</h3><p>Ads under your own name, a reply when someone raises a hand (<a href="/why-leads-dont-become-jobs/">why that is where many leads are lost</a>), and the follow-up that usually gets forgotten: the estimate from last Thursday, the service reminder, the thank-you for a referral. AI helps draft and send. Nothing runs under your name until you’ve said yes.</p><p class="who">AI-assisted, reviewed by your team.</p></div></li>
+<li class="h"><div><span class="bw">Bearing 3 · Talk</span><h3>A real human conversation</h3><p>We work to get the appointment on your calendar, and a real person sits across from a real customer. That’s your craft, not ours. We make sure the right people show up prepared; you earn the trust.</p><p class="who">People, not AI.</p></div></li>
+<li><div><span class="bw">Bearing 4 · Measure</span><h3>Customers and revenue, measured</h3><p>We count what matters: booked estimates, paying customers and revenue won (contract value), kept as separate numbers, against a baseline we write down together before we start. Once a month we sit down and go through it.</p><p class="who">Looked at together.</p></div></li>
+</ol>
+</div>
+</section>
+
+<section class="on-navy" id="start" aria-labelledby="start-h">
+<div class="wrap">
+<h2 id="start-h">What happens next</h2>
+<ol class="timeline">
+<li><b>A first conversation.</b><span>We talk about your business and whether we’re a good fit.</span></li>
+<li><b>A 60-day startup.</b><span>We agree the baseline for your existing revenue and set up the work. Then we both decide whether to go on.</span></li>
+<li><b>Ongoing work.</b><span>The work continues, and we look at customers won and additional revenue together.</span></li>
+</ol>
+<p class="small" style="margin-top:var(--s-6)">The exact scope is agreed in writing before we begin. <a href="/terms.html">See the current terms: how we work together, and what it costs</a></p>
+</div>
+</section>
+
+<section aria-labelledby="both-h">
+<div class="wrap">
+<h2 id="both-h">Trust runs both ways.</h2>
+<p>A partnership only works if both sides are straight with each other.</p>
+<div class="both">
+<div><h3>What you can expect from us</h3><ul><li>Your name on the ads. Every lead from your ads goes to you, and we don’t sell them or pass them to another business.</li><li>Nothing runs until you say yes.</li><li>The same numbers we see, on a dashboard, plus a monthly sit-down with Mike.</li><li>No promises of growth. We share the risk instead.</li></ul></div>
+<div><h3>What we ask of you</h3><ul><li>Honest numbers to set the baseline: your current revenue and its normal pattern.</li><li>Honest revenue numbers afterward, so we can count the lift fairly.</li><li>A few minutes to tell us what a good customer looks like and to check that the work sounds like you.</li><li>Showing up for the conversation that turns an appointment into a customer.</li></ul></div>
+</div>
+</div>
+</section>
+
+<section class="sp2" id="two-reports" aria-labelledby="two-h">
+<div class="wrap">
+<h2 id="two-h">Two ways to read a monthly report</h2>
+<p class="lead">Many marketing reports are full of numbers that move. The question is which numbers.</p>
+<div class="sp2-tabs" role="tablist" aria-label="Choose a report">
+<button class="sp2-tab" role="tab" id="sp2-t0" aria-controls="sp2-p0" aria-selected="true">A report that counts activity</button>
+<button class="sp2-tab" role="tab" id="sp2-t1" aria-controls="sp2-p1" aria-selected="false" tabindex="-1">A report that counts customers</button>
+</div>
+<div class="sp2-panels">
+<div class="sp2-panel act" id="sp2-p0" role="tabpanel" aria-labelledby="sp2-t0">
+<h3>Activity</h3>
+<div role="img" aria-label="Illustration: four bars for impressions, clicks, followers and rankings, all long, with nothing on a calendar."><ul class="sp2-rows" aria-hidden="true">
+<li><span class="nm">Impressions</span><span class="bar" style="--w:92%"></span></li>
+<li><span class="nm">Clicks</span><span class="bar" style="--w:74%"></span></li>
+<li><span class="nm">Followers</span><span class="bar" style="--w:81%"></span></li>
+<li><span class="nm">Rankings</span><span class="bar" style="--w:66%"></span></li>
+</ul></div>
+<p class="sp2-cap">Busy numbers. They can all go up while the phone stays quiet, so on their own they can’t tell you whether you’re better off.</p>
+</div>
+<div class="sp2-panel res" id="sp2-p1" role="tabpanel" aria-labelledby="sp2-t1">
+<h3>Customers</h3>
+<div role="img" aria-label="Illustration: four steps counted separately: estimates booked, estimates held, jobs won, revenue won (contract value)."><ul class="sp2-rows" aria-hidden="true">
+<li><span class="nm">Estimates booked</span><span class="bar" style="--w:100%"></span></li>
+<li><span class="nm">Estimates held</span><span class="bar" style="--w:75%"></span></li>
+<li><span class="nm">Jobs won</span><span class="bar" style="--w:45%"></span></li>
+<li><span class="nm">Revenue won (contract value)</span><span class="bar" style="--w:30%"></span></li>
+</ul></div>
+<p class="sp2-cap">Fewer, truer numbers, kept as separate lines, each one closer to your bank account. This is the report we build with you, against a baseline we write down first.</p>
+<p class="small">Your growth share is figured only from the Scoreboard in your agreement, not from this card.</p>
+</div>
+</div>
+<p class="small sp2-note">An illustration of the idea. The bars are not data, not a client result and not a promise.</p>
+</div>
+</section>
+
+<section class="grow" id="growth" aria-labelledby="grow-h">
+<div class="wrap">
+<h2 id="grow-h">How we count progress</h2>
+<p class="lead">More messages and more leads show that a process is busier. Customers, and what they contribute after the cost of serving them, help show whether it is working.</p>
+<p class="lead">We start with an agreed baseline for existing revenue and its expected trend, then examine the additional business above it. Inquiries, booked estimates, paying customers and revenue won (contract value) are different numbers, and we keep them separate. That way nobody argues later about what counts. We also need to understand the sources of change; a rise after AI is introduced does not, by itself, prove that AI caused it.</p>
+<p class="pledge">After a 60-day startup, part of our pay depends on your growth above your agreed baseline.* If you don’t grow, we don’t earn a growth share.</p>
+<p><a href="/terms.html">See the current terms: how we work together, and what it costs</a></p>
+<p class="feenote">* Medical, dental and other licensed healthcare practices: we work for a flat fee, in place of the startup and revenue-based terms. That fee is agreed in advance, based on the scope of the work and the circumstances of the practice. It is not tied to the number of patients or to patient revenue.</p>
+<h3 style="margin-top:var(--s-8)">See what growth above your baseline could look like.</h3>
+<p class="lead">Your existing trend keeps going. The shaded area shows the additional revenue in this example, using the improvement and build time you choose.</p>
+<div class="dash" id="dash">
+<form class="ctl" id="ctl" onsubmit="return false">
+<label>Business niche<select id="niche"><option value="roof" data-l="a roofing business">Roofing</option><option value="pool" data-l="a pool-installation business">Pool installation</option><option value="own" data-l="a home-improvement business (your own numbers)">Another home-improvement business (type your own numbers)</option></select><small>Loads starting figures. Change any of them.</small></label>
+<label>Customers or jobs per month today<input id="c0" type="number" min="0" step="1" value="10" inputmode="numeric"><small id="c0n"></small></label>
+<label>Existing trend: change in that monthly count, each month<input id="tr" type="number" step="1" value="0" inputmode="numeric"></label>
+<label>Average billed revenue per new customer or job ($)<input id="val" type="number" min="0" step="100" value="15000" inputmode="numeric"><small id="valn"></small></label>
+<label>Example improvement above baseline (not our fee) <output id="uo">10%</output><input id="u" type="range" min="0" max="50" step="1" value="10"></label>
+<label>Build period <output id="ro">3 months</output><input id="r" type="range" min="1" max="12" step="1" value="3"></label>
+<p class="err" id="err" role="alert"></p>
+</form>
+<div class="plot" id="plot">
+<div class="ph"><span id="ex">Example: a roofing business · monthly billed revenue ($)</span><button id="replay" type="button">Replay</button></div>
+<svg id="chart" role="img" aria-label="Line chart of monthly billed revenue: an illustrative prior trend, a projected baseline, and a modeled growth scenario that starts today, with the gap between them shaded."></svg>
+<div class="tip" id="tip"></div>
+<div class="boxes">
+<div class="box"><span>Monthly revenue today</span><b id="b1">$0</b><em>Current baseline</em></div>
+<div class="box k"><span>Modeled added monthly revenue</span><b id="b2">$0</b><em id="b2n">Month 3</em></div>
+<div class="box k"><span>Modeled additional revenue in the first 12 months</span><b id="b3">$0</b><em id="b3n">Sum of the twelve monthly gaps</em></div>
+</div>
+<p class="rr" id="rr"></p>
+<p class="disc">Illustrative scenario—not a forecast, guarantee or client result. Actual outcomes depend on your business, implementation, customer decisions and human follow-through.</p>
+</div>
+</div>
+<p class="go"><a class="btn" style="background:var(--cream);color:var(--navy)" href="#contact" data-book>Let’s talk about your business.</a></p>
+<p class="small" style="margin-top:var(--s-3)">A 30-minute introductory conversation with Mike. No obligation.</p>
+</div>
+</section>
+
+<section id="faq" aria-labelledby="faq-h">
+<div class="wrap">
+<h2 id="faq-h">Questions about money, measuring and fit</h2>
+<p class="small">More answers on the <a href="/#faq">home page</a>.</p>
+<details><summary>How do you get paid?</summary><p>We start with a paid 60-day startup. After that, part of our pay depends on your growth above a baseline we agree on together, figured the way your agreement spells out. If you don’t grow above your baseline, we don’t earn a growth share.</p></details>
+<details><summary>What happens if my revenue doesn’t go up?</summary><p>After the startup, if there’s no growth above your baseline, we don’t earn a growth share. The startup fee still applies, and I’ll tell you that up front. If results disappoint, we sit down together, go through the numbers and find where things stalled. I can’t promise growth, and I won’t. But I won’t dress up activity and call it success.</p></details>
+<details><summary>Do you guarantee results?</summary><p>No. I can’t promise growth, and I won’t. What we do instead is share the risk: after the 60-day startup, part of our pay depends on growth above your baseline. And you’ll see the same numbers we see, on a dashboard you can check from your phone.</p></details>
+<details><summary>How do you measure the growth?</summary><p>Before we start, we write down your baseline: your current revenue and its normal pattern, seasons included. Then we count new business above that line, using a method we both sign off on. Inquiries, booked estimates, paying customers and revenue won (contract value) are different numbers, and we keep them separate. That way nobody argues later about what counts.</p></details>
+<details><summary>How will I know how it’s going?</summary><p>You’ll have a dashboard you can check on your phone. Once a month we sit down together, over lunch if you like, and go through it: how many people reached out, how many booked, how many showed up and how many became customers. Most people just carry it around in their head. I prefer a dashboard approach.</p></details>
+<details><summary>Do I have to understand AI to work with you?</summary><p>No. You know your business and your customers, and that’s the hard part. We bring the AI tools and the people who run them. You tell us what a good customer looks like and make sure the work sounds like you. Nothing runs under your name until you’ve said yes.</p></details>
+<details><summary>Is there a long contract or a cancellation fee?</summary><p>No long contract. Either of us can end it with 30 days’ notice, and your written agreement spells out exactly how. If it isn’t working for both of us, we shake hands and go our separate ways, and nobody has to call a lawyer to do it.</p></details>
+<details><summary>Is my ad budget included?</summary><p>No. Your ad budget is separate, and you set it. You pay Google and Meta directly, in your own accounts, so you can always see exactly what was spent. Our startup fee and our share of the growth are what you pay us, plus phone and texting costs at cost. Your written agreement spells out all of it.</p></details>
+</div>
+</section>
+
+<section class="close on-navy" id="contact" aria-labelledby="talk-h">
+<div class="wrap">
+<h2 id="talk-h">If the way I think about this speaks to you, I’d enjoy a conversation.</h2>
+<p>We’ll both know fairly early whether it’s the right match.</p>
+<a class="btn" href="mailto:hello@truenorthpartners.ai?subject=Introductory%20conversation" data-book="close">Let’s talk about your business.</a>
+<p class="small" style="margin-top:var(--s-3);margin-left:auto;margin-right:auto">A 30-minute introductory conversation with Mike. No obligation.</p>
+<p class="contact-lines"><span>Call <a href="tel:+18582997551">(858) 299-7551</a></span><span>or email <a href="mailto:hello@truenorthpartners.ai">hello@truenorthpartners.ai</a></span><span class="cl-note">We’ll find a time that works.</span></p>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+<p><strong>True North Partners AI L.L.C.</strong><br>Mailing address:<br>13446 Poway Rd #1037<br>Poway, CA 92064</p>
+<p><a href="tel:+18582997551">(858) 299-7551</a><br><a href="mailto:hello@truenorthpartners.ai">hello@truenorthpartners.ai</a></p>
+<p><a href="/terms.html">How we work together, and what it costs</a><br><a href="/privacy.html">Privacy notice</a><br><a href="/terms-of-use.html">Website terms of use</a></p>
+<p>© 2026 True North Partners AI L.L.C.</p>
+</div>
+</footer>
+<div class="callbar" id="callbar" role="region" aria-label="Call or book"><a class="cb-call" href="tel:+18582997551">Call (858) 299-7551</a><a class="cb-book" href="#contact" data-book>Book a call</a></div>
+<script src="/js/compass.js" defer></script>
+<script src="/js/site.js" defer></script>
+<script src="/js/setpiece2.js" defer></script>
+<script>
+/* Growth-above-baseline scenario. Formulas exactly as in the work order (2026-11-13):
+   baseline_customers(t)=C0+s*t; baseline_revenue=that*V; lift(t)=0 for t<=0, u*min(t/r,1) for t>0;
+   scenario=baseline*(1+lift); additional=scenario-baseline; first_year=sum of additional for months 1..12. */
+(function(){
+"use strict";
+var $=function(id){return document.getElementById(id)},svg=$("chart");if(!svg)return;
+var NS="http://www.w3.org/2000/svg",reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+var money=new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",maximumFractionDigits:0});
+function model(C0,s,V,u,r){var tmin=-24;if(s>0&&C0+s*tmin<0)tmin=Math.ceil(-C0/s);
+ var o={tmin:tmin,C0:C0,s:s,V:V,u:u,r:r,first:0};
+ o.cust=function(t){return C0+s*t};o.base=function(t){return(C0+s*t)*V};o.lift=function(t){return t<=0?0:u*Math.min(t/r,1)};
+ o.scen=function(t){return o.base(t)*(1+o.lift(t))};o.add=function(t){return o.scen(t)-o.base(t)};
+ for(var m=1;m<=12;m++)o.first+=o.add(m);return o}
+window.__tnpCheck=(function(){var m=model(30,1,10000,.2,3),z=model(30,1,10000,0,3),g=0;for(var t=-24;t<=12;t++)g=Math.max(g,Math.abs(z.add(t)));
+ return{today:m.base(0),m3base:m.base(3),m3total:m.scen(3),m3add:m.add(3),firstYear:Math.round(m.first*100)/100,runRate12:m.add(12)*12,zeroLiftMaxGap:g,zeroLiftFirstYear:z.first}})();
+function el(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);(p||svg).appendChild(e);return e}
+var W=900,H=440,ml=64,mr=18,mt=34,mb=40,pw,ph,ymax=1,M=null;
+var defs=el("defs",{}),cb=el("rect",{x:0,y:0,width:0,height:0},el("clipPath",{id:"tnpcb"},defs)),cs=el("rect",{x:0,y:0,width:0,height:0},el("clipPath",{id:"tnpcs"},defs));
+var gGrid=el("g",{}),area=el("path",{fill:"#D98A4E","fill-opacity":".24","clip-path":"url(#tnpcs)"}),
+ pPast=el("path",{fill:"none",stroke:"#8FA0B3","stroke-width":3,"clip-path":"url(#tnpcb)"}),
+ pFut=el("path",{fill:"none",stroke:"#8FA0B3","stroke-width":3,"stroke-dasharray":"7 7","clip-path":"url(#tnpcb)"}),
+ pScen=el("path",{fill:"none",stroke:"#D98A4E","stroke-width":4,"stroke-linejoin":"round","stroke-linecap":"round","clip-path":"url(#tnpcs)"}),
+ today=el("line",{stroke:"#F5F0E6","stroke-width":1.5,"stroke-dasharray":"3 5"}),gLab=el("g",{}),
+ head=el("g",{}),hl=el("line",{stroke:"#F5F0E6","stroke-width":1,opacity:".55"},head),hb=el("circle",{r:5,fill:"#8FA0B3"},head),hs=el("circle",{r:6.5,fill:"#D98A4E",stroke:"#fff","stroke-width":2},head);
+function X(t){return ml+(t+24)/36*pw}function Y(v){return mt+ph-v/ymax*ph}
+function nice(v){if(!(v>0))return 1;var p=Math.pow(10,Math.floor(Math.log(v)/Math.LN10)),f=v/p;return(f<=1?1:f<=2?2:f<=2.5?2.5:f<=5?5:10)*p}
+function short(v){return v>=1e6?"$"+(Math.round(v/1e5)/10)+"M":v>=1e3?"$"+Math.round(v/1e3)+"k":"$"+Math.round(v)}
+function txt(x,y,s,a,o){var t=el("text",{x:x,y:y,fill:o&&o.f||"#AEBBC9","font-size":o&&o.z||12.5,"text-anchor":a||"start","font-weight":o&&o.w||500},gLab);t.textContent=s;return t}
+var st={reveal:reduce?1:0,sweep:reduce?12:0,sel:3,hover:null,playing:false,t0:0,D:[0,0,0],T:[0,0,0],started:false,raf:0};
+function read(){var C0=parseFloat($("c0").value),s=parseFloat($("tr").value),V=parseFloat($("val").value),u=parseFloat($("u").value)/100,r=parseInt($("r").value,10),e="";
+ if(!isFinite(C0)||C0<0)e="Enter the customers or jobs per month as zero or more.";
+ else if(!isFinite(s))e="Enter the monthly trend as a number. Use 0 for no change.";
+ else if(!isFinite(V)||V<0)e="Enter the average billed revenue as zero or more.";
+ else if(!(r>=1))e="The build period must be at least one month.";
+ else if(C0+s*12<0)e="With this trend the monthly count falls below zero within the year. Enter a smaller decline.";
+ $("err").textContent=e;$("uo").textContent=Math.round(u*100)+"%";$("ro").textContent=r+(r===1?" month":" months");
+ if(e)return null;return model(C0,s,V,u,r)}
+function layout(){var w=svg.clientWidth||svg.getBoundingClientRect().width||900;W=Math.max(300,Math.round(w));H=W>640?430:W>440?360:310;ml=W>440?66:52;
+ svg.setAttribute("viewBox","0 0 "+W+" "+H);svg.style.height=H+"px";pw=W-ml-mr;ph=H-mt-mb}
+function line(f,a,b){var d="";for(var t=a;t<=b;t++)d+=(t===a?"M":"L")+X(t).toFixed(1)+" "+Y(f(t)).toFixed(1);return d}
+function render(){layout();var m=read();if(m)M=m;if(!M)return;m=M;
+ var top=Math.max(m.scen(12),m.base(12),m.base(m.tmin),m.base(0),1),step=nice(top/4);ymax=Math.ceil(top*1.06/step)*step;
+ while(gGrid.firstChild)gGrid.removeChild(gGrid.firstChild);while(gLab.firstChild)gLab.removeChild(gLab.firstChild);
+ for(var v=0;v<=ymax+1;v+=step){el("line",{x1:ml,x2:W-mr,y1:Y(v),y2:Y(v),stroke:"#fff","stroke-opacity":v===0?".28":".08"},gGrid);txt(ml-8,Y(v)+4,short(v),"end")}
+ var xs=W>440?[[-24,"2 years ago"],[-12,"1 year ago"],[0,"Today"],[12,"Month 12"]]:[[-24,"−24 mo"],[-12,"−12"],[0,"Today"],[12,"+12"]];
+ xs.forEach(function(q){txt(X(q[0]),H-14,q[1],q[0]===-24?"start":q[0]===12?"end":"middle")});
+ pPast.setAttribute("d",line(m.base,m.tmin,0));pFut.setAttribute("d",line(m.base,0,12));pScen.setAttribute("d",line(m.scen,0,12));
+ var d=line(m.scen,0,12);for(var t=12;t>=0;t--)d+="L"+X(t).toFixed(1)+" "+Y(m.base(t)).toFixed(1);area.setAttribute("d",d+"Z");
+ today.setAttribute("x1",X(0));today.setAttribute("x2",X(0));today.setAttribute("y1",mt-8);today.setAttribute("y2",mt+ph);
+ txt(X(0),mt-14,"Partnership begins","middle",{f:"#F5F0E6",w:600});
+ var mid=Math.round((m.tmin)/2);txt(X(mid),Y(m.base(mid))-(m.s>=0?14:-24),"Illustrative prior trend","end");
+ var gap=Y(m.base(12))-Y(m.scen(12));
+ txt(W-mr-2,Y(Math.min(m.base(7),m.base(12)))+24,"Projected baseline","end");
+ if(gap>10)txt(W-mr-2,Y(m.scen(12))-12,"Modeled growth scenario","end",{f:"#F0B27E",w:600});
+ if(m.tmin>-24)txt(ml+6,mt+ph-8,"Prior trend shortened: this trend starts from zero "+(-m.tmin)+" months ago.","start",{z:11.5});
+ $("ex").textContent="Example: "+($("niche").selectedOptions[0]?$("niche").selectedOptions[0].getAttribute("data-l"):"")+" · monthly billed revenue ($)";
+ $("rr").textContent="For comparison only: the month-12 gap, annualized, would be "+money.format(m.add(12)*12)+". That is a run rate, not the first-year total above.";
+ paint()}
+function paint(){if(!M)return;var m=M,x0=X(m.tmin),xr=x0+(X(12)-x0)*st.reveal;
+ cb.setAttribute("x",0);cb.setAttribute("width",Math.max(0,xr+3));cb.setAttribute("height",H);
+ cs.setAttribute("x",X(0));cs.setAttribute("width",Math.max(0,X(st.sweep)-X(0)+ (st.sweep>=12?6:0)));cs.setAttribute("height",H);
+ today.setAttribute("opacity",st.reveal>=((X(0)-x0)/(X(12)-x0))?1:0);
+ var t=st.hover!==null?st.hover:(st.playing?st.sweep:st.sel),show=st.sweep>0||st.hover!==null;
+ head.setAttribute("opacity",show?1:0);hl.setAttribute("x1",X(t));hl.setAttribute("x2",X(t));hl.setAttribute("y1",mt);hl.setAttribute("y2",mt+ph);
+ hb.setAttribute("cx",X(t));hb.setAttribute("cy",Y(m.base(t)));hs.setAttribute("cx",X(t));hs.setAttribute("cy",Y(m.scen(t)));hs.setAttribute("opacity",t>0?1:0);
+ var mo=st.playing?Math.max(1,Math.min(12,Math.round(st.sweep))):st.sel,cum=0;for(var k=1;k<=mo;k++)cum+=m.add(k);
+ st.T[0]=m.base(0);st.T[1]=m.add(mo);st.T[2]=st.playing?cum:m.first;
+ var pc=Math.round(m.lift(mo)*1000)/10;
+ $("b2n").textContent="Month "+mo+" · "+pc+"% above that month’s baseline";
+ $("b3n").textContent=st.playing?"Running total through month "+mo:"Sum of the twelve monthly gaps, build period included";
+ var tip=$("tip"),ti=Math.round(t);
+ if(show){var h="<b>"+(ti===0?"Today":ti<0?(-ti)+" months ago":"Month "+ti)+"</b><br>";
+  if(ti<=0)h+="<i>Illustrative prior trend</i><br>Baseline "+money.format(m.base(ti))+"<br><i>"+(Math.round(m.cust(ti)*10)/10)+" customers that month</i>";
+  else h+="Projected baseline "+money.format(m.base(ti))+"<br>Modeled total "+money.format(m.scen(ti))+"<br>Added "+money.format(m.add(ti))+"<br><i>Expected customers: "+(Math.round(m.cust(ti)*10)/10)+" baseline, "+(Math.round(m.cust(ti)*(1+m.lift(ti))*10)/10)+" modeled</i>";
+  tip.innerHTML=h;var sr=svg.getBoundingClientRect(),pr=$("plot").getBoundingClientRect(),px=sr.left-pr.left+X(t)/W*sr.width,left=px+14;
+  if(ti>0||left+214>pr.width-8)left=px-232;tip.style.left=Math.max(8,left)+"px";tip.style.top=(sr.top-pr.top+mt+6)+"px";tip.classList.add("on")}else tip.classList.remove("on")}
+function nums(force){var moving=false;for(var i=0;i<3;i++){var d=st.T[i]-st.D[i];if(force||reduce||Math.abs(d)<1)st.D[i]=st.T[i];else{st.D[i]+=d*.16;moving=true}$("b"+(i+1)).textContent=money.format(Math.round(st.D[i]))}return moving}
+function ease(x){x=Math.min(1,Math.max(0,x));return x*x*(3-2*x)}
+function tick(now){var busy=false;
+ if(st.playing){var s=(now-st.t0)/1000;st.reveal=ease(s/1.5);st.sweep=12*ease((s-1.3)/3.6);
+  if(s>=5.1){st.playing=false;st.reveal=1;st.sweep=12;st.sel=3}else busy=true}
+ paint();if(nums(false))busy=true;st.raf=busy?requestAnimationFrame(tick):0}
+function kick(){if(!st.raf)st.raf=requestAnimationFrame(tick)}
+function play(){if(reduce){st.reveal=1;st.sweep=12;st.playing=false;render();nums(true);return}
+ st.playing=true;st.hover=null;st.t0=performance.now();st.reveal=0;st.sweep=0;st.D=[0,0,0];render();kick()}
+var SETS={},KEYS=["roof","pool","own"],FLD=["c0","tr","val","u","r"],subs=[];
+/* Starting figures per niche, proposed 14 Nov 2026 and put here with Mike's yes the same day. Sources and limits:
+   RESEARCH_niche-figures_SoCal_2026-11-14.md beside this page. cn = where the customer count comes from, vn = where the
+   revenue figure comes from. Roofing, solar and pool counts are examples: no published average was found.
+   v15, 16 Nov 2026: counts for orthodontics, plastic surgery, roofing, solar and pools resized to an established business
+   with roughly $5 million or more a year (Mike, 16 Nov). Prices unchanged. Fertility care unchanged.
+   v16, 16 Nov 2026: orthodontics and plastic surgery set back to the one-practice survey figures (Mike, 16 Nov: about $2 million and up for practices). */
+var DEF={roof:{c0:"30",tr:"0",val:"15000",cn:"an example of an established contractor, not an average",vn:"published San Diego roof-replacement prices"},
+pool:{c0:"6",tr:"0",val:"85000",cn:"an example of an established builder, not an average",vn:"published San Diego builder prices for a custom pool"},
+own:{c0:"10",tr:"0",val:"20000",cn:"a placeholder so you can type your own, not an average",vn:"a placeholder so you can type your own, not an average"}};
+KEYS.forEach(function(k){SETS[k]={c0:DEF[k].c0,tr:DEF[k].tr,val:DEF[k].val,u:"10",r:"3"}});
+function notes(k){var d=DEF[k],s=SETS[k];$("c0n").textContent=s.c0===d.c0?"Starting figure: "+d.cn+".":"Your figure.";
+ $("valn").textContent="Assumed to stay the same for the whole period. "+(s.val===d.val?"Starting figure: "+d.vn+".":"Your figure.")}
+function saveSet(){var k=$("niche").value;FLD.forEach(function(f){SETS[k][f]=$(f).value});notes(k);subs.forEach(function(fn){fn(k)})}
+function loadSet(k){$("niche").value=k;FLD.forEach(function(f){$(f).value=SETS[k][f]});notes(k)}
+function fresh(){if(!st.playing){st.reveal=1;st.sweep=12}render();kick()}
+FLD.forEach(function(id){$(id).addEventListener("input",function(){saveSet();fresh()})});
+$("niche").addEventListener("input",function(){loadSet($("niche").value);fresh()});
+window.__tnpGrowth={model:model,money:money,sets:SETS,defs:DEF,keys:KEYS,select:function(k){loadSet(k);fresh()},subscribe:function(fn){subs.push(fn)},
+ calc:function(k){var s=SETS[k],C0=parseFloat(s.c0),t=parseFloat(s.tr),V=parseFloat(s.val),u=parseFloat(s.u)/100,r=parseInt(s.r,10);
+  if(!isFinite(C0)||C0<0||!isFinite(t)||!isFinite(V)||V<0||!(r>=1)||C0+t*12<0)return null;return model(C0,t,V,u,r)}};
+$("replay").addEventListener("click",play);
+function pick(e){if(!M||st.playing)return;var r=svg.getBoundingClientRect(),t=Math.round(((e.clientX-r.left)/r.width*W-ml)/pw*36-24);t=Math.max(M.tmin,Math.min(12,t));st.hover=t;if(t>=1)st.sel=t;paint();kick()}
+svg.addEventListener("pointermove",pick);svg.addEventListener("pointerdown",pick);
+svg.addEventListener("pointerleave",function(){st.hover=null;paint()});
+window.addEventListener("resize",function(){render()});
+loadSet($("niche").value);render();nums(true);
+if(reduce||!("IntersectionObserver" in window)){st.reveal=1;st.sweep=12;render();nums(true)}
+else{var o=new IntersectionObserver(function(es){if(es[0].isIntersecting&&!st.started){st.started=true;o.disconnect();play()}},{threshold:.3});o.observe($("plot"))}
+})();
+</script>
+</body>
+</html>
