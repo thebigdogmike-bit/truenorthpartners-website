@@ -121,6 +121,33 @@ footer p{margin:0}
  section{padding:var(--s-8) 0}
 }
 @media (prefers-reduced-motion:reduce){.hero .mark img{animation:none}.btn{transition:none}}
+.dash{display:grid;grid-template-columns:minmax(240px,300px) minmax(0,1fr);gap:22px;margin-top:36px}
+.ctl,.plot{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.10);border-radius:18px;padding:22px}
+.ctl{margin:0}
+.ctl label{display:block;font-size:14px;line-height:1.35;color:#C9D3DD;margin:0 0 16px}
+.ctl input[type=number],.ctl select{display:block;width:100%;margin-top:6px;padding:10px 12px;font:inherit;font-size:16px;font-weight:600;color:#fff;background:rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.18);border-radius:8px}
+.ctl select option{color:#1D2B3A}
+.ctl input[type=range]{display:block;width:100%;margin-top:10px;accent-color:#D98A4E}
+.ctl output{float:right;font-weight:700;color:#F0B27E}
+.ctl small{display:block;margin-top:6px;font-size:14px;line-height:1.35;color:#9FB0C0}
+.err{color:#FFB4A1;font-size:14px;line-height:1.4;margin:0 0 12px}
+.err:empty{display:none}
+.disc{font-size:14px;line-height:1.45;color:#AEBBC9;margin:14px 0 0;max-width:36em}
+.plot{position:relative;min-width:0}
+.ph{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;color:#C9D3DD;margin-bottom:6px}
+.ph button{font:inherit;font-size:14px;color:var(--soft);background:none;border:1px solid rgba(255,255,255,.28);border-radius:16px;padding:5px 12px;cursor:pointer}
+#chart{display:block;width:100%;touch-action:pan-y;font-family:inherit;cursor:crosshair}
+.tip{position:absolute;pointer-events:none;background:#F5F0E6;color:#1D2B3A;border-radius:10px;padding:10px 12px;font-size:14px;line-height:1.45;box-shadow:0 8px 24px rgba(0,0,0,.35);width:238px;opacity:0;transition:opacity .2s}
+.tip.on{opacity:1}.tip b{font-size:15px}.tip i{font-style:normal;color:#6a7480}
+.boxes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+.box{background:rgba(0,0,0,.22);border-radius:14px;padding:16px 18px}
+.box span{display:block;font-size:14px;line-height:1.3;color:#C9D3DD;min-height:2.6em}
+.box b{display:block;font-size:clamp(24px,2.7vw,38px);line-height:1.15;color:#fff;font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.box.k b{color:#F0B27E}
+.box em{display:block;font-style:normal;font-size:14px;line-height:1.35;color:#9FB0C0;margin-top:4px}
+.rr{font-size:14px;line-height:1.45;color:#9FB0C0;margin:12px 0 0;max-width:36em}
+@media (max-width:860px){.dash{grid-template-columns:1fr}.boxes{grid-template-columns:1fr}.box span{min-height:0}}
+.ctl small.assume{font-size:14px;color:#C9D3DD;font-weight:600}
 </style>
 <script type="application/ld+json" id="ld-home">
 {
@@ -527,7 +554,144 @@ footer p{margin:0}
 <p class="pledge">After a 60-day startup, part of our pay depends on your growth above your agreed baseline.* If you don’t grow, we don’t earn a growth share.</p>
 <p><a href="/terms.html">See the current terms: how we work together, and what it costs</a></p>
 <p class="small" style="color:#C9D1D9">* Medical, dental and other licensed healthcare practices: we work for a flat fee, in place of the startup and revenue-based terms. It is not tied to the number of patients or to patient revenue.</p>
-<p class="small" style="color:#C9D1D9">The growth calculator from the current homepage moves here in the next build.</p>
+<h3 class="rv">See what growth above your baseline could look like.</h3>
+<p class="lead rv">Your existing trend keeps going. The shaded area shows the additional revenue in this example, using the improvement and build time you choose.</p>
+<div class="dash rv" id="dash">
+<noscript><p class="disc">This panel needs JavaScript. Ask Mike for the same numbers on a call.</p></noscript>
+<form class="ctl" id="ctl" onsubmit="return false">
+<label>Business niche<select id="niche"><option value="roof" data-l="a roofing business">Roofing</option><option value="pool" data-l="a pool-installation business">Pool installation</option></select><small>Loads starting figures for that kind of business. Change any of them.</small></label>
+<label>Customers or jobs per month today<input id="c0" type="number" min="0" step="1" value="10" inputmode="numeric"><small id="c0n"></small></label>
+<label>Existing trend: change in that monthly count, each month<input id="tr" type="number" step="1" value="0" inputmode="numeric"></label>
+<label>Average billed revenue per new customer or job ($)<input id="val" type="number" min="0" step="100" value="15000" inputmode="numeric"><small id="valn"></small></label>
+<label>Assumed improvement above baseline <output id="uo">20%</output><input id="u" type="range" min="0" max="50" step="1" value="20" aria-describedby="un"><small id="un" class="assume">An assumed number you can change, not a promise.</small></label>
+<label>Build period <output id="ro">3 months</output><input id="r" type="range" min="1" max="12" step="1" value="3"></label>
+<p class="err" id="err" role="alert"></p>
+</form>
+<div class="plot" id="plot">
+<div class="ph"><span id="ex">Example: a roofing business · monthly billed revenue ($)</span><button id="replay" type="button">Replay</button></div>
+<svg id="chart" role="img" aria-label="Line chart of monthly billed revenue: an illustrative prior trend, a projected baseline, and a modeled growth scenario that starts today, with the gap between them shaded."></svg>
+<div class="tip" id="tip"></div>
+<div class="boxes" aria-live="polite">
+<div class="box"><span>Monthly revenue today</span><b id="b1">$0</b><em>Current baseline</em></div>
+<div class="box k"><span>Modeled added monthly revenue</span><b id="b2">$0</b><em id="b2n">Month 3</em></div>
+<div class="box k"><span>Modeled additional revenue in the first 12 months</span><b id="b3">$0</b><em id="b3n">Sum of the twelve monthly gaps</em></div>
+</div>
+<p class="rr" id="rr"></p>
+<p class="disc">Illustrative scenario—not a forecast, guarantee or client result. Actual outcomes depend on your business, implementation, customer decisions and human follow-through.</p>
+</div>
+</div>
+<script>
+/* Growth-above-baseline scenario. Formulas exactly as in the work order (2026-11-13):
+   baseline_customers(t)=C0+s*t; baseline_revenue=that*V; lift(t)=0 for t<=0, u*min(t/r,1) for t>0;
+   scenario=baseline*(1+lift); additional=scenario-baseline; first_year=sum of additional for months 1..12. */
+(function(){
+"use strict";
+var $=function(id){return document.getElementById(id)},svg=$("chart");if(!svg)return;
+var NS="http://www.w3.org/2000/svg",reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+var money=new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",maximumFractionDigits:0});
+function model(C0,s,V,u,r){var tmin=-24;if(s>0&&C0+s*tmin<0)tmin=Math.ceil(-C0/s);
+ var o={tmin:tmin,C0:C0,s:s,V:V,u:u,r:r,first:0};
+ o.cust=function(t){return C0+s*t};o.base=function(t){return(C0+s*t)*V};o.lift=function(t){return t<=0?0:u*Math.min(t/r,1)};
+ o.scen=function(t){return o.base(t)*(1+o.lift(t))};o.add=function(t){return o.scen(t)-o.base(t)};
+ for(var m=1;m<=12;m++)o.first+=o.add(m);return o}
+window.__tnpCheck=(function(){var m=model(30,1,10000,.2,3),z=model(30,1,10000,0,3),g=0;for(var t=-24;t<=12;t++)g=Math.max(g,Math.abs(z.add(t)));
+ return{today:m.base(0),m3base:m.base(3),m3total:m.scen(3),m3add:m.add(3),firstYear:Math.round(m.first*100)/100,runRate12:m.add(12)*12,zeroLiftMaxGap:g,zeroLiftFirstYear:z.first}})();
+function el(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);(p||svg).appendChild(e);return e}
+var W=900,H=440,ml=64,mr=18,mt=34,mb=40,pw,ph,ymax=1,M=null;
+var defs=el("defs",{}),cb=el("rect",{x:0,y:0,width:0,height:0},el("clipPath",{id:"tnpcb"},defs)),cs=el("rect",{x:0,y:0,width:0,height:0},el("clipPath",{id:"tnpcs"},defs));
+var gGrid=el("g",{}),area=el("path",{fill:"#D98A4E","fill-opacity":".24","clip-path":"url(#tnpcs)"}),
+ pPast=el("path",{fill:"none",stroke:"#8FA0B3","stroke-width":3,"clip-path":"url(#tnpcb)"}),
+ pFut=el("path",{fill:"none",stroke:"#8FA0B3","stroke-width":3,"stroke-dasharray":"7 7","clip-path":"url(#tnpcb)"}),
+ pScen=el("path",{fill:"none",stroke:"#D98A4E","stroke-width":4,"stroke-linejoin":"round","stroke-linecap":"round","clip-path":"url(#tnpcs)"}),
+ today=el("line",{stroke:"#F5F0E6","stroke-width":1.5,"stroke-dasharray":"3 5"}),gLab=el("g",{}),
+ head=el("g",{}),hl=el("line",{stroke:"#F5F0E6","stroke-width":1,opacity:".55"},head),hb=el("circle",{r:5,fill:"#8FA0B3"},head),hs=el("circle",{r:6.5,fill:"#D98A4E",stroke:"#fff","stroke-width":2},head);
+function X(t){return ml+(t+24)/36*pw}function Y(v){return mt+ph-v/ymax*ph}
+function nice(v){if(!(v>0))return 1;var p=Math.pow(10,Math.floor(Math.log(v)/Math.LN10)),f=v/p;return(f<=1?1:f<=2?2:f<=2.5?2.5:f<=5?5:10)*p}
+function short(v){return v>=1e6?"$"+(Math.round(v/1e5)/10)+"M":v>=1e3?"$"+Math.round(v/1e3)+"k":"$"+Math.round(v)}
+function txt(x,y,s,a,o){var t=el("text",{x:x,y:y,fill:o&&o.f||"#AEBBC9","font-size":o&&o.z||12.5,"text-anchor":a||"start","font-weight":o&&o.w||500},gLab);t.textContent=s;return t}
+var st={reveal:reduce?1:0,sweep:reduce?12:0,sel:3,hover:null,playing:false,t0:0,D:[0,0,0],T:[0,0,0],started:false,raf:0};
+function read(){var C0=parseFloat($("c0").value),s=parseFloat($("tr").value),V=parseFloat($("val").value),u=parseFloat($("u").value)/100,r=parseInt($("r").value,10),e="";
+ if(!isFinite(C0)||C0<0)e="Enter the customers or jobs per month as zero or more.";
+ else if(!isFinite(s))e="Enter the monthly trend as a number. Use 0 for no change.";
+ else if(!isFinite(V)||V<0)e="Enter the average billed revenue as zero or more.";
+ else if(!(r>=1))e="The build period must be at least one month.";
+ else if(C0+s*12<0)e="With this trend the monthly count falls below zero within the year. Enter a smaller decline.";
+ $("err").textContent=e;$("uo").textContent=Math.round(u*100)+"%";$("ro").textContent=r+(r===1?" month":" months");
+ if(e)return null;return model(C0,s,V,u,r)}
+function layout(){var w=svg.clientWidth||svg.getBoundingClientRect().width||900;W=Math.max(300,Math.round(w));H=W>640?430:W>440?360:310;ml=W>440?66:52;
+ svg.setAttribute("viewBox","0 0 "+W+" "+H);svg.style.height=H+"px";pw=W-ml-mr;ph=H-mt-mb}
+function line(f,a,b){var d="";for(var t=a;t<=b;t++)d+=(t===a?"M":"L")+X(t).toFixed(1)+" "+Y(f(t)).toFixed(1);return d}
+function render(){layout();var m=read();if(m)M=m;if(!M)return;m=M;
+ var top=Math.max(m.scen(12),m.base(12),m.base(m.tmin),m.base(0),1),step=nice(top/4);ymax=Math.ceil(top*1.06/step)*step;
+ while(gGrid.firstChild)gGrid.removeChild(gGrid.firstChild);while(gLab.firstChild)gLab.removeChild(gLab.firstChild);
+ for(var v=0;v<=ymax+1;v+=step){el("line",{x1:ml,x2:W-mr,y1:Y(v),y2:Y(v),stroke:"#fff","stroke-opacity":v===0?".28":".08"},gGrid);txt(ml-8,Y(v)+4,short(v),"end")}
+ var xs=W>440?[[-24,"2 years ago"],[-12,"1 year ago"],[0,"Today"],[12,"Month 12"]]:[[-24,"−24 mo"],[-12,"−12"],[0,"Today"],[12,"+12"]];
+ xs.forEach(function(q){txt(X(q[0]),H-14,q[1],q[0]===-24?"start":q[0]===12?"end":"middle")});
+ pPast.setAttribute("d",line(m.base,m.tmin,0));pFut.setAttribute("d",line(m.base,0,12));pScen.setAttribute("d",line(m.scen,0,12));
+ var d=line(m.scen,0,12);for(var t=12;t>=0;t--)d+="L"+X(t).toFixed(1)+" "+Y(m.base(t)).toFixed(1);area.setAttribute("d",d+"Z");
+ today.setAttribute("x1",X(0));today.setAttribute("x2",X(0));today.setAttribute("y1",mt-8);today.setAttribute("y2",mt+ph);
+ txt(X(0),mt-14,"Partnership begins","middle",{f:"#F5F0E6",w:600});
+ var mid=Math.round((m.tmin)/2);txt(X(mid),Y(m.base(mid))-(m.s>=0?14:-24),"Illustrative prior trend","end");
+ var gap=Y(m.base(12))-Y(m.scen(12));
+ txt(W-mr-2,Y(Math.min(m.base(7),m.base(12)))+24,"Projected baseline","end");
+ if(gap>10)txt(W-mr-2,Y(m.scen(12))-12,"Modeled growth scenario","end",{f:"#F0B27E",w:600});
+ if(m.tmin>-24)txt(ml+6,mt+ph-8,"Prior trend shortened: this trend starts from zero "+(-m.tmin)+" months ago.","start",{z:11.5});
+ $("ex").textContent="Example: "+($("niche").selectedOptions[0]?$("niche").selectedOptions[0].getAttribute("data-l"):"")+" · monthly billed revenue ($)";
+ $("rr").textContent="For comparison only: the month-12 gap, annualized, would be "+money.format(m.add(12)*12)+". That is a run rate, not the first-year total above.";
+ paint()}
+function paint(){if(!M)return;var m=M,x0=X(m.tmin),xr=x0+(X(12)-x0)*st.reveal;
+ cb.setAttribute("x",0);cb.setAttribute("width",Math.max(0,xr+3));cb.setAttribute("height",H);
+ cs.setAttribute("x",X(0));cs.setAttribute("width",Math.max(0,X(st.sweep)-X(0)+ (st.sweep>=12?6:0)));cs.setAttribute("height",H);
+ today.setAttribute("opacity",st.reveal>=((X(0)-x0)/(X(12)-x0))?1:0);
+ var t=st.hover!==null?st.hover:(st.playing?st.sweep:st.sel),show=st.sweep>0||st.hover!==null;
+ head.setAttribute("opacity",show?1:0);hl.setAttribute("x1",X(t));hl.setAttribute("x2",X(t));hl.setAttribute("y1",mt);hl.setAttribute("y2",mt+ph);
+ hb.setAttribute("cx",X(t));hb.setAttribute("cy",Y(m.base(t)));hs.setAttribute("cx",X(t));hs.setAttribute("cy",Y(m.scen(t)));hs.setAttribute("opacity",t>0?1:0);
+ var mo=st.playing?Math.max(1,Math.min(12,Math.round(st.sweep))):st.sel,cum=0;for(var k=1;k<=mo;k++)cum+=m.add(k);
+ st.T[0]=m.base(0);st.T[1]=m.add(mo);st.T[2]=st.playing?cum:m.first;
+ var pc=Math.round(m.lift(mo)*1000)/10;
+ $("b2n").textContent="Month "+mo+" · "+pc+"% above that month’s baseline";
+ $("b3n").textContent=st.playing?"Running total through month "+mo:"Sum of the twelve monthly gaps, build period included";
+ var tip=$("tip"),ti=Math.round(t);
+ if(show){var h="<b>"+(ti===0?"Today":ti<0?(-ti)+" months ago":"Month "+ti)+"</b><br>";
+  if(ti<=0)h+="<i>Illustrative prior trend</i><br>Baseline "+money.format(m.base(ti))+"<br><i>"+(Math.round(m.cust(ti)*10)/10)+" customers that month</i>";
+  else h+="Projected baseline "+money.format(m.base(ti))+"<br>Modeled total "+money.format(m.scen(ti))+"<br>Added "+money.format(m.add(ti))+"<br><i>Expected customers: "+(Math.round(m.cust(ti)*10)/10)+" baseline, "+(Math.round(m.cust(ti)*(1+m.lift(ti))*10)/10)+" modeled</i>";
+  tip.innerHTML=h;var sr=svg.getBoundingClientRect(),pr=$("plot").getBoundingClientRect(),px=sr.left-pr.left+X(t)/W*sr.width,left=px+14;
+  if(ti>0||left+214>pr.width-8)left=px-232;tip.style.left=Math.max(8,left)+"px";tip.style.top=(sr.top-pr.top+mt+6)+"px";tip.classList.add("on")}else tip.classList.remove("on")}
+function nums(force){var moving=false;for(var i=0;i<3;i++){var d=st.T[i]-st.D[i];if(force||reduce||Math.abs(d)<1)st.D[i]=st.T[i];else{st.D[i]+=d*.16;moving=true}$("b"+(i+1)).textContent=money.format(Math.round(st.D[i]))}return moving}
+function ease(x){x=Math.min(1,Math.max(0,x));return x*x*(3-2*x)}
+function tick(now){var busy=false;
+ if(st.playing){var s=(now-st.t0)/1000;st.reveal=ease(s/1.5);st.sweep=12*ease((s-1.3)/3.6);
+  if(s>=5.1){st.playing=false;st.reveal=1;st.sweep=12;st.sel=3}else busy=true}
+ paint();if(nums(false))busy=true;st.raf=busy?requestAnimationFrame(tick):0}
+function kick(){if(!st.raf)st.raf=requestAnimationFrame(tick)}
+function play(){if(reduce){st.reveal=1;st.sweep=12;st.playing=false;render();nums(true);return}
+ st.playing=true;st.hover=null;st.t0=performance.now();st.reveal=0;st.sweep=0;st.D=[0,0,0];render();kick()}
+var SETS={},KEYS=["roof","pool"],FLD=["c0","tr","val","u","r"],subs=[];
+/* v5 (24 Dec 2026): roofing + pools only. Starting figures are examples, not averages. Zenas rulings 12/24 10:42PM: keep 20% only with the visible label; roofing/pool wording as above; Luke re-dates the sources before go-live. */
+var DEF={
+roof:{c0:"30",tr:"0",val:"15000",cn:"an example of an established contractor, not an average",vn:"an example based on one contractor's published range (Ascent Roofing San Diego: most projects $11,000 to $17,000, checked Dec 25 2026); sellers disagree; change it to your own"},
+pool:{c0:"6",tr:"0",val:"85000",cn:"an example of an established builder, not an average",vn:"an example based on one San Diego builder's published prices (Premier Pools & Spas of San Diego: most custom pools start around $70,000, and $80,000 to $150,000 or more with a spa or upgrades, checked Dec 25 2026); change it to your own"}};
+KEYS.forEach(function(k){SETS[k]={c0:DEF[k].c0,tr:DEF[k].tr,val:DEF[k].val,u:"20",r:"3"}});
+function notes(k){var d=DEF[k],s=SETS[k];$("c0n").textContent=s.c0===d.c0?"Starting figure: "+d.cn+".":"Your figure.";
+ $("valn").textContent="Assumed to stay the same for the whole period. "+(s.val===d.val?"Starting figure: "+d.vn+".":"Your figure.")}
+function saveSet(){var k=$("niche").value;FLD.forEach(function(f){SETS[k][f]=$(f).value});notes(k);subs.forEach(function(fn){fn(k)})}
+function loadSet(k){$("niche").value=k;FLD.forEach(function(f){$(f).value=SETS[k][f]});notes(k)}
+function fresh(){if(!st.playing){st.reveal=1;st.sweep=12}render();kick()}
+FLD.forEach(function(id){$(id).addEventListener("input",function(){saveSet();fresh()})});
+$("niche").addEventListener("input",function(){loadSet($("niche").value);fresh()});
+window.__tnpGrowth={model:model,money:money,sets:SETS,defs:DEF,keys:KEYS,select:function(k){loadSet(k);fresh()},subscribe:function(fn){subs.push(fn)},
+ calc:function(k){var s=SETS[k],C0=parseFloat(s.c0),t=parseFloat(s.tr),V=parseFloat(s.val),u=parseFloat(s.u)/100,r=parseInt(s.r,10);
+  if(!isFinite(C0)||C0<0||!isFinite(t)||!isFinite(V)||V<0||!(r>=1)||C0+t*12<0)return null;return model(C0,t,V,u,r)}};
+$("replay").addEventListener("click",play);
+function pick(e){if(!M||st.playing)return;var r=svg.getBoundingClientRect(),t=Math.round(((e.clientX-r.left)/r.width*W-ml)/pw*36-24);t=Math.max(M.tmin,Math.min(12,t));st.hover=t;if(t>=1)st.sel=t;paint();kick()}
+svg.addEventListener("pointermove",pick);svg.addEventListener("pointerdown",pick);
+svg.addEventListener("pointerleave",function(){st.hover=null;paint()});
+window.addEventListener("resize",function(){render()});
+loadSet($("niche").value);render();nums(true);
+if(reduce||!("IntersectionObserver" in window)){st.reveal=1;st.sweep=12;render();nums(true)}
+else{var o=new IntersectionObserver(function(es){if(es[0].isIntersecting&&!st.started){st.started=true;o.disconnect();play()}},{threshold:.3});o.observe($("plot"))}
+})();
+</script>
 </div>
 </section>
 
