@@ -69,7 +69,7 @@ for p in PUBLIC:
         break
 
 # 3) banned words, whole site
-BAN = [r"paid only", r"no growth, no fee", r"orthodon", r"plastic surg", r"fertility", r"calendly", r"merchant-meeting", r"/v2/"]
+BAN = [r"paid only", r"no growth, no fee", r"orthodon", r"plastic surg", r"fertility", r"calendly", r"merchant-meeting", r"/v2/", r"yours alone", r"belong to you alone", r"never shared", r"send them to a competitor", r"one company per area"]
 for d, dirs, files in os.walk(ROOT):
     dirs[:] = [x for x in dirs if x not in (".git", "_tools", "media", "fonts", "images")]
     for f in files:
