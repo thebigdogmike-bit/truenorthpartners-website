@@ -69,7 +69,7 @@ for p in PUBLIC:
         break
 
 # 3) banned words, whole site
-BAN = [r"paid only", r"no growth, no fee", r"orthodon", r"plastic surg", r"fertility", r"calendly", r"merchant-meeting", r"/v2/", r"yours alone", r"belong to you alone", r"never shared", r"send them to a competitor", r"one company per area"]
+BAN = [r"paid only", r"no growth, no fee", r"orthodon", r"plastic surg", r"fertility", r"calendly", r"merchant-meeting", r"/v2/", r"yours alone", r"belong to you alone", r"never shared", r"send them to a competitor", r"one company per area", r"talking only to you", r"never pass them to anyone", r"other\s*80\s*%\s*stays", r"\bste\.? ?1037", r"suite 1037", r"flat monthly fee"]
 for d, dirs, files in os.walk(ROOT):
     dirs[:] = [x for x in dirs if x not in (".git", "_tools", "media", "fonts", "images")]
     for f in files:
@@ -77,6 +77,10 @@ for d, dirs, files in os.walk(ROOT):
             continue
         p = os.path.relpath(os.path.join(d, f), ROOT)
         t = read(p)
+        if f.endswith(".html"):
+            # also test the visible text: a phrase split by <strong>, &nbsp; or a line break slipped past the raw check (12/24, "The other <strong>80%</strong> stays")
+            import html as _h
+            t = t + " " + re.sub(r"\s+", " ", _h.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<script.*?</script>|<style.*?</style>|<!--.*?-->", " ", t, flags=re.S))).replace("\u00a0", " "))
         for pat in BAN:
             m = re.search(pat, t, re.I)
             if m:
