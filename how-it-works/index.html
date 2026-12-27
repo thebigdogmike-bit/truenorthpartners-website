@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>How it works: ad to booked estimate | True North Partners AI</title>
 <meta name="description" content="How True North Partners AI works with San Diego County home-improvement companies: four steps, how we count new customers, and a calculator to try.">
-<meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://truenorthpartners.ai/how-it-works/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://truenorthpartners.ai/how-it-works/">
@@ -20,11 +19,6 @@
 <meta name="twitter:image" content="https://truenorthpartners.ai/media/share-image-1200x630.jpg">
 <meta name="twitter:image:alt" content="True North Partners AI: “Customers, not leads.” Marketing for San Diego County home-service owners, with a copper compass on navy.">
 
-<!-- DRAFT /how-it-works/ (Nehemiah, 2026-12-23). Review preview only: noindex, not linked from the live site. Canonical + sitemap entry added at release.
-     Moved here from the live homepage: "How we count progress" + the growth calculator + the longer FAQ (wireframe 12/14: the homepage keeps what earns the call).
-     Words: every sentence is already in the live homepage, David's Website Copy FINAL v4 or the Mike-approved pricing PR #2, except the page intro and step explainers marked OK?.
-     Calculator: TRADES ONLY. The medical niches (orthodontics, fertility, plastic surgery) are removed on purpose: dollar projections for a medical practice are a CA B&P 651/650 risk (flagged 12/14).
-     Pricing: unchanged from the live terms (60-day startup $2,000/mo, then 20% of lift; medical = flat fee). -->
 <link rel="preload" href="/fonts/fraunces-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/tokens.css">
@@ -392,12 +386,7 @@ function kick(){if(!st.raf)st.raf=requestAnimationFrame(tick)}
 function play(){if(reduce){st.reveal=1;st.sweep=12;st.playing=false;render();nums(true);return}
  st.playing=true;st.hover=null;st.t0=performance.now();st.reveal=0;st.sweep=0;st.D=[0,0,0];render();kick()}
 var SETS={},KEYS=["roof","pool","own"],FLD=["c0","tr","val","u","r"],subs=[];
-/* Starting figures per niche, proposed 14 Nov 2026 and put here with Mike's yes the same day. Sources and limits:
-   RESEARCH_niche-figures_SoCal_2026-11-14.md beside this page. cn = where the customer count comes from, vn = where the
-   revenue figure comes from. Roofing, solar and pool counts are examples: no published average was found.
-   v15, 16 Nov 2026: counts for orthodontics, plastic surgery, roofing, solar and pools resized to an established business
-   with roughly $5 million or more a year (Mike, 16 Nov). Prices unchanged. Fertility care unchanged.
-   v16, 16 Nov 2026: orthodontics and plastic surgery set back to the one-practice survey figures (Mike, 16 Nov: about $2 million and up for practices). */
+/* Starting figures are examples, not averages. cn and vn say where each one comes from. */
 var DEF={roof:{c0:"30",tr:"0",val:"15000",cn:"an example of an established contractor, not an average",vn:"published San Diego roof-replacement prices"},
 pool:{c0:"6",tr:"0",val:"85000",cn:"an example of an established builder, not an average",vn:"published San Diego builder prices for a custom pool"},
 own:{c0:"10",tr:"0",val:"20000",cn:"a placeholder so you can type your own, not an average",vn:"a placeholder so you can type your own, not an average"}};
