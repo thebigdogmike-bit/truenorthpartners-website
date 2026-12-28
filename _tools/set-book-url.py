@@ -17,7 +17,7 @@ Two modes, chosen by what book-url.txt holds:
 Which links are "booking links": any <a> carrying the attribute data-book (data-book="close" when
 the button sits inside the contact block). Nothing else is touched.
 
-Guards (--check): no "calendly" anywhere in the site; every data-book link matches the mode; in
+Guards (--check): no "calendly" anywhere in the site except the ONE approved link in book-url.txt (and the company name inside privacy.html); every data-book link matches the mode; in
 URL mode, no paragraph tagged data-book-legal="interim" may remain (privacy + terms-of-use wording
 must be rewritten for the real booking tool, and Zenas must OK it).
 """
@@ -39,6 +39,15 @@ def site_files(exts):
         for f in files:
             if f.endswith(exts):
                 yield os.path.join(d, f)
+
+def stray_calendly(text, rel):
+    """Mike 12/28 7:01 AM: exactly ONE Calendly link (the value in book-url.txt) is allowed, nothing else.
+    The company name may appear only in privacy.html, where the privacy notice must name the booking company."""
+    v = open(os.path.join(ROOT, "_tools", "book-url.txt"), encoding="utf8").read().strip()
+    rest = text.replace(v, "") if "calendly" in v.lower() else text
+    if rel == "privacy.html":
+        rest = re.sub(r"separate company, Calendly, the calendar we use for now", "", rest)
+    return "calendly" in rest.lower() or "merchant-meeting" in rest.lower()
 
 A_RE = re.compile(r"<a\b[^>]*\bdata-book\b[^>]*>")
 
@@ -71,8 +80,8 @@ def main():
         out = A_RE.sub(sub, s)
         if url != "#contact" and 'data-book-legal="interim"' in out:
             problems.append("%s: interim legal wording still present while BOOK_URL is a real URL (Zenas must OK new words)" % rel)
-        if "calendly" in out.lower():
-            problems.append("%s: still mentions Calendly" % rel)
+        if stray_calendly(out, rel):
+            problems.append("%s: Calendly mentioned somewhere other than the one approved booking link" % rel)
         if out != s and not check:
             open(p, "w", encoding="utf8").write(out)
             changed.append(rel)
@@ -90,14 +99,14 @@ def main():
                 problems.append("llms.txt: booking line out of date")
             else:
                 open(lp, "w", encoding="utf8").write(new); changed.append("llms.txt")
-        if "calendly" in new.lower():
-            problems.append("llms.txt: still mentions Calendly")
+        if stray_calendly(new, "llms.txt"):
+            problems.append("llms.txt: Calendly mentioned somewhere other than the one approved booking link")
     n = sum(len(A_RE.findall(open(p, encoding="utf8").read())) for p in site_files((".html",)))
     if check:
         print("BOOK_URL = %s | %d booking links checked" % (url, n))
         if problems:
             print("\n".join("PROBLEM: " + x for x in problems)); sys.exit(1)
-        print("OK: all booking links match; no Calendly left")
+        print("OK: all booking links match; no stray Calendly")
     else:
         print("BOOK_URL = %s | %d booking links | files changed: %s" % (url, n, ", ".join(changed) or "none"))
         if problems:
