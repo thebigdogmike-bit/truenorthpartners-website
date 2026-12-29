@@ -28,8 +28,8 @@ def faq(s):
              "acceptedAnswer": {"@type": "Answer", "text": visible_text(an)}} for q, an in qs]
 
 def services():
-    # the five sections of /who-we-help/, named the way the page names who they are for
-    return ["home remodelers", "roofers", "ADU builders", "landscape design-build firms", "pool builders"]
+    # the five h2 headings of /who-we-help/, word for word (Abraham 12/29 2:41PM, option B: schema matches the visible page, no new wording)
+    return ["Home remodeling", "Roofing", "ADU builders", "Landscape design-build", "Pool builders"]
 
 def graph(s):
     title = re.search(r"<title>(.*?)</title>", s)[1]
@@ -51,7 +51,7 @@ def graph(s):
         "contactPoint": {"@type": "ContactPoint", "contactType": "sales", "telephone": "+1-858-299-7551",
                          "email": "hello@truenorthpartners.ai", "areaServed": "US-CA", "availableLanguage": "en"},
         "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Who we help",
-                            "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Marketing and booked appointments for " + n,
+                            "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": n,
                                                                                    "provider": {"@id": SITE + "/#organization"}, "areaServed": "San Diego County, CA"}} for n in services()]},
     }
     person = {"@type": "Person", "@id": SITE + "/#michael-hatcher", "name": "Michael Hatcher", "givenName": "Michael",
