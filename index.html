@@ -660,8 +660,8 @@ function play(){if(reduce){st.reveal=1;st.sweep=12;st.playing=false;render();num
 var SETS={},KEYS=["roof","pool"],FLD=["c0","tr","val","u","r"],subs=[];
 /* v5 (24 Dec 2026): roofing + pools only. Starting figures are examples, not averages. Zenas rulings 12/24 10:42PM: keep 20% only with the visible label; roofing/pool wording as above; Luke re-dates the sources before go-live. */
 var DEF={
-roof:{c0:"30",tr:"0",val:"15000",cn:"an example of an established contractor, not an average",vn:"an example based on one contractor's published range (Ascent Roofing San Diego: most projects $11,000 to $17,000, checked Dec 25 2026); sellers disagree; change it to your own"},
-pool:{c0:"6",tr:"0",val:"85000",cn:"an example of an established builder, not an average",vn:"an example based on one San Diego builder's published prices (Premier Pools & Spas of San Diego: most custom pools start around $70,000, and $80,000 to $150,000 or more with a spa or upgrades, checked Dec 25 2026); change it to your own"}};
+roof:{c0:"30",tr:"0",val:"15000",cn:"a placeholder example, not an average",vn:"a placeholder example, not based on any named business; change it to your own"},
+pool:{c0:"6",tr:"0",val:"85000",cn:"a placeholder example, not an average",vn:"a placeholder example, not based on any named business; change it to your own"}};
 KEYS.forEach(function(k){SETS[k]={c0:DEF[k].c0,tr:DEF[k].tr,val:DEF[k].val,u:"10",r:"3"}});
 function notes(k){var d=DEF[k],s=SETS[k];$("c0n").textContent=s.c0===d.c0?"Starting figure: "+d.cn+".":"Your figure.";
  $("valn").textContent="Assumed to stay the same for the whole period. "+(s.val===d.val?"Starting figure: "+d.vn+".":"Your figure.")}
