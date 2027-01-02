@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Ezra, Plan B booking page DRAFT v2 TAP-TO-LOAD (Tue 12/29 PST). Same as BOOK-PAGE-CALENDLY-EMBED except: Calendly (and its Google reCAPTCHA / cookie banner) load ONLY after the visitor taps "Show the calendar" (Nehemiah 12/28 19:06 option 1). Before the tap, no request goes to calendly.com or google.com. Original note: Holds Calendly's OFFICIAL inline embed so Calendly's own "calendly.event_scheduled" message can reach this page (Caleb 13:03: a plain iframe sends no message). -->
+<!-- Tracking: STUB only (no pixel, no external tag). Lead + Schedule each fire ONCE per browser, only on that message, only from origin https://calendly.com. Nothing from the message (event/invitee links) is stored or sent. -->
+<meta name="robots" content="noindex, nofollow">
+<title>Pick a time with Mike | True North Partners AI</title>
+<link rel="canonical" href="https://truenorthpartners.ai/go/remodelers/book/">
+<link rel="icon" href="favicon-32.png" sizes="32x32">
+<style>
+:root{--navy:#1D2B3A;--cream:#F5F0E6;--copper:#9A5522;--copper-on-navy:#C98A55;--ink:#1D2B3A;--muted:#4a5562}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:"Avenir Next",Avenir,"Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.5;font-size:17px}
+a{color:var(--copper)}
+:focus-visible{outline:3px solid #1a73e8;outline-offset:2px}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:10px;z-index:50}
+.skip:focus{left:8px;top:8px}
+header{background:var(--navy);color:#fff;height:56px;display:flex;align-items:center;justify-content:space-between;padding:0 16px}
+.brand{display:inline-flex;align-items:center;min-height:44px;font-weight:700;letter-spacing:.02em;font-size:15px;white-space:nowrap;color:#fff;text-decoration:none}
+.brand span{color:var(--copper-on-navy);margin-left:.35em}
+.hcall{white-space:nowrap;color:#fff;font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--copper-on-navy);border-radius:8px;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center}
+main{max-width:640px;margin:0 auto;padding:24px 20px 8px}
+h1{font-size:28px;line-height:1.15;margin:0 0 14px}
+.who{display:flex;gap:12px;align-items:center;margin:0 0 14px}
+.who img{width:56px;height:56px;border-radius:50%}
+.who b{display:block}
+/* Reserve the embed's height so nothing shifts when Calendly loads (CLS). */
+.calendly-inline-widget{min-width:320px;height:760px}
+.calendly-inline-widget[hidden]{display:none}
+.show{display:flex;align-items:center;justify-content:center;width:100%;min-height:56px;background:var(--copper);color:#fff;border:0;border-radius:10px;font:inherit;font-size:19px;font-weight:700;cursor:pointer;padding:12px 16px}
+.note{font-size:15px;color:var(--muted);margin:8px 0 0}
+.consent{font-size:16px;color:var(--ink);margin:0 0 12px;line-height:1.45}
+.consent a{display:inline-flex;align-items:center;min-height:44px}
+.alt{margin:12px 0 0}
+.alt a{display:inline-flex;align-items:center;min-height:44px}
+footer{max-width:640px;margin:0 auto;padding:12px 20px 28px;font-size:14px;color:var(--muted)}
+footer a{display:inline-flex;align-items:center;min-height:44px;padding:2px 0}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the calendar</a>
+<header>
+  <a class="brand" href="https://truenorthpartners.ai/">TRUE NORTH<span>PARTNERS AI</span></a>
+  <a class="hcall" href="tel:+18582997551" data-track="call" aria-label="Call (858) 299-7551">Call</a>
+</header>
+<main id="main">
+  <h1>Pick a time with Mike</h1>
+  <div class="who"><img src="mike-160.jpg" alt="Mike Hatcher" width="56" height="56"><span><b>Mike Hatcher</b>True North Partners AI</span></div>
+  <p class="consent">Someone from True North Partners AI L.L.C. may call you about this appointment. We don't send text messages from this page. <a href="https://truenorthpartners.ai/privacy.html">Privacy Policy</a></p>
+  <button type="button" class="show" id="show" aria-controls="cal">Show the calendar</button>
+  <!-- NEW STRING for Zenas (next line): says what the tap does -->
+  <p class="note" id="note">The calendar comes from Calendly. It loads when you tap the button.</p>
+  <div class="calendly-inline-widget" id="cal" data-url="https://calendly.com/thebigdogmike/merchant-meeting" role="region" tabindex="-1" aria-label="Calendar" hidden></div>
+  <!-- NEW STRING for Zenas: the next line (fallback if the calendar does not load) -->
+  <p class="alt" id="altp" hidden><a href="https://calendly.com/thebigdogmike/merchant-meeting" id="alt" data-book>Calendar not showing? Open it here.</a></p>
+</main>
+<footer>
+  <p>True North Partners AI L.L.C., based in San Diego County. 13446 Poway Rd #1037, Poway, CA 92064. Nothing on this page is a guarantee of results; your signed agreement governs.</p>
+  <p><a href="https://truenorthpartners.ai/privacy.html">Privacy</a> · <a href="https://truenorthpartners.ai/terms.html">Terms</a> · <a href="tel:+18582997551">(858) 299-7551</a> · <a href="mailto:hello@truenorthpartners.ai">hello@truenorthpartners.ai</a></p>
+</footer>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search);
+  var keys=['utm_source','utm_medium','utm_campaign','utm_content','campaign_id'];
+  var utm=new URLSearchParams();
+  keys.forEach(function(k){var v=q.get(k);if(v)utm.set(k,v.slice(0,100));});
+  // Add the ad's UTM keys to the Calendly address (embed + fallback link). https only. No personal data.
+  function withUtm(h){try{var u=new URL(h);utm.forEach(function(v,k){u.searchParams.set(k,v)});return u.toString();}catch(e){return h;}}
+  var cal=document.getElementById('cal');
+  cal.setAttribute('data-url',withUtm(cal.getAttribute('data-url')));
+  var alt=document.getElementById('alt');alt.href=withUtm(alt.href);
+  // ---- once-per-browser event stub (same shape as the ad page). No pixel is loaded by this file. ----
+  function newId(){try{var b=new Uint8Array(8);crypto.getRandomValues(b);return Array.prototype.map.call(b,function(x){return ('0'+x.toString(16)).slice(-2)}).join('');}catch(e){return String(Date.now())+Math.floor(Math.random()*1e6);}}
+  var mem={};
+  function eid(ev){var k='tnp_id_'+ev,v=null;try{v=localStorage.getItem(k);}catch(e){}if(!v)v=mem[k]||null;if(!v){v=ev.toLowerCase()+'_'+newId();try{localStorage.setItem(k,v);}catch(e){}mem[k]=v;}return v;}
+  window.tnpFireOnce=function(ev){
+    if(mem['f_'+ev])return false;
+    try{if(localStorage.getItem('tnp_fired_'+ev))return false;localStorage.setItem('tnp_fired_'+ev,'1');}catch(e){}
+    mem['f_'+ev]=1;
+    var payload={event_name:ev,event_id:eid(ev)}; // allow-list: name, id, UTM keys. NEVER name, phone, email, or Calendly links.
+    keys.forEach(function(k){if(utm.get(k))payload[k]=utm.get(k);});
+        console.log('[tracking stub] would fire',payload);return payload;
+  };
+  // Calendly's own confirmation: window message {event:"calendly.event_scheduled"} from https://calendly.com ONLY.
+  var ORIGIN='https://calendly.com';
+  window.addEventListener('message',function(e){
+    if(e.origin!==ORIGIN)return;
+    var d=e.data;if(!d||d.event!=='calendly.event_scheduled')return;
+    window.tnpFireOnce('Lead');window.tnpFireOnce('Schedule'); // same moment; the payload ignores d.payload on purpose
+  });
+  // Phone tap: not a booking; no event.
+  // Calendly's script loads ONLY after the tap. Not before.
+  var btn=document.getElementById('show'),note=document.getElementById('note'),loaded=false;
+  btn.addEventListener('click',function(){
+    if(loaded)return;loaded=true;
+    btn.hidden=true;note.hidden=true;cal.hidden=false;cal.focus();document.getElementById('altp').hidden=false;
+    var s=document.createElement('script');s.src='https://assets.calendly.com/assets/external/widget.js';s.async=true;
+    s.onload=function(){try{if(window.Calendly&&Calendly.initInlineWidget){Calendly.initInlineWidget({url:cal.getAttribute('data-url'),parentElement:cal});}}catch(e){}};
+    document.body.appendChild(s);
+  });
+})();
+</script>
+<noscript><p style="max-width:640px;margin:0 auto;padding:0 20px 20px"><a href="https://calendly.com/thebigdogmike/merchant-meeting">Open the calendar</a> or call (858) 299-7551.</p></noscript>
+</body>
+</html>
