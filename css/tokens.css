@@ -1,0 +1,55 @@
+/* TNP Design System v2 tokens (DRAFT, 2026-12-15, Nehemiah)
+   Source doc: "TNP Design System v2 draft" in Drive (Website folder).
+   Contrast ratios measured 12/15 (WCAG 2.2 AA). Type pair pending Mike's pick (rec: C). */
+/* Self-hosted fonts (SIL Open Font License; Google Fonts latin subset). Added 2026-12-20. */
+@font-face{font-family:"Fraunces";font-style:normal;font-weight:600;font-display:swap;src:url("../fonts/fraunces-600.woff2") format("woff2")}
+@font-face{font-family:"Figtree";font-style:normal;font-weight:400 700;font-display:swap;src:url("../fonts/figtree-var.woff2") format("woff2")}
+:root {
+  /* Colour */
+  --navy: #1D2B3A;        /* logo, headings, dark sections: 12.67 on cream */
+  --navy-950: #152130;    /* footer, deepest panels */
+  --ink: #33414F;         /* body text on light: 9.20 on cream */
+  --muted: #56616D;       /* small print: 5.56 on cream */
+  --copper: #B8692F;      /* logo, art, thread, type >= 24px ONLY (fails small text) */
+  --copper-700: #9A5522;  /* small text/links/buttons on light: 5.00 cream, 5.68 white */
+  --copper-300: #C98A55;  /* small text/links/buttons on navy: 4.97 */
+  --cream: #F5F0E6;       /* page */
+  --soft: #E9E2D4;        /* cards/bands; NO copper text on soft */
+
+  /* Type (option C; self-hosted in /fonts/, system fallback while loading) */
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-text: "Figtree", "Avenir Next", Avenir, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --fs-xs: 14px;
+  --fs-sm: 16px;
+  --fs-body: clamp(17px, 1.4vw, 19px);
+  --fs-lead: clamp(19px, 1.7vw, 22px);
+  --fs-h3: clamp(22px, 2.4vw, 30px);
+  --fs-h2: clamp(28px, 3.6vw, 44px);
+  --fs-h1: clamp(36px, 5vw, 64px);
+  --lh-body: 1.5;
+  --lh-head: 1.12;
+  --measure: 36em;
+
+  /* Space */
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 24px;
+  --s-6: 32px; --s-7: 48px; --s-8: 64px; --s-9: 96px;
+  --pad: clamp(20px, 5vw, 64px);
+
+  /* Shape and touch */
+  --r-sm: 6px; --r-md: 12px; --r-lg: 20px;
+  --tap-min: 44px;
+
+  /* Motion */
+  --t-quick: 150ms; --t-base: 250ms; --t-enter: 400ms; --t-story: 800ms;
+  --ease: cubic-bezier(.2, .7, .2, 1);
+}
+
+/* Focus: never removed */
+:focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; }
+.on-navy :focus-visible, .on-navy:focus-visible { outline-color: var(--copper-300); }
+
+/* Reduced motion, tier 2/3 baseline (tier 1 removals live in the GSAP matchMedia setup) */
+@media (prefers-reduced-motion: reduce) {
+  :root { --t-enter: 200ms; --t-story: 200ms; }
+  html { scroll-behavior: auto; }
+}
